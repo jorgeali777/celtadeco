@@ -3,117 +3,13 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Idiomas ---------- */
-  const EN = {
-    skip: 'Skip to content',
-    'nav.services': 'Services', 'nav.projects': 'Projects', 'nav.method': 'Method', 'nav.about': 'About', 'nav.work': 'Work with me',
-    'cta.brief': 'Send a brief', 'cta.briefLong': 'Send your asset brief', 'cta.whatsapp': 'Message on WhatsApp',
-    'hero.title': 'Interiors ready to operate.',
-    'hero.lead': 'I design the interior, handle purchasing, coordinate installation and get the space ready for the first guest. For hotels, aparthotels, serviced apartments and coliving in Barcelona and Madrid.',
-    'hero.caption': 'Fuenlabrada Living, Madrid. Drag to compare the studio plan with the result.',
-    'plan.living': 'Studio', 'plan.dining': 'Bathroom', 'plan.tag': 'Plan', 'plan.tagPhoto': 'Result', 'plan.aria': 'Compare plan and result',
-    sectors: ['Hotels and aparthotels', 'Serviced apartments', 'Coliving and flexible living', 'Residential rentals', 'Interior repositioning'],
-    'srv.title': 'From first idea to opening day, with one point of contact.',
-    'srv.intro': 'Looking good is not enough. Every design decision has to be purchased, delivered, installed and on time.',
-    'srv.1': 'Interior design and decoration', 'srv.1d': 'Interior concept, furniture, decorative lighting, materials, textiles and FF&E chosen for daily use and maintenance.',
-    'srv.2': 'Supplier selection', 'srv.2d': 'Comparable options by cost, lead time, quality, warranty and ease of replacement.',
-    'srv.3': 'Procurement and purchasing', 'srv.3d': 'Budget, orders, lead-time tracking and issue control through to delivery.',
-    'srv.4': 'Implementation coordination', 'srv.4d': 'Delivery and installation schedule, coordination of suppliers and installers, and on-site review.',
-    'srv.5': 'Operational launch', 'srv.5d': 'Final staging, equipment, quality control and opening support.',
-    'srv.scope': 'I work on existing interiors: no architectural projects and no changes to layout or structure.',
-    'ops.title': 'And once it opens, I manage the property.',
-    'ops.intro': 'As an additional service, I make sure the asset runs well every day.',
-    'ops.1': 'Opening and launch: procedures, inventories and suppliers ready for day one',
-    'ops.2': 'Daily operations: check-in and check-out, guest communication and occupancy',
-    'ops.3': 'Maintenance and issues: repairs, replacements and the condition of every unit',
-    'ops.4': 'Coordination of cleaning, maintenance and external supplier teams',
-    'ops.5': 'Property and asset management',
-    'ops.cta': 'Talk about managing your asset',
-    'prj.title': 'Projects', 'prj.all': 'All', 'prj.filterAria': 'Filter by city',
-    'role.style': 'Execution and interior styling', 'role.proc': 'Procurement and implementation',
-    'm.title': 'Five phases. Each one reduces uncertainty before the next.',
-    'm.1': 'Audit and brief', 'm.1d': 'Asset, user, positioning, investment and scope boundaries.',
-    'm.2': 'Concept and curation', 'm.2d': 'Interior identity, materials, furniture, lighting and FF&E.',
-    'm.3': 'Suppliers and purchasing', 'm.3d': 'Comparisons, budget, orders, lead times and follow-up.',
-    'm.4': 'Implementation', 'm.4d': 'Deliveries, installation, coordination and outstanding items.',
-    'm.5': 'Staging and opening', 'm.5d': 'Setup, final review and operational handover.',
-    'c.title': 'What is decided, who supplies it, when it arrives and what is still open.',
-    'c.intro': 'Owner, operator and installation team see the same status for every item, so issues are solved before they affect the opening.',
-    'c.deliverables': 'Deliverables depending on scope: asset brief, interior proposal, supplier matrix, procurement tracker and installation checklist.',
-    'c.aria': 'Example procurement tracker showing the status of each item',
-    'c.h1': 'Item', 'c.h2': 'Delivery', 'c.h3': 'Status',
-    'c.r1': 'Beds and headboards', 'c.r2': 'Decorative lighting', 'c.r3': 'Textiles and bedding', 'c.r4': 'Kitchenware and equipment', 'c.r5': 'Signage',
-    'c.w1': 'Week 1', 'c.w2': 'Week 2', 'c.w3': 'Week 2', 'c.w4': 'Week 3', 'c.w5': 'Week 3',
-    'c.s1': 'Installed', 'c.s2': 'In transit', 'c.s3': 'Ordered', 'c.s4': 'Pending', 'c.note': 'Illustrative example',
-    'w.title': 'How to work with me.', 'w.intro': 'The scope adapts to where your asset is. You can hire the full process or only the part you need.',
-    'w.1': 'Full project', 'w.1f': 'For assets opening or being repositioned.', 'w.1d': 'From brief to opening: interior concept, suppliers, purchasing, installation and launch with one point of contact.',
-    'w.2': 'Procurement and installation', 'w.2f': 'For owners who already have the design.', 'w.2d': 'I compare suppliers, purchase, track lead times, coordinate deliveries and installation, and leave the space ready to operate.',
-    'w.3': 'By phase', 'w.3f': 'For specific needs.', 'w.3d': 'Concept and furniture selection only, staging and opening only, or an audit of the condition of the units.',
-    'w.4': 'Property management', 'w.4f': 'For assets already in operation.', 'w.4d': 'An ongoing agreement covering daily operations, maintenance, teams, and property and asset management.',
-    'w.s1': 'Tell me about your asset', 'w.s1d': 'Type, location, condition, operator, timeline and goal.',
-    'w.s2': 'We align the scope', 'w.s2d': 'What needs to be designed, purchased, coordinated and made ready.',
-    'w.s3': 'You receive a proposal', 'w.s3d': 'Phases, deliverables, responsibilities and collaboration model.',
-    'a.role': 'Operations Manager and freelance founder of Celta Deco',
-    'a.p1': 'I work in accommodation operations every day. I know what breaks, what is costly to replace and what guests notice. That is why every piece of furniture, textile and supplier I choose is meant for day 300, not just for the photo.',
-    'a.p2': 'As a freelancer, I work with owners and operators from the brief to the opening, and afterwards on property management. One direct point of contact throughout, between Barcelona and Madrid.',
-    'a.deck': 'Download the deck (PDF)', 'a.deckHref': 'docs/celtadeco-presentacion-servicios-b2b-en.pdf',
-    'b.title': 'Tell me about your asset.',
-    'b.intro': 'With these details I prepare a proposal with phases, deliverables and a way of working together.',
-    'b.mail': 'Email', 'b.phone': 'Phone and WhatsApp',
-    'f.type': 'Asset type', 'f.choose': 'Choose an option', 'f.t1': 'Hotel or aparthotel', 'f.t3': 'Coliving', 'f.t4': 'Residential rental', 'f.t5': 'Other',
-    'f.city': 'City', 'f.units': 'Number of units or rooms', 'f.date': 'Planned opening', 'f.need': 'What you need',
-    'f.n1': 'Interior design', 'f.n2': 'Purchasing', 'f.n3': 'Installation', 'f.n4': 'Launch', 'f.n5': 'Property management',
-    'f.name': 'Name and company', 'f.email': 'Email', 'f.msg': 'Anything else I should know', 'f.send': 'Send brief',
-    'foot.where': 'Barcelona and Madrid', 'foot.l1': 'Legal notice', 'foot.l2': 'Privacy', 'foot.l3': 'Cookies',
-    'f.consent': 'I have read and accept the <a href="legal/privacidad.html" target="_blank" rel="noopener">privacy policy</a> (in Spanish).',
-    'f.note': 'Controller: Jorge Ali Fernandez Celta (Celta Deco). Purpose: to answer your request and prepare a proposal. Data is not shared with third parties unless required by law. You can exercise your rights of access, rectification, erasure and others by writing to jorge.ali@celtadeco.com. More in the <a href="legal/privacidad.html" target="_blank" rel="noopener">privacy policy</a>.',
-    'g.close': 'Close', 'g.prev': 'Previous', 'g.next': 'Next',
-    errRequired: 'Fill in asset type, city, name and a valid email to send the brief.',
-    errConsent: 'Accept the privacy policy to send the brief.',
-    sentNote: 'Your email app will open with the brief ready. Send it to finish.'
+  /* ---------- Idioma (cada idioma tiene su propia página) ---------- */
+  const lang = (document.documentElement.lang || 'es').slice(0, 2);
+  const MSG = {
+    es: { errRequired: 'Completa tipo de activo, ciudad, nombre y un email válido para enviar el brief.', errConsent: 'Acepta la política de privacidad para enviar el brief.', sentNote: 'Se abrirá tu app de correo con el brief preparado. Envíalo para terminar.', photo: 'foto' },
+    en: { errRequired: 'Fill in asset type, city, name and a valid email to send the brief.', errConsent: 'Accept the privacy policy to send the brief.', sentNote: 'Your email app will open with the brief ready. Send it to finish.', photo: 'photo' }
   };
-  const ES_EXTRA = {
-    errRequired: 'Completa tipo de activo, ciudad, nombre y un email válido para enviar el brief.',
-    errConsent: 'Acepta la política de privacidad para enviar el brief.',
-    sentNote: 'Se abrirá tu app de correo con el brief preparado. Envíalo para terminar.'
-  };
-  const original = new Map();
-  let lang = 'es';
-  const t = (k) => (lang === 'en' ? EN[k] : ES_EXTRA[k]);
-
-  function setLang(l) {
-    lang = l;
-    document.documentElement.lang = l;
-    $$('[data-i18n]').forEach(el => {
-      if (!original.has(el)) original.set(el, el.textContent);
-      const k = el.dataset.i18n;
-      el.textContent = l === 'en' && EN[k] ? EN[k] : original.get(el);
-    });
-    $$('[data-i18n-html]').forEach(el => {
-      if (!original.has(el)) original.set(el, el.innerHTML);
-      el.innerHTML = l === 'en' && EN[el.dataset.i18nHtml] ? EN[el.dataset.i18nHtml] : original.get(el);
-    });
-    $$('[data-i18n-aria]').forEach(el => {
-      if (!original.has(el)) original.set(el, el.getAttribute('aria-label'));
-      el.setAttribute('aria-label', l === 'en' ? EN[el.dataset.i18nAria] : original.get(el));
-    });
-    $$('[data-i18n-href]').forEach(el => {
-      if (!el.dataset.esHref) el.dataset.esHref = el.getAttribute('href');
-      el.setAttribute('href', l === 'en' ? EN[el.dataset.i18nHref] : el.dataset.esHref);
-    });
-    $$('[data-i18n-list]').forEach(ul => {
-      if (!ul.dataset.es) ul.dataset.es = JSON.stringify($$('li', ul).map(li => li.textContent));
-      const items = l === 'en' ? EN[ul.dataset.i18nList] : JSON.parse(ul.dataset.es);
-      $$('li', ul).forEach((li, i) => (li.textContent = items[i]));
-    });
-    try { localStorage.setItem('cd-lang', l); } catch (e) {}
-  }
-  let saved = null;
-  try { saved = localStorage.getItem('cd-lang'); } catch (e) {}
-  const nav = (navigator.language || 'es').toLowerCase();
-  const initial = saved || (nav.startsWith('es') || nav.startsWith('ca') ? 'es' : 'en');
-  if (initial === 'en') setLang('en');
-  $('.lang').addEventListener('click', () => setLang(lang === 'es' ? 'en' : 'es'));
+  const t = k => (MSG[lang] || MSG.es)[k];
 
   /* ---------- Cabecera ---------- */
   const top = $('.top');
@@ -179,7 +75,7 @@
       const id = String(i).padStart(2, '0');
       const im = new Image();
       im.src = `img/${set}-${id}.webp`;
-      im.alt = `${name}, ${lang === 'en' ? 'photo' : 'foto'} ${track.children.length + 1}`;
+      im.alt = `${name}, ${t('photo')} ${track.children.length + 1}`;
       im.decoding = 'async';
       track.appendChild(im);
     }
