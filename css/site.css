@@ -401,3 +401,8 @@ html[lang="es"] .lang [data-l="es"], html[lang="en"] .lang [data-l="en"] { backg
   .lp-prjs { grid-template-columns: 1fr; }
   .lp-hero .hero__actions .btn { width: 100%; }
 }
+
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form.is-sent .f, .form.is-sent .consent, .form.is-sent .privacy-note, .form.is-sent button[type=submit] { display: none; }
+.form__done { grid-column: 1 / -1; background: #fff; padding: 28px; border-left: 3px solid var(--navy); }
+.form__done strong { display: block; font-size: 1.3rem; color: var(--navy); margin-bottom: 8px; }
