@@ -6,10 +6,11 @@
   /* ---------- Idioma (cada idioma tiene su propia página) ---------- */
   const lang = (document.documentElement.lang || 'es').slice(0, 2);
   const MSG = {
-    es: { errRequired: 'Completa tipo de activo, ciudad, nombre y un email válido para enviar el brief.', errConsent: 'Acepta la política de privacidad para enviar el brief.', sentNote: 'Se abrirá tu app de correo con el brief preparado. Envíalo para terminar.', photo: 'foto' },
-    en: { errRequired: 'Fill in asset type, city, name and a valid email to send the brief.', errConsent: 'Accept the privacy policy to send the brief.', sentNote: 'Your email app will open with the brief ready. Send it to finish.', photo: 'photo' }
+    es: { doneTitle: 'Brief recibido.', doneText: 'Gracias. Te respondo por email para preparar la propuesta.', sendFail: 'No se ha podido enviar desde la web. Se abrirá tu correo con el brief preparado.', errRequired: 'Completa tipo de activo, ciudad, nombre y un email válido para enviar el brief.', errConsent: 'Acepta la política de privacidad para enviar el brief.', sentNote: 'Se abrirá tu app de correo con el brief preparado. Envíalo para terminar.', photo: 'foto' },
+    en: { doneTitle: 'Brief received.', doneText: 'Thank you. I will reply by email to prepare the proposal.', sendFail: 'The form could not be sent. Your email app will open with the brief ready.', errRequired: 'Fill in asset type, city, name and a valid email to send the brief.', errConsent: 'Accept the privacy policy to send the brief.', sentNote: 'Your email app will open with the brief ready. Send it to finish.', photo: 'photo' }
   };
   const t = k => (MSG[lang] || MSG.es)[k];
+  const FORM_KEY = '0439e525-19c5-4ef1-86d4-a0415651a2cb';
 
   /* ---------- Cabecera ---------- */
   const top = $('.top');
@@ -120,13 +121,35 @@
     if (!ok) { err.textContent = t('errRequired'); err.hidden = false; req.find(f => f.getAttribute('aria-invalid') === 'true').focus(); return; }
     const d = new FormData(form);
     const needs = d.getAll('necesita').join(', ') || '-';
-    const lines = [
-      `Tipo de activo: ${d.get('tipo')}`, `Ciudad: ${d.get('ciudad')}`, `Unidades: ${d.get('unidades') || '-'}`,
-      `Apertura prevista: ${d.get('apertura') || '-'}`, `Necesita: ${needs}`, `Nombre y empresa: ${d.get('nombre')}`,
-      `Email: ${d.get('email')}`, '', d.get('mensaje') || ''
-    ];
-    const subject = `Brief: ${d.get('tipo')} en ${d.get('ciudad')}`;
-    err.textContent = t('sentNote'); err.hidden = false; err.style.color = 'var(--navy)';
-    location.href = `mailto:jorge.ali@celtadeco.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+    const fields = {
+      'Tipo de activo': d.get('tipo'), 'Ciudad': d.get('ciudad'), 'Unidades': d.get('unidades') || '-',
+      'Apertura prevista': d.get('apertura') || '-', 'Necesita': needs, 'Nombre y empresa': d.get('nombre'),
+      'Email': d.get('email'), 'Mensaje': d.get('mensaje') || '-', 'Idioma': lang
+    };
+    const subject = `Brief web: ${d.get('tipo')} en ${d.get('ciudad')}`;
+    const btn = form.querySelector('button[type=submit]');
+    btn.disabled = true; err.hidden = true;
+    const mailto = () => {
+      const body = Object.entries(fields).map(([k, v]) => `${k}: ${v}`).join('\n');
+      location.href = `mailto:jorge.ali@celtadeco.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    };
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ access_key: FORM_KEY, subject, from_name: 'Web Celta Deco', replyto: d.get('email'), botcheck: d.get('botcheck') ? true : '', ...fields })
+    }).then(r => r.json()).then(res => {
+      if (!res.success) throw new Error(res.message);
+      form.classList.add('is-sent');
+      const done = document.createElement('div');
+      done.className = 'form__done'; done.setAttribute('role', 'status');
+      const s = document.createElement('strong'); s.textContent = t('doneTitle');
+      const p = document.createElement('p'); p.textContent = t('doneText');
+      done.append(s, p); form.append(done);
+      if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'brief-enviado', title: 'Brief enviado', event: true });
+    }).catch(() => {
+      btn.disabled = false;
+      err.textContent = t('sendFail'); err.hidden = false; err.style.color = '';
+      mailto();
+    });
   });
 })();
