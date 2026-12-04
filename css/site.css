@@ -74,7 +74,7 @@ p { margin: 0; max-width: 62ch; }
 .top__nav a { text-decoration: none; font-weight: 500; font-size: .98rem; padding: 6px 0; background: linear-gradient(var(--navy), var(--navy)) 0 100% / 0 1.5px no-repeat; transition: background-size .3s var(--ease); }
 .top__nav a:hover { background-size: 100% 1.5px; }
 .top__end { display: flex; align-items: center; gap: 14px; }
-.lang { display: flex; border: 1px solid var(--stone); background: none; padding: 0; border-radius: 2px; cursor: pointer; font: 500 .85rem/1 var(--font); }
+.lang { text-decoration: none; display: flex; border: 1px solid var(--stone); background: none; padding: 0; border-radius: 2px; cursor: pointer; font: 500 .85rem/1 var(--font); }
 .lang span { padding: 9px 10px; color: var(--mist); }
 html[lang="es"] .lang [data-l="es"], html[lang="en"] .lang [data-l="en"] { background: var(--pale); color: var(--navy); }
 
@@ -361,4 +361,43 @@ html[lang="es"] .lang [data-l="es"], html[lang="en"] .lang [data-l="en"] { backg
   .draw path, path.draw { stroke-dashoffset: 0; }
   .js .wipe { clip-path: none; }
   .furn > *, .labels { opacity: 1; }
+}
+
+.sectors a { color: inherit; text-decoration: none; background: linear-gradient(var(--mist), var(--mist)) 0 100% / 100% 1px no-repeat; padding-bottom: 2px; }
+.sectors a:hover { background-size: 100% 2px; }
+.more { display: inline-block; margin-top: 8px; font-weight: 500; color: var(--navy); text-underline-offset: 4px; }
+.foot { row-gap: 14px; }
+
+/* Service landing pages */
+.crumbs { max-width: var(--max); margin: 0 auto; padding: 24px var(--pad) 0; font-size: .9rem; color: var(--mist); }
+.crumbs a { color: var(--navy); text-underline-offset: 3px; }
+.lp-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; max-width: var(--max); margin: 0 auto; padding: clamp(28px, 5vw, 64px) var(--pad) clamp(56px, 8vw, 110px); }
+.lp-hero h1 { font-size: clamp(2.3rem, 4.6vw, 4rem); line-height: 1.02; }
+.lp-hero__img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.lp-block { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) clamp(64px, 9vw, 120px); }
+.lp-list { list-style: none; counter-reset: l; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 0 32px; border-top: 1.5px solid var(--navy); }
+.lp-list li { counter-increment: l; padding: 24px 0 28px; border-bottom: 1px solid var(--stone); }
+.lp-list h3 { color: var(--navy); display: flex; gap: 12px; align-items: baseline; }
+.lp-list h3::before { content: counter(l); font-weight: 300; color: var(--mist); font-size: 1.4rem; }
+.lp-list p { margin-top: 10px; color: #3c4a54; font-size: .97rem; }
+.lp-why { background: var(--pale); margin-bottom: clamp(64px, 9vw, 120px); }
+.lp-why__inner { max-width: var(--max); margin: 0 auto; padding: clamp(56px, 8vw, 100px) var(--pad); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 5vw, 80px); }
+.lp-why p { font-size: 1.12rem; color: #3c4a54; }
+.lp-prjs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 36px; }
+.lp-prj { position: relative; display: block; text-decoration: none; color: var(--navy); }
+.lp-prj img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.lp-prj span { display: block; margin-top: 10px; font-weight: 500; }
+.lp-block .srv-list { margin-top: 32px; }
+.lp-cta { background: var(--navy); color: #fff; padding: clamp(56px, 8vw, 100px) max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad))); }
+.lp-cta p { margin: 16px 0 28px; color: #c9d6df; }
+.lp-more { max-width: var(--max); margin: 0 auto; padding: clamp(48px, 6vw, 80px) var(--pad); display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: baseline; }
+.lp-more h2 { font-size: 1.2rem; width: 100%; max-width: none; }
+.lp-more a { color: var(--navy); font-weight: 500; text-underline-offset: 4px; }
+@media (max-width: 1020px) {
+  .lp-hero, .lp-why__inner { grid-template-columns: 1fr; }
+  .lp-prjs { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .lp-prjs { grid-template-columns: 1fr; }
+  .lp-hero .hero__actions .btn { width: 100%; }
 }
