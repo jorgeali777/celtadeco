@@ -38,7 +38,48 @@
     }, 3000);
   }
   const photo = $('.compare__photo');
-  if (photo.complete) reveal(); else photo.addEventListener('load', reveal, { once: true });
+  const whenVisible = () => {
+    if (!('IntersectionObserver' in window)) return reveal();
+    const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); reveal(); } }, { threshold: .35 });
+    io.observe(cmp);
+  };
+  if (photo.complete) whenVisible(); else photo.addEventListener('load', whenVisible, { once: true });
+
+  /* ---------- Sectores: cinta en movimiento ---------- */
+  const sec = $('.sectors');
+  if (sec && !reduce) {
+    const wrap = document.createElement('div');
+    wrap.className = 'sectors is-running';
+    sec.className = 'sectors__run';
+    sec.parentNode.insertBefore(wrap, sec);
+    wrap.appendChild(sec);
+    const items = [...sec.children];
+    for (let k = 0; k < 3; k++) items.forEach(li => {
+      const c = li.cloneNode(true);
+      c.setAttribute('aria-hidden', 'true');
+      c.querySelectorAll('a').forEach(a => a.tabIndex = -1);
+      sec.appendChild(c);
+    });
+  }
+
+  /* ---------- Franja: parallax ---------- */
+  const band = $('.band'), bandImg = $('.band__img');
+  if (band) {
+    if ('IntersectionObserver' in window) {
+      const bo = new IntersectionObserver(es => { if (es[0].isIntersecting) { band.classList.add('is-in'); bo.disconnect(); } }, { threshold: .3 });
+      bo.observe(band);
+    } else band.classList.add('is-in');
+    if (!reduce) {
+      const par = () => {
+        const r = band.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > innerHeight) return;
+        const p = (r.top + r.height / 2 - innerHeight / 2) / (innerHeight + r.height);
+        bandImg.style.transform = 'translate3d(0, ' + (p * -18).toFixed(2) + '%, 0)';
+      };
+      addEventListener('scroll', () => requestAnimationFrame(par), { passive: true });
+      par();
+    }
+  }
 
   /* ---------- Fotos: barrido al entrar en pantalla ---------- */
   const wipes = $$('.wipe');
@@ -48,13 +89,70 @@
     wipes.forEach(w => io.observe(w));
   }
 
-  /* ---------- Filtro de proyectos ---------- */
+  /* ---------- Proyectos: carrusel ---------- */
   const grid = $('.grid');
+  const L = lang === 'en' ? { view: 'View project', prev: 'Previous project', next: 'Next project' } : { view: 'Ver proyecto', prev: 'Proyecto anterior', next: 'Proyecto siguiente' };
+  $$('.tile', grid).forEach((tile, i) => {
+    const im = $('img', tile);
+    const box = document.createElement('span');
+    box.className = 'tile__img';
+    box.dataset.view = L.view;
+    tile.insertBefore(box, im);
+    box.appendChild(im);
+    box.style.aspectRatio = im.getAttribute('width') + ' / ' + im.getAttribute('height');
+    const small = im.getAttribute('src');
+    im.srcset = small + ' 760w, ' + small.replace('-s.webp', '.webp') + ' 1800w';
+    im.sizes = '(max-width: 640px) 90vw, 60vw';
+    const n = document.createElement('span');
+    n.className = 'tile__n';
+    n.textContent = String(i + 1).padStart(2, '0');
+    $('.tile__meta', tile).prepend(n);
+  });
+  const arrow = d => '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="' + d + '" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+  const tools = document.createElement('div');
+  tools.className = 'projects__tools';
+  const pnav = document.createElement('div');
+  pnav.className = 'pnav';
+  pnav.innerHTML = '<button type="button" aria-label="' + L.prev + '">' + arrow('M12 4l-6 6 6 6') + '</button><button type="button" aria-label="' + L.next + '">' + arrow('M8 4l6 6-6 6') + '</button>';
+  const filt = $('.filter');
+  filt.parentNode.insertBefore(tools, filt);
+  tools.append(filt, pnav);
+  const pbar = document.createElement('div');
+  pbar.className = 'pbar';
+  pbar.setAttribute('aria-hidden', 'true');
+  pbar.innerHTML = '<span></span>';
+  grid.after(pbar);
+  const [bPrev, bNext] = $$('button', pnav);
+  const step = () => { const t = $$('.tile', grid).find(x => !x.hidden); return t ? t.offsetWidth + 20 : 400; };
+  bPrev.addEventListener('click', () => grid.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' }));
+  bNext.addEventListener('click', () => grid.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }));
+  const pUpdate = () => {
+    const max = grid.scrollWidth - grid.clientWidth;
+    const vis = grid.clientWidth / grid.scrollWidth;
+    const pp = max > 0 ? vis + (1 - vis) * (grid.scrollLeft / max) : 1;
+    pbar.style.setProperty('--pp', pp.toFixed(3));
+    bPrev.disabled = grid.scrollLeft < 4;
+    bNext.disabled = grid.scrollLeft > max - 4;
+  };
+  grid.addEventListener('scroll', () => requestAnimationFrame(pUpdate), { passive: true });
+  addEventListener('resize', pUpdate);
+  addEventListener('load', pUpdate);
+  pUpdate();
+  /* arrastrar con el ratón */
+  let drag = null, moved = false;
+  grid.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; drag = { x: e.clientX, l: grid.scrollLeft }; moved = false; });
+  addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x; if (Math.abs(dx) > 5) { moved = true; grid.style.scrollSnapType = 'none'; grid.scrollLeft = drag.l - dx; } });
+  addEventListener('pointerup', () => { if (!drag) return; drag = null; grid.style.scrollSnapType = ''; });
+  grid.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+  grid.addEventListener('dragstart', e => e.preventDefault());
+
+  /* ---------- Filtro de proyectos ---------- */
   $$('.filter button').forEach(btn => btn.addEventListener('click', () => {
     const c = btn.dataset.city;
     $$('.filter button').forEach(b => b.setAttribute('aria-pressed', b === btn));
     grid.classList.toggle('is-filtered', c !== 'all');
     $$('.tile', grid).forEach(tile => (tile.hidden = c !== 'all' && tile.dataset.city !== c));
+    grid.scrollLeft = 0; pUpdate();
   }));
 
   /* ---------- Galería ---------- */
