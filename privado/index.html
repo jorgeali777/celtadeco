@@ -67,7 +67,7 @@ footer{padding:16px 22px calc(env(safe-area-inset-bottom,0px) + 16px);font-size:
     <p class="eyebrow">Zona privada</p>
     <h1 id="lTitle">Entrar</h1>
     <p class="muted" id="lLead">Acceso solo para Celta Deco.</p>
-    <p class="test" id="testNote" hidden>Versión de prueba: tu acceso y tus datos se guardan solo en este navegador. Aún no está conectada a la nube.</p>
+    <p class="test" id="testNote" hidden>Versión de prueba: el acceso se guarda solo en este navegador. Aún no está conectado a la nube.</p>
     <label>Correo<input type="email" id="email" autocomplete="username" inputmode="email" required></label>
     <label>Contraseña<span class="pw"><input type="password" id="pw" autocomplete="current-password" required minlength="10"><button type="button" data-show="pw">Ver</button></span></label>
     <label id="pw2L" hidden>Repite la contraseña<span class="pw"><input type="password" id="pw2" autocomplete="new-password" minlength="10"><button type="button" data-show="pw2">Ver</button></span></label>
@@ -96,11 +96,12 @@ footer{padding:16px 22px calc(env(safe-area-inset-bottom,0px) + 16px);font-size:
       <div><p class="eyebrow">Zona privada</p><h1>Hola, Jorge</h1></div>
       <button class="btn ghost" id="out">Salir</button>
     </div>
-    <p class="test" id="testNote2" hidden>Versión de prueba: los datos se guardan solo en este navegador.</p>
+    <p class="test" id="testNote2" hidden>Versión de prueba: el acceso se guarda solo en este navegador.</p>
     <div class="apps">
-      <a class="app" href="horas/"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Horas</b><span>Cronómetro, horas, gastos, kilómetros y previsión de facturas por cliente.</span></a>
-      <a class="app" href="planos/"><svg viewBox="0 0 24 24"><path d="M4 20V8h8V4h8v16z"/><path d="M4 14h3M10 20v-3M16 4v3"/></svg><b>Planos</b><span>Planos con muebles a medida, vista 3D, compras y dossier para el cliente.</span></a>
+      <a class="app" id="aHoras" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Horas</b><span>Cronómetro, horas, gastos, kilómetros y previsión de facturas por cliente.</span></a>
+      <a class="app" id="aPlanos" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20V8h8V4h8v16z"/><path d="M4 14h3M10 20v-3M16 4v3"/></svg><b>Planos</b><span>Planos con muebles a medida, vista 3D, compras y dossier para el cliente.</span></a>
     </div>
+    <p class="muted">Se abren en Claude con tu cuenta, así tus datos siguen sincronizados en el iPhone, en el Mac y con Claude.</p>
     <p class="muted" id="who"></p>
   </div>
 </main>
@@ -112,7 +113,8 @@ footer{padding:16px 22px calc(env(safe-area-inset-bottom,0px) + 16px);font-size:
   const A = window.CeltaAuth, $ = s => document.querySelector(s);
   const views = ["vLoading", "vLogin", "vVerify", "vHome"];
   const show = v => views.forEach(x => $("#" + x).hidden = x !== v);
-  const back = new URLSearchParams(location.search).get("volver");
+  const APPS = (window.CELTA_PRIVADO || {}).apps || {};
+  $("#aHoras").href = APPS.horas || "#"; $("#aPlanos").href = APPS.planos || "#";
   let creating = false;
   if (A.mode === "prueba") { $("#testNote").hidden = false; $("#testNote2").hidden = false; }
   if (A.domain) $("#email").placeholder = "tu.nombre@" + A.domain;
@@ -129,12 +131,11 @@ footer{padding:16px 22px calc(env(safe-area-inset-bottom,0px) + 16px);font-size:
     $("#forgot").hidden = c; say($("#lMsg"));
   }
   function route(u) {
-    if (!u) { show("vLogin"); return; }
+    if (!u) { if (creating) setMode(false); show("vLogin"); return; }
     if (!A.usable(u)) {
       if (!u.verified) { $("#vEmail").textContent = u.email; show("vVerify"); return; }
       A.signOut(); say($("#lMsg"), A.message("no-permitido")); show("vLogin"); return;
     }
-    if (back === "horas" || back === "planos") { location.replace(back + "/"); return; }
     $("#who").textContent = "Has entrado como " + u.email + (A.mode === "prueba" ? " · modo prueba" : "");
     show("vHome");
   }
