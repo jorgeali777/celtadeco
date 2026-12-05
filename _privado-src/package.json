@@ -1,0 +1,10 @@
+{
+  "name": "celtadeco-privado",
+  "private": true,
+  "description": "Código de la zona privada. Genera ../privado/privado.js",
+  "scripts": {
+    "build": "esbuild privado.js --bundle --format=iife --minify --target=es2020 --legal-comments=none --outfile=../privado/privado.js"
+  },
+  "dependencies": { "firebase": "13.4.0" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}

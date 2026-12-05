@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Acceso privado | Celta Deco</title>
+<meta name="theme-color" content="#163F5E">
+<link rel="icon" type="image/png" href="../brand/favicon.png">
+<link rel="apple-touch-icon" href="../brand/icon-512.png">
+<style>
+@font-face{font-family:"Montserrat";src:url("../fonts/montserrat-var.woff") format("woff");font-weight:100 900;font-display:swap}
+:root{--navy:#163F5E;--mist:#6F8FA5;--stone:#D6D4CE;--paper:#F4F1EA;--fg:#1E2930;--muted:#5E6E7A;--line:#DCE1E5;--bad:#A63D32;--ok:#2F7A55;
+  --f:"Avenir Next","Montserrat",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:var(--f);color:var(--fg);background:var(--paper);display:grid;min-height:100dvh;grid-template-rows:auto 1fr auto;font-size:15px;line-height:1.45}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 18px) 22px 18px}
+header img{height:52px;width:auto;display:block}
+header a.back{color:var(--muted);font-size:13px;text-decoration:none;font-weight:600}
+main{display:grid;place-items:center;padding:10px 18px 30px}
+.card{width:min(440px,100%);background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 24px;display:grid;gap:14px;box-shadow:0 18px 40px rgba(22,63,94,.08)}
+.card.wide{width:min(760px,100%)}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--mist);margin:0}
+h1{margin:0;font-size:24px;font-weight:700;color:var(--navy);letter-spacing:-.01em}
+p{margin:0}
+.muted{color:var(--muted);font-size:14px}
+label{display:grid;gap:6px;font-size:12px;font-weight:700;color:var(--muted)}
+input{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:11px;padding:12px;color:var(--fg);background:#fff;width:100%}
+input:focus{outline:2px solid var(--navy);outline-offset:1px}
+.pw{position:relative}.pw button{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--muted);font:inherit;font-size:12px;font-weight:700;padding:8px;cursor:pointer}
+.btn{font:inherit;font-weight:700;font-size:15px;border-radius:12px;padding:13px 16px;border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;text-align:center;text-decoration:none}
+.btn:disabled{opacity:.55;cursor:wait}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--line)}
+.link{border:0;background:none;padding:0;font:inherit;font-size:13px;font-weight:600;color:var(--navy);cursor:pointer;text-decoration:underline;text-underline-offset:3px;justify-self:start}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.msg{font-size:13.5px;font-weight:600;border-radius:10px;padding:10px 12px;display:none}
+.msg.on{display:block}.msg.bad{background:#F6E1DE;color:var(--bad)}.msg.ok{background:#E2F1E8;color:var(--ok)}
+.test{background:#F7ECD9;color:#7A4E0C;border-radius:12px;padding:10px 12px;font-size:13px;font-weight:600}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:600px){.apps{grid-template-columns:1fr}}
+.app{display:grid;gap:8px;padding:20px;border-radius:16px;text-decoration:none;color:var(--fg);border:1px solid var(--line);background:#fff;transition:transform .15s,box-shadow .15s}
+.app:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(22,63,94,.12)}
+.app svg{width:34px;height:34px;fill:none;stroke:var(--navy);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.app b{font-size:18px;color:var(--navy)}
+.app span{font-size:13.5px;color:var(--muted)}
+.app:first-child{background:var(--navy);border-color:var(--navy)}
+.app:first-child svg{stroke:#fff}.app:first-child b{color:#fff}.app:first-child span{color:#C9D6E0}
+footer{padding:16px 22px calc(env(safe-area-inset-bottom,0px) + 16px);font-size:12px;color:var(--muted);text-align:center}
+[hidden]{display:none!important}
+</style>
+<script src="config.js"></script>
+<script src="privado.js"></script>
+</head>
+<body>
+<header>
+  <a href="../"><img src="../brand/logo-navy.png" width="146" height="52" alt="Celta Deco"></a>
+  <a class="back" href="../">← Volver a la web</a>
+</header>
+
+<main>
+  <!-- cargando -->
+  <div class="card" id="vLoading"><p class="muted">Cargando…</p></div>
+
+  <!-- entrar / crear acceso -->
+  <form class="card" id="vLogin" hidden novalidate>
+    <p class="eyebrow">Zona privada</p>
+    <h1 id="lTitle">Entrar</h1>
+    <p class="muted" id="lLead">Acceso solo para Celta Deco.</p>
+    <p class="test" id="testNote" hidden>Versión de prueba: el acceso se guarda solo en este navegador. Aún no está conectado a la nube.</p>
+    <label>Correo<input type="email" id="email" autocomplete="username" inputmode="email" required></label>
+    <label>Contraseña<span class="pw"><input type="password" id="pw" autocomplete="current-password" required minlength="10"><button type="button" data-show="pw">Ver</button></span></label>
+    <label id="pw2L" hidden>Repite la contraseña<span class="pw"><input type="password" id="pw2" autocomplete="new-password" minlength="10"><button type="button" data-show="pw2">Ver</button></span></label>
+    <p class="muted" id="pwHint" hidden>Mínimo 10 caracteres. Mejor una frase que puedas recordar.</p>
+    <div class="msg" id="lMsg" role="alert"></div>
+    <button class="btn" id="lGo" type="submit">Entrar</button>
+    <div class="row">
+      <button class="link" type="button" id="toggle">Crear mi acceso</button>
+      <button class="link" type="button" id="forgot">He olvidado la contraseña</button>
+    </div>
+  </form>
+
+  <!-- confirmar correo -->
+  <div class="card" id="vVerify" hidden>
+    <p class="eyebrow">Un paso más</p>
+    <h1>Confirma tu correo</h1>
+    <p class="muted">Te hemos enviado un enlace a <b id="vEmail"></b>. Ábrelo y vuelve aquí.</p>
+    <div class="msg" id="vMsg" role="alert"></div>
+    <button class="btn" id="vDone">Ya lo he confirmado</button>
+    <div class="row"><button class="link" id="vResend">Reenviar el enlace</button><button class="link" id="vOut">Salir</button></div>
+  </div>
+
+  <!-- panel -->
+  <div class="card wide" id="vHome" hidden>
+    <div class="row">
+      <div><p class="eyebrow">Zona privada</p><h1>Hola, Jorge</h1></div>
+      <button class="btn ghost" id="out">Salir</button>
+    </div>
+    <p class="test" id="testNote2" hidden>Versión de prueba: el acceso se guarda solo en este navegador.</p>
+    <div class="apps">
+      <a class="app" id="aHoras" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Horas</b><span>Cronómetro, horas, gastos, kilómetros y previsión de facturas por cliente.</span></a>
+      <a class="app" id="aPlanos" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20V8h8V4h8v16z"/><path d="M4 14h3M10 20v-3M16 4v3"/></svg><b>Planos</b><span>Planos con muebles a medida, vista 3D, compras y dossier para el cliente.</span></a>
+    </div>
+    <p class="muted">Se abren en Claude con tu cuenta, así tus datos siguen sincronizados en el iPhone, en el Mac y con Claude.</p>
+    <p class="muted" id="who"></p>
+  </div>
+</main>
+
+<footer>Celta Deco · Zona privada</footer>
+
+<script>
+(() => {
+  const A = window.CeltaAuth, $ = s => document.querySelector(s);
+  const views = ["vLoading", "vLogin", "vVerify", "vHome"];
+  const show = v => views.forEach(x => $("#" + x).hidden = x !== v);
+  const APPS = (window.CELTA_PRIVADO || {}).apps || {};
+  $("#aHoras").href = APPS.horas || "#"; $("#aPlanos").href = APPS.planos || "#";
+  let creating = false;
+  if (A.mode === "prueba") { $("#testNote").hidden = false; $("#testNote2").hidden = false; }
+  if (A.domain) $("#email").placeholder = "tu.nombre@" + A.domain;
+
+  const say = (el, txt, ok) => { el.textContent = txt || ""; el.className = "msg" + (txt ? " on " + (ok ? "ok" : "bad") : ""); };
+  function setMode(c) {
+    creating = c;
+    $("#lTitle").textContent = c ? "Crear mi acceso" : "Entrar";
+    $("#lLead").textContent = c ? "Regístrate con tu correo de Celta Deco y elige tu contraseña. Solo tú la sabrás." : "Acceso solo para Celta Deco.";
+    $("#pw2L").hidden = !c; $("#pwHint").hidden = !c;
+    $("#pw").autocomplete = c ? "new-password" : "current-password";
+    $("#lGo").textContent = c ? "Crear acceso" : "Entrar";
+    $("#toggle").textContent = c ? "Ya tengo acceso: entrar" : "Crear mi acceso";
+    $("#forgot").hidden = c; say($("#lMsg"));
+  }
+  function route(u) {
+    if (!u) { if (creating) setMode(false); show("vLogin"); return; }
+    if (!A.usable(u)) {
+      if (!u.verified) { $("#vEmail").textContent = u.email; show("vVerify"); return; }
+      A.signOut(); say($("#lMsg"), A.message("no-permitido")); show("vLogin"); return;
+    }
+    $("#who").textContent = "Has entrado como " + u.email + (A.mode === "prueba" ? " · modo prueba" : "");
+    show("vHome");
+  }
+  document.addEventListener("click", e => { const b = e.target.closest("[data-show]"); if (!b) return; const i = $("#" + b.dataset.show); i.type = i.type === "password" ? "text" : "password"; b.textContent = i.type === "password" ? "Ver" : "Ocultar"; });
+  $("#toggle").onclick = () => setMode(!creating);
+  $("#forgot").onclick = async () => {
+    const email = $("#email").value;
+    if (!email) { say($("#lMsg"), "Escribe tu correo y vuelve a pulsar."); return; }
+    try { await A.reset(email); say($("#lMsg"), "Te hemos enviado un enlace para crear una contraseña nueva.", true); }
+    catch (err) { say($("#lMsg"), err.code === "prueba-reset" ? "En la versión de prueba no se puede recuperar la contraseña." : A.message(err.code)); }
+  };
+  $("#vLogin").addEventListener("submit", async e => {
+    e.preventDefault(); say($("#lMsg"));
+    const email = $("#email").value, pw = $("#pw").value;
+    if (!email || !pw) { say($("#lMsg"), "Escribe tu correo y tu contraseña."); return; }
+    if (creating && pw !== $("#pw2").value) { say($("#lMsg"), "Las dos contraseñas no coinciden."); return; }
+    $("#lGo").disabled = true;
+    try { creating ? await A.register(email, pw) : await A.signIn(email, pw); $("#pw").value = $("#pw2").value = ""; }
+    catch (err) { say($("#lMsg"), A.message(err.code)); }
+    $("#lGo").disabled = false;
+  });
+  $("#vDone").onclick = async () => { await A.refresh().catch(() => {}); if (!A.usable(A.user)) say($("#vMsg"), "Todavía no aparece confirmado. Abre el enlace del correo."); };
+  $("#vResend").onclick = async () => { try { await A.resend(); say($("#vMsg"), "Enlace reenviado.", true); } catch (e) { say($("#vMsg"), A.message(e.code)); } };
+  $("#vOut").onclick = $("#out").onclick = () => A.signOut();
+  document.addEventListener("celta:auth", e => route(e.detail));
+  A.ready().then(route);
+})();
+</script>
+</body>
+</html>
