@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /privado/
 
 Sitemap: https://celtadeco.com/sitemap.xml
