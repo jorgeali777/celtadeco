@@ -555,14 +555,3 @@ h2 { font-size: clamp(2.1rem, 4.4vw, 4rem); line-height: 1; letter-spacing: -0.0
   .js .hero h1, .js .hero__lead, .js .hero__actions, .js .band__quote { opacity: 1; transform: none; }
 }
 
-/* Menú desplegable (pantallas estrechas) */
-.menu-btn { display: none; align-items: center; gap: 8px; min-height: 42px; padding: 0 14px; border: 1.5px solid var(--navy); border-radius: 2px; background: #fff; color: var(--navy); font: 500 .95rem/1 var(--font); cursor: pointer; }
-.menu-btn .menu-burger { display: none; }
-.menu-btn svg { width: 12px; height: 8px; transition: transform .25s var(--ease); }
-.menu-btn.is-open svg { transform: rotate(180deg); }
-.menu-drop { position: absolute; top: 100%; right: var(--pad); min-width: 220px; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--pale); box-shadow: 0 18px 40px rgba(20, 35, 48, .14); padding: 8px 0; }
-.menu-drop[hidden] { display: none; }
-.menu-drop a { text-decoration: none; font-weight: 500; padding: 12px 20px; color: var(--navy); }
-.menu-drop a:hover, .menu-drop a:focus-visible { background: var(--pale); }
-@media (max-width: 1020px) { .menu-btn { display: inline-flex; } }
-@media (max-width: 640px) { .top .btn--sm { white-space: nowrap; } .menu-btn { padding: 0 10px; } .menu-btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .menu-btn svg:not(.menu-burger) { display: none; } .menu-btn .menu-burger { display: block; width: 18px; height: 12px; } .menu-drop { left: var(--pad); right: var(--pad); } }
