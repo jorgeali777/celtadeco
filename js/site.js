@@ -168,12 +168,13 @@
   $$('.tile').forEach(tile => tile.addEventListener('click', () => {
     const { set, n, name } = tile.dataset;
     const skip = (tile.dataset.skip || '').split(',').map(Number);
+    const base = $('img', tile).getAttribute('src').replace(/[^/]*$/, '');
     track.innerHTML = '';
     for (let i = 1; i <= +n; i++) {
       if (skip.includes(i)) continue;
       const id = String(i).padStart(2, '0');
       const im = new Image();
-      im.src = `img/${set}-${id}.webp`;
+      im.src = `${base}${set}-${id}.webp`;
       im.alt = `${name}, ${t('photo')} ${track.children.length + 1}`;
       im.decoding = 'async';
       track.appendChild(im);
