@@ -394,7 +394,7 @@ html[lang="es"] .lang [data-l="es"], html[lang="en"] .lang [data-l="en"] { backg
 .lp-more h2 { font-size: 1.2rem; width: 100%; max-width: none; }
 .lp-more a { color: var(--navy); font-weight: 500; text-underline-offset: 4px; }
 /* Project pages */
-.prj-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; border-top: 1.5px solid var(--navy); padding-top: 16px; }
+.prj-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; border-top: 1.5px solid var(--navy); padding-top: 16px; }
 .prj-facts dt { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--mist); }
 .prj-facts dd { margin: 4px 0 0; color: var(--navy); font-weight: 500; }
 .prj-text { margin-top: 20px; max-width: 68ch; font-size: 1.08rem; color: #3c4a54; }
