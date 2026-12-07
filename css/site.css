@@ -404,6 +404,9 @@ html[lang="es"] .lang [data-l="es"], html[lang="en"] .lang [data-l="en"] { backg
 .prj-index .hero__lead { max-width: 60ch; }
 .lp-prj small { display: block; margin-top: 2px; color: var(--mist); font-size: .88rem; }
 .prj-more { max-width: var(--max); margin: 28px auto 0; padding: 0 var(--pad); }
+.lp-list--plain h3::before { content: none; }
+.lp-list--plain h3 { font-size: 1.6rem; font-weight: 400; }
+.lp-list p a { color: var(--navy); text-underline-offset: 3px; }
 .prj-more a { color: var(--navy); font-weight: 500; text-underline-offset: 4px; }
 @media (max-width: 640px) { .prj-facts { grid-template-columns: 1fr; } }
 @media (max-width: 1020px) {
