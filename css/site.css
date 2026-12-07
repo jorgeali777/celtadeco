@@ -640,3 +640,11 @@ h2 { font-size: clamp(2.1rem, 4.4vw, 4rem); line-height: 1; letter-spacing: -0.0
   .art-item { grid-template-columns: 1fr; }
   .art-table td:first-child { white-space: normal; }
 }
+
+/* Cabecera con 6 enlaces: sin saltos de línea en portátiles pequeños */
+.top__nav a, .top__end .btn { white-space: nowrap; }
+@media (min-width: 1021px) and (max-width: 1240px) {
+  .top__nav { gap: 18px; }
+  .top__nav a { font-size: .92rem; }
+  .top__end { gap: 10px; }
+}
