@@ -96,6 +96,8 @@ CIUDADES = [
 
 GUIAS = [
 ("../articulos/renovar-habitaciones-hotel-sin-cerrar/", "Cómo renovar las habitaciones de un hotel sin cerrar"),
+("../articulos/habitacion-modelo-hotel/", "Habitación modelo de hotel"),
+("../articulos/checklist-apertura-hotel-interiorismo/", "Checklist de apertura de un hotel"),
 ("../articulos/ffe-hoteles-madrid-barcelona/", "FF&amp;E para hoteles en Madrid y Barcelona"),
 ("../articulos/como-equipar-un-aparthotel/", "Cómo equipar un aparthotel"),
 ]
