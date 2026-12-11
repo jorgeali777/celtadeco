@@ -4,6 +4,167 @@
 ARTICULOS = [
 # ---------------------------------------------------------------------------
 {
+"fecha": "2026-12-11",
+"img": "alfonso-xiii-05", "img_w": 1400, "img_h": 933,
+"es": {
+"slug": "renovar-habitaciones-hotel-sin-cerrar",
+"title": "Cómo renovar las habitaciones de un hotel sin cerrar: fases, compras y plazos",
+"desc": "Cómo planificar la renovación de las habitaciones de un hotel por fases, sin cerrar: qué se cambia y qué se conserva, cuándo comprar, cómo convivir con los huéspedes y qué cambia en Madrid y Barcelona.",
+"h1": "Cómo renovar las habitaciones de un hotel sin cerrar",
+"kicker": "Guía · Hoteles · Madrid y Barcelona",
+"lead": "Cerrar un hotel para renovarlo es perder meses de ingresos. Por fases, el hotel sigue vendiendo mientras se renueva. Así se divide el trabajo, cuándo hay que comprar y cómo se evita que los huéspedes lo noten.",
+"alt": "Dormitorio renovado con textiles e iluminación nuevos, Madrid",
+"card": "Fases, compras y convivencia con los huéspedes para renovar las habitaciones sin dejar de vender.",
+"secciones": [
+("por-que", "Por qué renovar por fases", """
+<p>Un hotel que cierra para renovar deja de facturar desde el primer día y tiene que volver a posicionarse al reabrir. Renovando por fases, solo se retira de la venta un bloque de habitaciones cada vez y el resto sigue operando con normalidad.</p>
+<p>A cambio, la renovación por fases exige más planificación: compras escalonadas, almacenaje, horarios de trabajo compatibles con los huéspedes y un equipo que monte siempre igual de bien la primera habitación que la última.</p>
+"""),
+("que-cambia", "Qué se cambia y qué se conserva", """
+<p>Antes de dividir el hotel en fases conviene decidir el alcance. En una renovación de interiorismo, sin obra de distribución, lo habitual es esto:</p>
+<div class="art-table"><table>
+<thead><tr><th>Elemento</th><th>Suele renovarse</th><th>Suele conservarse</th></tr></thead>
+<tbody>
+<tr><td>Textiles</td><td>Cortinas, estores, cabeceros tapizados, plaids, cojines</td><td>Rieles y guías si están en buen estado</td></tr>
+<tr><td>Iluminación</td><td>Lámparas de mesilla, apliques de lectura, lámparas de pie</td><td>Puntos de luz existentes</td></tr>
+<tr><td>Mobiliario</td><td>Mesillas, escritorio, butaca, maletero, espejo</td><td>Armarios empotrados, a los que se les cambian frentes o tiradores</td></tr>
+<tr><td>Paredes</td><td>Pintura, papel o revestimiento detrás del cabecero</td><td>Tabiquería y distribución</td></tr>
+<tr><td>Baño</td><td>Espejo, accesorios, iluminación decorativa</td><td>Sanitarios y alicatado si funcionan</td></tr>
+</tbody></table></div>
+<p>Cuanto más se conserva, más corta es cada fase. Lo que cambia la percepción del huésped está sobre todo en los textiles, la iluminación y la pared del cabecero.</p>
+"""),
+("fases", "Cómo se divide el hotel en fases", """
+<ol class="lp-list art-steps">
+<li><h3>Habitación modelo</h3><p>Una habitación terminada al completo, revisada con la dirección del hotel y con el equipo de limpieza antes de comprar para el resto.</p></li>
+<li><h3>Bloques por planta</h3><p>Renovar por plantas concentra el ruido y el movimiento de material, y deja el resto del hotel tranquilo. Si una planta es muy grande, se divide en dos alas.</p></li>
+<li><h3>Tamaño de cada fase</h3><p>Lo marca cuántas habitaciones puede retirar de la venta el hotel sin perder ocupación, y cuántas puede montar el equipo en una semana.</p></li>
+<li><h3>Devolución a la venta</h3><p>Cada habitación se revisa con una checklist y se entrega a recepción antes de pasar al siguiente bloque.</p></li>
+</ol>
+"""),
+("compras", "Cuándo hay que comprar", """
+<p>El error más caro es empezar la primera fase sin tener aseguradas las compras de las siguientes. Si una referencia se agota a mitad de renovación, el hotel acaba con dos estilos de habitación.</p>
+<ul class="art-points">
+<li><strong>Todo el pedido, entregas por fases.</strong> Se cierra la cantidad total con el proveedor y se pactan entregas escalonadas. Asegura que todas las habitaciones queden iguales.</li>
+<li><strong>Piezas a medida al principio.</strong> Cabeceros, cortinas y estores a medida tienen los plazos más largos: se piden en cuanto la habitación modelo está aprobada.</li>
+<li><strong>Almacenaje.</strong> Pocos hoteles tienen sitio para guardar el mobiliario de varias plantas. Se calcula cuánto cabe y se ajustan las entregas a eso.</li>
+<li><strong>Reposición.</strong> Se compra un pequeño excedente de lo que más se rompe o mancha: tapizados, lámparas, cojines.</li>
+</ul>
+"""),
+("huespedes", "Cómo convivir con los huéspedes", """
+<ul class="art-points">
+<li><strong>Horarios.</strong> Los trabajos con ruido, en horario de día y lejos de la hora del desayuno y del check-in.</li>
+<li><strong>Habitaciones colchón.</strong> Las habitaciones contiguas a la zona de trabajo se venden en último lugar o se bloquean.</li>
+<li><strong>Recorridos.</strong> El material entra y sale por el ascensor de servicio o en franjas sin huéspedes, con los pasillos protegidos.</li>
+<li><strong>Recepción informada.</strong> Recepción sabe cada día qué planta está en obra y qué habitaciones vuelven a la venta, para asignar bien y responder si alguien pregunta.</li>
+<li><strong>Limpieza final.</strong> Ninguna habitación vuelve a la venta sin limpieza a fondo y sin revisión del equipo del hotel.</li>
+</ul>
+"""),
+("madrid-barcelona", "Madrid y Barcelona", """
+<p>El mejor momento para renovar es cuando la ocupación baja. En los hoteles de Madrid orientados a negocio y congresos, el verano suele ser más flojo; en Barcelona, con más peso del turismo vacacional, los meses de invierno. Pero cada hotel tiene su curva y la referencia es siempre su propia ocupación del año anterior.</p>
+<p>En las dos ciudades hay que planificar las entregas por las zonas de bajas emisiones y los horarios de carga y descarga, y medir los accesos de los edificios antiguos antes de elegir piezas grandes. Lo explico con más detalle en las páginas de <a href="{R}interiorismo-hoteles-madrid/">interiorismo para hoteles en Madrid</a> y de <a href="{R}interiorismo-hoteles-barcelona/">interiorismo para hoteles en Barcelona</a>.</p>
+"""),
+("checklist", "Antes de empezar la primera fase", """
+<ul class="art-check">
+<li>Alcance cerrado: qué se cambia y qué se conserva en cada tipo de habitación.</li>
+<li>Habitación modelo aprobada por dirección y por limpieza.</li>
+<li>Pedido total confirmado, con calendario de entregas por fase.</li>
+<li>Sitio para almacenar el material de al menos una fase.</li>
+<li>Calendario de bloqueos acordado con revenue y recepción.</li>
+<li>Horarios de trabajo y recorridos del material definidos.</li>
+<li>Checklist de entrega de cada habitación.</li>
+</ul>
+"""),
+],
+"faq": [
+("¿Se puede renovar un hotel sin cerrarlo?", "Sí. Se retira de la venta un bloque de habitaciones, normalmente por plantas, se renueva y se devuelve a la venta antes de pasar al siguiente. El resto del hotel sigue operando."),
+("¿Cuántas habitaciones se renuevan a la vez?", "Depende de cuántas puede dejar de vender el hotel sin perder ocupación y de cuántas puede montar el equipo cada semana. Se decide con revenue y dirección antes de empezar."),
+("¿Cuándo hay que hacer el pedido?", "En cuanto la habitación modelo está aprobada, y por la cantidad total de la renovación, con entregas escalonadas por fase, para que todas las habitaciones queden iguales."),
+("¿Haces también la obra?", "No. Trabajo sobre interiores existentes, sin cambios de distribución ni estructura. Si la renovación incluye obra, me coordino con el equipo técnico del hotel."),
+],
+"proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-03", "Alfonso XIII, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
+"servicios": [("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles")],
+},
+"en": {
+"slug": "renovate-hotel-rooms-without-closing",
+"title": "How to renovate hotel rooms without closing: phasing, purchasing and timelines",
+"desc": "How to plan a phased hotel room renovation without closing: what to replace and what to keep, when to buy, how to work around guests and what changes in Madrid and Barcelona.",
+"h1": "How to renovate hotel rooms without closing",
+"kicker": "Guide · Hotels · Madrid and Barcelona",
+"lead": "Closing a hotel to renovate means losing months of revenue. Done in phases, the hotel keeps selling while it is renovated. This is how the work is split, when to buy and how to keep guests from noticing.",
+"alt": "Renovated bedroom with new textiles and lighting, Madrid",
+"card": "Phasing, purchasing and working around guests to renovate rooms without stopping sales.",
+"secciones": [
+("why", "Why renovate in phases", """
+<p>A hotel that closes to renovate stops earning on day one and has to reposition itself when it reopens. In phases, only one block of rooms is taken off sale at a time and the rest of the hotel keeps operating as usual.</p>
+<p>In exchange, a phased renovation needs more planning: staggered purchasing, storage, working hours that suit the guests and a team that installs the last room as well as the first.</p>
+"""),
+("scope", "What to replace and what to keep", """
+<p>Before splitting the hotel into phases, decide the scope. In an interior renovation with no layout changes, this is the usual split:</p>
+<div class="art-table"><table>
+<thead><tr><th>Element</th><th>Usually replaced</th><th>Usually kept</th></tr></thead>
+<tbody>
+<tr><td>Textiles</td><td>Curtains, blinds, upholstered headboards, throws, cushions</td><td>Tracks and rails in good condition</td></tr>
+<tr><td>Lighting</td><td>Bedside lamps, reading lights, floor lamps</td><td>Existing light points</td></tr>
+<tr><td>Furniture</td><td>Bedside tables, desk, armchair, luggage rack, mirror</td><td>Built-in wardrobes, with new fronts or handles</td></tr>
+<tr><td>Walls</td><td>Paint, wallpaper or headboard wall finish</td><td>Partitions and layout</td></tr>
+<tr><td>Bathroom</td><td>Mirror, accessories, decorative lighting</td><td>Sanitaryware and tiling if they work</td></tr>
+</tbody></table></div>
+<p>The more you keep, the shorter each phase. What changes the guest's perception is mostly textiles, lighting and the headboard wall.</p>
+"""),
+("phases", "How to split the hotel into phases", """
+<ol class="lp-list art-steps">
+<li><h3>Model room</h3><p>One fully finished room, reviewed with hotel management and housekeeping before buying for the rest.</p></li>
+<li><h3>Blocks by floor</h3><p>Working floor by floor concentrates noise and material movement and leaves the rest of the hotel quiet. A very large floor is split into two wings.</p></li>
+<li><h3>Size of each phase</h3><p>Set by how many rooms the hotel can take off sale without losing occupancy, and how many the team can install in a week.</p></li>
+<li><h3>Back on sale</h3><p>Each room is checked against a checklist and handed to reception before moving to the next block.</p></li>
+</ol>
+"""),
+("purchasing", "When to buy", """
+<p>The most expensive mistake is starting the first phase without securing the purchases for the next ones. If an item sells out halfway through, the hotel ends up with two room styles.</p>
+<ul class="art-points">
+<li><strong>Full order, phased deliveries.</strong> Agree the total quantity with the supplier and stagger deliveries. It guarantees every room ends up the same.</li>
+<li><strong>Custom pieces first.</strong> Made-to-measure headboards, curtains and blinds have the longest lead times: order them as soon as the model room is approved.</li>
+<li><strong>Storage.</strong> Few hotels have room to store furniture for several floors. Work out what fits and match deliveries to it.</li>
+<li><strong>Spares.</strong> Buy a small surplus of what breaks or stains most: upholstery, lamps, cushions.</li>
+</ul>
+"""),
+("guests", "How to work around guests", """
+<ul class="art-points">
+<li><strong>Hours.</strong> Noisy work during the day, away from breakfast and check-in times.</li>
+<li><strong>Buffer rooms.</strong> Rooms next to the work area are sold last or blocked.</li>
+<li><strong>Routes.</strong> Material goes in and out through the service lift or at times without guests, with corridors protected.</li>
+<li><strong>Reception in the loop.</strong> Reception knows every day which floor is being worked on and which rooms are back on sale.</li>
+<li><strong>Final clean.</strong> No room goes back on sale without a deep clean and a check by the hotel team.</li>
+</ul>
+"""),
+("madrid-barcelona", "Madrid and Barcelona", """
+<p>The best time to renovate is when occupancy drops. Business and conference hotels in Madrid are often quieter in summer; in Barcelona, with more leisure tourism, the winter months. But every hotel has its own curve, and the reference is always its own occupancy from the previous year.</p>
+<p>In both cities, deliveries have to be planned around low-emission zones and loading hours, and access in older buildings measured before choosing large pieces. More detail on the <a href="{R}interiorismo-hoteles-madrid/">hotel interior design in Madrid</a> and <a href="{R}interiorismo-hoteles-barcelona/">hotel interior design in Barcelona</a> pages (in Spanish).</p>
+"""),
+("checklist", "Before the first phase starts", """
+<ul class="art-check">
+<li>Scope agreed: what is replaced and what is kept in each room type.</li>
+<li>Model room approved by management and housekeeping.</li>
+<li>Total order confirmed, with a delivery schedule per phase.</li>
+<li>Storage for at least one phase of material.</li>
+<li>Room block calendar agreed with revenue and reception.</li>
+<li>Working hours and material routes defined.</li>
+<li>Handover checklist for each room.</li>
+</ul>
+"""),
+],
+"faq": [
+("Can a hotel be renovated without closing?", "Yes. A block of rooms, usually a floor, is taken off sale, renovated and put back on sale before moving to the next. The rest of the hotel keeps operating."),
+("How many rooms are renovated at once?", "It depends on how many rooms the hotel can stop selling without losing occupancy and how many the team can install each week. It is agreed with revenue and management before starting."),
+("When should the order be placed?", "As soon as the model room is approved, for the full quantity of the renovation, with deliveries staggered by phase so every room ends up the same."),
+("Do you also do the construction work?", "No. I work on existing interiors, without layout or structural changes. If the renovation includes construction, I coordinate with the hotel's technical team."),
+],
+"proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-03", "Alfonso XIII, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
+"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
+},
+},
+# ---------------------------------------------------------------------------
+{
 "fecha": "2026-12-08",
 "img": "fuenlabrada-08", "img_w": 1800, "img_h": 1350,
 "es": {
@@ -61,6 +222,7 @@ ARTICULOS = [
 <li><strong>Normativa turística.</strong> La normativa de la Comunidad de Madrid fija requisitos mínimos por categoría, y el Plan Reside del Ayuntamiento ha cambiado desde 2025 dónde se pueden abrir nuevos alojamientos turísticos. Eso lo resuelven la propiedad y su equipo técnico; yo parto de la categoría y la licencia ya definidas y ajusto el equipamiento a lo que piden.</li>
 <li><strong>Reposición rápida.</strong> Tener tiendas y almacenes de los principales proveedores dentro del área metropolitana permite resolver una rotura o una falta el mismo día, algo que conviene tener en cuenta al elegir referencias.</li>
 </ul>
+<p>Más detalle sobre cómo trabajo allí en <a href="{R}interiorismo-hoteles-madrid/">interiorismo para hoteles en Madrid</a>.</p>
 """),
 ("barcelona", "Equipar un hotel en Barcelona", """
 <ul class="art-points">
@@ -70,6 +232,7 @@ ARTICULOS = [
 <li><strong>Normativa turística.</strong> La Generalitat fija la clasificación de los establecimientos y el Plan Especial Urbanístico de Alojamientos Turísticos (PEUAT) del Ayuntamiento regula dónde pueden abrir. Como en Madrid, eso lo resuelven la propiedad y su equipo técnico; yo parto de la categoría y la licencia ya definidas.</li>
 <li><strong>Cerca del mar.</strong> En terrazas y zonas exteriores próximas a la costa, el salitre y la humedad castigan metales y tejidos. Para exterior elijo aluminio, acero tratado o madera apta para intemperie y tejidos que soporten sol y lavado.</li>
 </ul>
+<p>Más detalle sobre cómo trabajo allí en <a href="{R}interiorismo-hoteles-barcelona/">interiorismo para hoteles en Barcelona</a>.</p>
 """),
 ("plazos", "Cuánto tarda", """
 <p>Depende del número de habitaciones, del estado de partida y de los plazos de los proveedores. Como referencia, estos son plazos reales de proyectos ya entregados, desde el encargo hasta la apertura:</p>
@@ -95,7 +258,7 @@ ARTICULOS = [
 ("¿Trabajas en Madrid y en Barcelona?", "Sí, en las dos ciudades y sus áreas metropolitanas, con hoteles, aparthoteles, serviced apartments y coliving."),
 ],
 "proyectos": [("fuenlabrada-living", "fuenlabrada-09", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
-"servicios": [("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles y apartamentos"), ("interiorismo-hoteles-aparthoteles/", "Interiorismo para hoteles y aparthoteles"), ("coliving-serviced-apartments/", "Interiorismo para coliving y serviced apartments")],
+"servicios": [("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles y apartamentos"), ("interiorismo-hoteles-aparthoteles/", "Interiorismo para hoteles y aparthoteles")],
 },
 "en": {
 "slug": "hotel-ffe-madrid-barcelona",
@@ -285,7 +448,7 @@ ARTICULOS = [
 ("¿Incluye obra o licencias?", "No. Trabajo sobre interiores existentes: sin proyectos de arquitectura, licencias ni cambios de distribución o estructura."),
 ],
 "proyectos": [("fuenlabrada-living", "fuenlabrada-06", "Fuenlabrada Living, Madrid"), ("sagrada-familia", "sagrada-familia-01", "Sagrada Família, Barcelona"), ("salamanca-2br", "salamanca-2br-03", "Salamanca 2BR, Madrid")],
-"servicios": [("interiorismo-hoteles-aparthoteles/", "Interiorismo y equipamiento para hoteles y aparthoteles"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles y apartamentos")],
+"servicios": [("interiorismo-hoteles-aparthoteles/", "Interiorismo y equipamiento para hoteles y aparthoteles"), ("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles y apartamentos")],
 },
 "en": {
 "slug": "how-to-furnish-an-aparthotel",
