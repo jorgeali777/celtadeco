@@ -5,6 +5,298 @@ ARTICULOS = [
 # ---------------------------------------------------------------------------
 {
 "fecha": "2026-12-11",
+"img": "fuenlabrada-01", "img_w": 1800, "img_h": 1350,
+"es": {
+"slug": "habitacion-modelo-hotel",
+"title": "Habitación modelo de hotel: qué es, para qué sirve y cómo se monta",
+"desc": "Qué es la habitación modelo (o habitación piloto) de un hotel, por qué conviene montarla antes del pedido grande de FF&E, quién la revisa y qué se comprueba, con ejemplos en Madrid y Barcelona.",
+"h1": "Habitación modelo de hotel: qué es y cómo se monta",
+"kicker": "Guía · Hoteles · Madrid y Barcelona",
+"lead": "La habitación modelo es la primera habitación terminada al completo, antes de comprar para el resto del hotel. Es la forma más barata de encontrar los errores cuando todavía cuestan una habitación y no doscientas.",
+"alt": "Estudio terminado del aparthotel Fuenlabrada Living con cabecero de listones de madera",
+"card": "Por qué montar una habitación completa antes del pedido grande, quién la revisa y qué se comprueba.",
+"secciones": [
+("que-es", "Qué es una habitación modelo", """
+<p>También se llama habitación piloto o <em>mock-up room</em>. Es una habitación real del hotel, o una reproducción a escala 1:1 si el edificio todavía está en obra, montada con el mobiliario, la iluminación, los textiles y los acabados definitivos.</p>
+<p>No es una maqueta ni un render: se duerme en ella, se limpia y se recorre como lo haría un huésped. Sirve para aprobar el diseño con todos los implicados antes de comprometer el pedido completo de FF&amp;E.</p>
+"""),
+("para-que", "Para qué sirve", """
+<ul class="art-points">
+<li><strong>Detectar errores de medida.</strong> Una mesilla que no deja abrir el armario, un enchufe que queda detrás del cabecero o una cortina que no llega al suelo se ven en minutos en la habitación y casi nunca en el plano.</li>
+<li><strong>Medir el tiempo de limpieza.</strong> El equipo de pisos limpia la habitación modelo y cronometra. Cada minuto de más, multiplicado por habitaciones y por días, es coste de operación durante años.</li>
+<li><strong>Alinear a propiedad y operador.</strong> Lo que se aprueba en la habitación modelo es lo que se compra. Se acaban las discusiones sobre un render.</li>
+<li><strong>Fotografiar antes de abrir.</strong> Con la habitación terminada se pueden hacer fotos para los canales de venta y empezar a vender antes de la apertura.</li>
+</ul>
+"""),
+("quien-revisa", "Quién la revisa y qué comprueba cada uno", """
+<div class="art-table"><table>
+<thead><tr><th>Quién</th><th>Qué comprueba</th></tr></thead>
+<tbody>
+<tr><td>Propiedad</td><td>Que el resultado corresponde a la inversión y al posicionamiento previsto.</td></tr>
+<tr><td>Dirección del hotel</td><td>Estándares de la marca, confort, lo que el huésped va a ver y tocar.</td></tr>
+<tr><td>Pisos y limpieza</td><td>Tiempo de limpieza, acceso bajo la cama y detrás de los muebles, superficies que marcan, textiles que se lavan bien.</td></tr>
+<tr><td>Mantenimiento</td><td>Acceso a registros, enchufes y luminarias, piezas que se pueden reparar o reponer.</td></tr>
+<tr><td>Interiorismo</td><td>Que todo coincide con la ficha de la habitación: medidas, referencias, acabados y posiciones.</td></tr>
+</tbody></table></div>
+"""),
+("como-se-monta", "Cómo se monta", """
+<ol class="lp-list art-steps">
+<li><h3>Elegir la habitación</h3><p>La tipología que más se repite, para que lo aprendido sirva para la mayoría del hotel. Si hay suites o habitaciones adaptadas, se revisan después por separado.</p></li>
+<li><h3>Comprar solo para una</h3><p>Una unidad de cada referencia, con el mismo proveedor y acabado que se usará en el pedido completo.</p></li>
+<li><h3>Montar con la ficha</h3><p>El montaje sigue la ficha de la habitación, igual que se hará después en todo el hotel. Si la ficha no basta para montarla bien, se corrige la ficha.</p></li>
+<li><h3>Revisión conjunta</h3><p>Una visita con todos los implicados y una lista de cambios por escrito: qué se cambia, quién lo decide y para cuándo.</p></li>
+<li><h3>Aprobación y pedido</h3><p>Con los cambios hechos, se aprueba por escrito y se lanza el pedido completo.</p></li>
+</ol>
+"""),
+("cuando", "Cuándo hacerla en el calendario", """
+<p>La habitación modelo tiene que estar aprobada antes de pedir las piezas con más plazo de entrega: tapizados, cabeceros, cortinas a medida y cualquier producto importado. Si se hace tarde, el hotel tiene que elegir entre retrasar la apertura o abrir con lo que no se ha podido corregir.</p>
+<p>En una renovación por fases, la habitación modelo es la primera habitación de la primera fase. Lo explico en <a href="{R}articulos/renovar-habitaciones-hotel-sin-cerrar/">cómo renovar las habitaciones de un hotel sin cerrar</a>.</p>
+"""),
+("madrid-barcelona", "En Madrid y en Barcelona", """
+<p>En los dos mercados hay mucho edificio antiguo convertido en hotel, con habitaciones de medidas distintas dentro de la misma planta. En ese caso conviene montar la habitación modelo en la tipología más ajustada de medidas, no en la más cómoda: si los muebles caben allí, caben en las demás.</p>
+<p>Más detalle sobre cómo trabajo en cada ciudad en <a href="{R}interiorismo-hoteles-madrid/">interiorismo para hoteles en Madrid</a> y <a href="{R}interiorismo-hoteles-barcelona/">en Barcelona</a>.</p>
+"""),
+("checklist", "Checklist de la revisión", """
+<ul class="art-check">
+<li>Paso libre alrededor de la cama, y entre cama y armario con las puertas abiertas.</li>
+<li>Enchufes y USB accesibles desde la cama y el escritorio.</li>
+<li>Interruptores donde el huésped los busca: entrada y cabecera.</li>
+<li>Cortinas que oscurecen de verdad y llegan al suelo.</li>
+<li>Bajo la cama y detrás de los muebles, alcanzable para limpiar.</li>
+<li>Superficies que no marcan con el uso ni con los productos de limpieza.</li>
+<li>Tiempo de limpieza medido por el equipo de pisos.</li>
+<li>Lista de cambios aprobada por escrito antes del pedido completo.</li>
+</ul>
+"""),
+],
+"faq": [
+("¿Qué es una habitación modelo de hotel?", "Una habitación real, o una reproducción a escala 1:1, montada con el mobiliario, la iluminación y los textiles definitivos para aprobar el diseño antes de comprar para todo el hotel."),
+("¿Es lo mismo habitación modelo que habitación piloto?", "Sí. También se llama mock-up room. En todos los casos es la primera habitación terminada al completo, antes del pedido grande."),
+("¿Merece la pena en un hotel pequeño?", "Sí. Una sola unidad de cada referencia cuesta poco comparada con corregir un error repetido en todas las habitaciones."),
+("¿Quién debe aprobarla?", "Propiedad y operador, con la revisión del equipo de pisos y de mantenimiento. La aprobación se deja por escrito antes de lanzar el pedido completo."),
+],
+"proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("salamanca-6d", "salamanca-6d-02", "Salamanca 6D, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
+"servicios": [("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles")],
+},
+"en": {
+"slug": "hotel-model-room",
+"title": "Hotel model room: what it is, why it matters and how to build one",
+"desc": "What a hotel model room (or mock-up room) is, why it should be built before the main FF&E order, who reviews it and what to check, with notes for Madrid and Barcelona.",
+"h1": "Hotel model room: what it is and how to build one",
+"kicker": "Guide · Hotels · Madrid and Barcelona",
+"lead": "The model room is the first fully finished room, before buying for the rest of the hotel. It is the cheapest way to find mistakes while they cost one room and not two hundred.",
+"alt": "Finished studio at the Fuenlabrada Living aparthotel with a timber slat headboard",
+"card": "Why to finish one full room before the main order, who reviews it and what to check.",
+"secciones": [
+("what-is", "What a model room is", """
+<p>Also called a pilot room or mock-up room. It is a real hotel room, or a full-scale reproduction if the building is still under construction, fitted with the final furniture, lighting, textiles and finishes.</p>
+<p>It is not a scale model or a render: people sleep in it, clean it and walk through it as a guest would. It is used to approve the design with everyone involved before committing to the full FF&amp;E order.</p>
+"""),
+("why", "What it is for", """
+<ul class="art-points">
+<li><strong>Catching dimension mistakes.</strong> A bedside table that blocks the wardrobe, a socket hidden behind the headboard or a curtain that stops short of the floor shows up in minutes in the room and almost never on the drawing.</li>
+<li><strong>Timing the cleaning.</strong> Housekeeping cleans the model room against the clock. Every extra minute, multiplied by rooms and days, is operating cost for years.</li>
+<li><strong>Aligning owner and operator.</strong> What is approved in the model room is what gets bought. No more arguing over a render.</li>
+<li><strong>Photographing before opening.</strong> With a finished room, photos for sales channels can be taken and sales can start before opening day.</li>
+</ul>
+"""),
+("who-reviews", "Who reviews it and what each checks", """
+<div class="art-table"><table>
+<thead><tr><th>Who</th><th>What they check</th></tr></thead>
+<tbody>
+<tr><td>Owner</td><td>That the result matches the investment and intended positioning.</td></tr>
+<tr><td>Hotel management</td><td>Brand standards, comfort, what the guest will see and touch.</td></tr>
+<tr><td>Housekeeping</td><td>Cleaning time, access under the bed and behind furniture, surfaces that mark, textiles that wash well.</td></tr>
+<tr><td>Maintenance</td><td>Access to sockets, fittings and service panels; parts that can be repaired or replaced.</td></tr>
+<tr><td>Interior design</td><td>That everything matches the room sheet: dimensions, references, finishes and positions.</td></tr>
+</tbody></table></div>
+"""),
+("how", "How it is built", """
+<ol class="lp-list art-steps">
+<li><h3>Pick the room</h3><p>The most repeated room type, so the lessons apply to most of the hotel. Suites and accessible rooms are reviewed separately afterwards.</p></li>
+<li><h3>Buy for one</h3><p>One unit of each item, from the same supplier and in the same finish as the full order.</p></li>
+<li><h3>Install from the sheet</h3><p>Installation follows the room sheet, exactly as it will across the hotel. If the sheet is not enough to install it right, the sheet is fixed.</p></li>
+<li><h3>Joint review</h3><p>One visit with everyone involved and a written change list: what changes, who decides and by when.</p></li>
+<li><h3>Sign-off and order</h3><p>Once the changes are made, it is approved in writing and the full order is placed.</p></li>
+</ol>
+"""),
+("when", "When it fits in the schedule", """
+<p>The model room has to be approved before ordering the longest-lead items: upholstery, headboards, made-to-measure curtains and any imported product. Done late, the hotel has to choose between delaying the opening or opening with what could not be corrected.</p>
+<p>In a phased renovation, the model room is the first room of the first phase. More on that in <a href="{R}en/articles/renovate-hotel-rooms-without-closing/">how to renovate hotel rooms without closing</a>.</p>
+"""),
+("madrid-barcelona", "In Madrid and Barcelona", """
+<p>Both markets have many older buildings converted into hotels, with rooms of different sizes on the same floor. In that case the model room should be the tightest room type, not the most comfortable: if the furniture fits there, it fits everywhere.</p>
+<p>More on how I work in each city on the <a href="{R}interiorismo-hoteles-madrid/">Madrid</a> and <a href="{R}interiorismo-hoteles-barcelona/">Barcelona</a> hotel pages (in Spanish).</p>
+"""),
+("checklist", "Review checklist", """
+<ul class="art-check">
+<li>Clear space around the bed, and between bed and wardrobe with the doors open.</li>
+<li>Sockets and USB reachable from the bed and the desk.</li>
+<li>Switches where guests look for them: entrance and bedside.</li>
+<li>Curtains that truly black out and reach the floor.</li>
+<li>Under the bed and behind furniture reachable for cleaning.</li>
+<li>Surfaces that do not mark with use or cleaning products.</li>
+<li>Cleaning time measured by housekeeping.</li>
+<li>Change list approved in writing before the full order.</li>
+</ul>
+"""),
+],
+"faq": [
+("What is a hotel model room?", "A real room, or a full-scale reproduction, fitted with the final furniture, lighting and textiles to approve the design before buying for the whole hotel."),
+("Is a model room the same as a mock-up or pilot room?", "Yes. In every case it is the first fully finished room, before the main order."),
+("Is it worth it for a small hotel?", "Yes. One unit of each item costs little compared with fixing a mistake repeated in every room."),
+("Who should approve it?", "Owner and operator, with input from housekeeping and maintenance. Approval is put in writing before the full order is placed."),
+],
+"proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("salamanca-6d", "salamanca-6d-02", "Salamanca 6D, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
+"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
+},
+},
+# ---------------------------------------------------------------------------
+{
+"fecha": "2026-12-11",
+"img": "salamanca-6d-03", "img_w": 1310, "img_h": 875,
+"es": {
+"slug": "checklist-apertura-hotel-interiorismo",
+"title": "Checklist de apertura de un hotel: interiorismo y equipamiento en las últimas semanas",
+"desc": "Qué revisar en interiorismo, FF&E y OS&E en las semanas previas a la apertura de un hotel o aparthotel en Madrid o Barcelona: entregas, montaje, revisión por habitación, fotos y puesta a punto.",
+"h1": "Checklist de apertura de un hotel: interiorismo y equipamiento",
+"kicker": "Guía · Hoteles · Madrid y Barcelona",
+"lead": "Las últimas semanas antes de abrir son las que más se complican: llegan entregas, se monta por plantas, el equipo se forma y alguien tiene que comprobar habitación por habitación que todo está donde debe. Esta es la lista que uso.",
+"alt": "Salón equipado y listo para recibir huéspedes en el barrio de Salamanca, Madrid",
+"card": "Entregas, montaje, revisión por habitación, OS&E y fotos en las semanas previas a abrir.",
+"secciones": [
+("seis-semanas", "Seis a cuatro semanas antes", """
+<ul class="art-check">
+<li>Todos los pedidos de FF&amp;E confirmados, con fecha de entrega por escrito.</li>
+<li>Plan de entregas cerrado con cada transportista: día, franja horaria, punto de descarga y quién recibe.</li>
+<li>Espacio para almacenar lo que llegue antes de poder montarse.</li>
+<li>Pedido de OS&amp;E lanzado: ropa de cama, toallas, menaje, amenities, carros de limpieza.</li>
+<li>Señalética encargada, con los textos aprobados.</li>
+<li>Habitación modelo aprobada. Si no lo está, es la primera prioridad (lo explico en <a href="{R}articulos/habitacion-modelo-hotel/">habitación modelo de hotel</a>).</li>
+</ul>
+"""),
+("cuatro-semanas", "Cuatro a dos semanas antes", """
+<ul class="art-check">
+<li>Recepción de entregas con revisión de daños al descargar, no días después.</li>
+<li>Montaje por plantas, en el orden de las entregas, con la ficha de cada habitación.</li>
+<li>Incidencias anotadas en una sola lista: qué falta, qué ha llegado mal y cuándo llega la reposición.</li>
+<li>Instalación de cortinas, estores, cuadros y espejos una vez terminada la limpieza de obra.</li>
+<li>Señalética colocada y revisada.</li>
+</ul>
+"""),
+("dos-semanas", "Dos semanas antes", """
+<ul class="art-check">
+<li>Revisión habitación por habitación con una checklist fija: mobiliario, iluminación, enchufes, cortinas, espejos, cajones, puertas de armario.</li>
+<li>Repasos pendientes con fecha y responsable.</li>
+<li>OS&amp;E recibido, contado y repartido por plantas y offices.</li>
+<li>Primera limpieza a fondo de todas las habitaciones.</li>
+<li>Fotos para los canales de venta, con habitaciones ya terminadas y vestidas.</li>
+</ul>
+"""),
+("ultima-semana", "La última semana", """
+<ul class="art-check">
+<li>Habitaciones vestidas como para un huésped: cama hecha, toallas, amenities, información de la habitación.</li>
+<li>Prueba real: alguien del equipo duerme en una habitación de cada tipología y anota lo que falla.</li>
+<li>Zonas comunes terminadas: recepción, desayunos, pasillos.</li>
+<li>Stock de reposición guardado y localizado: lo que más se rompe o se mancha.</li>
+<li>Entrega al equipo del hotel: fichas por habitación, proveedores, referencias y garantías.</li>
+</ul>
+"""),
+("errores", "Los errores más habituales", """
+<ul class="art-points">
+<li><strong>Entregas sin revisar.</strong> Un daño que no se anota al descargar es difícil de reclamar después.</li>
+<li><strong>Cortinas antes de la limpieza de obra.</strong> Se llenan de polvo y hay que lavarlas antes de abrir.</li>
+<li><strong>El OS&amp;E olvidado.</strong> El FF&amp;E acapara la atención y el pedido de ropa de cama o menaje sale tarde.</li>
+<li><strong>Sin documentación al entregar.</strong> Meses después nadie sabe qué referencia era la lámpara que se ha roto. Una ficha por habitación lo evita.</li>
+</ul>
+"""),
+("madrid-barcelona", "En Madrid y en Barcelona", """
+<p>En las dos ciudades las entregas en el centro se planifican por las zonas de bajas emisiones y los horarios de carga y descarga, y en los edificios antiguos se miden los accesos antes de que llegue el camión. En Barcelona, además, la señalización y la información fija para el público tiene que estar como mínimo en catalán, algo que conviene cerrar antes de encargar la señalética.</p>
+<p>Más detalle en <a href="{R}interiorismo-hoteles-madrid/">interiorismo para hoteles en Madrid</a> y <a href="{R}interiorismo-hoteles-barcelona/">en Barcelona</a>, y sobre las compras en <a href="{R}articulos/ffe-hoteles-madrid-barcelona/">FF&amp;E para hoteles en Madrid y Barcelona</a>.</p>
+"""),
+],
+"faq": [
+("¿Con cuánta antelación hay que tener el FF&E pedido?", "Las piezas a medida y los productos importados, en cuanto el diseño y la habitación modelo están aprobados. Seis semanas antes de abrir, todos los pedidos deberían estar confirmados con fecha de entrega."),
+("¿Quién revisa las habitaciones antes de abrir?", "El interiorista, con una checklist fija por habitación, y después el equipo del hotel. Cada repaso pendiente queda con fecha y responsable."),
+("¿Qué es el OS&E?", "El equipamiento operativo que el hotel usa y repone a diario: ropa de cama, toallas, menaje, vajilla, amenities y carros de limpieza."),
+("¿Cuánto se tarda en dejar listo un hotel?", "Depende del tamaño y del estado de partida. Como referencia, el aparthotel Fuenlabrada Living llevó 3 meses desde el encargo hasta la apertura."),
+],
+"proyectos": [("fuenlabrada-living", "fuenlabrada-09", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid"), ("cataluna-2-2", "cataluna-2-2-02", "Cataluña 2-2, Barcelona")],
+"servicios": [("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles")],
+},
+"en": {
+"slug": "hotel-opening-checklist-interiors",
+"title": "Hotel opening checklist: interiors and FF&E in the final weeks",
+"desc": "What to check on interiors, FF&E and OS&E in the weeks before a hotel or aparthotel opens in Madrid or Barcelona: deliveries, installation, room-by-room snagging, photos and final set-up.",
+"h1": "Hotel opening checklist: interiors and FF&E",
+"kicker": "Guide · Hotels · Madrid and Barcelona",
+"lead": "The final weeks before opening are the hardest: deliveries arrive, floors are installed, staff are trained and someone has to check room by room that everything is where it should be. This is the list I use.",
+"alt": "Furnished living room ready for guests in the Salamanca district, Madrid",
+"card": "Deliveries, installation, room-by-room snagging, OS&E and photos in the weeks before opening.",
+"secciones": [
+("six-weeks", "Six to four weeks before", """
+<ul class="art-check">
+<li>Every FF&amp;E order confirmed, with a delivery date in writing.</li>
+<li>Delivery plan agreed with each carrier: day, time slot, unloading point and who receives it.</li>
+<li>Storage for whatever arrives before it can be installed.</li>
+<li>OS&amp;E order placed: bed linen, towels, kitchenware, amenities, housekeeping trolleys.</li>
+<li>Signage ordered, with approved wording.</li>
+<li>Model room approved. If not, it is the first priority (see <a href="{R}en/articles/hotel-model-room/">hotel model room</a>).</li>
+</ul>
+"""),
+("four-weeks", "Four to two weeks before", """
+<ul class="art-check">
+<li>Deliveries received with a damage check at unloading, not days later.</li>
+<li>Installation floor by floor, in delivery order, following each room sheet.</li>
+<li>Issues logged in a single list: what is missing, what arrived damaged and when the replacement arrives.</li>
+<li>Curtains, blinds, artwork and mirrors installed once the builders' clean is done.</li>
+<li>Signage installed and checked.</li>
+</ul>
+"""),
+("two-weeks", "Two weeks before", """
+<ul class="art-check">
+<li>Room-by-room inspection with a fixed checklist: furniture, lighting, sockets, curtains, mirrors, drawers, wardrobe doors.</li>
+<li>Outstanding snags with a date and an owner.</li>
+<li>OS&amp;E received, counted and distributed to floors and service rooms.</li>
+<li>First deep clean of every room.</li>
+<li>Photos for sales channels, with finished, dressed rooms.</li>
+</ul>
+"""),
+("final-week", "The final week", """
+<ul class="art-check">
+<li>Rooms dressed as for a guest: bed made, towels, amenities, room information.</li>
+<li>A real test: a team member sleeps in one room of each type and notes what fails.</li>
+<li>Common areas finished: reception, breakfast room, corridors.</li>
+<li>Spare stock stored and located: what breaks or stains most.</li>
+<li>Handover to the hotel team: room sheets, suppliers, references and warranties.</li>
+</ul>
+"""),
+("mistakes", "The most common mistakes", """
+<ul class="art-points">
+<li><strong>Unchecked deliveries.</strong> Damage not logged at unloading is hard to claim later.</li>
+<li><strong>Curtains before the builders' clean.</strong> They fill with dust and need washing before opening.</li>
+<li><strong>Forgotten OS&amp;E.</strong> FF&amp;E takes all the attention and the linen or kitchenware order goes out late.</li>
+<li><strong>No documentation at handover.</strong> Months later nobody knows which lamp just broke. A sheet per room prevents it.</li>
+</ul>
+"""),
+("madrid-barcelona", "In Madrid and Barcelona", """
+<p>In both cities, city-centre deliveries are planned around low-emission zones and loading hours, and access in older buildings is measured before the truck arrives. In Barcelona, fixed signage and public information must also be at least in Catalan, which is worth settling before ordering signage.</p>
+<p>More on purchasing in <a href="{R}en/articles/hotel-ffe-madrid-barcelona/">hotel FF&amp;E in Madrid and Barcelona</a>.</p>
+"""),
+],
+"faq": [
+("How far ahead should FF&E be ordered?", "Custom and imported items as soon as the design and model room are approved. Six weeks before opening, every order should be confirmed with a delivery date."),
+("Who inspects the rooms before opening?", "The interior designer, with a fixed checklist per room, and then the hotel team. Every outstanding snag gets a date and an owner."),
+("What is OS&E?", "The operating supplies the hotel uses and replaces every day: bed linen, towels, kitchenware, tableware, amenities and housekeeping trolleys."),
+("How long does it take to get a hotel ready?", "It depends on size and starting condition. As a reference, the Fuenlabrada Living aparthotel took 3 months from brief to opening."),
+],
+"proyectos": [("fuenlabrada-living", "fuenlabrada-09", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid"), ("cataluna-2-2", "cataluna-2-2-02", "Cataluña 2-2, Barcelona")],
+"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
+},
+},
+# ---------------------------------------------------------------------------
+{
+"fecha": "2026-12-11",
 "img": "alfonso-xiii-05", "img_w": 1400, "img_h": 933,
 "es": {
 "slug": "renovar-habitaciones-hotel-sin-cerrar",
