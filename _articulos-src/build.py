@@ -27,7 +27,7 @@ T = {
         "nav_label": "Principal", "nav": [("#servicios", "Servicios"), ("proyectos/", "Proyectos"), ("articulos/", "Artículos"), ("#metodo", "Método"), ("#colaborar", "Colaborar"), ("#jorge", "Sobre mí")],
         "brief_btn": "Enviar brief", "skip": "Saltar al contenido", "logo_label": "Celta Deco, inicio",
         "crumbs": "Ruta", "inicio": "Inicio", "blog": "Artículos",
-        "blog_title": "Artículos sobre interiorismo y equipamiento de hoteles, aparthoteles y coliving | Celta Deco",
+        "blog_title": "Artículos sobre interiorismo de hoteles | Celta Deco",
         "blog_desc": "Guías prácticas para propietarios y operadores: cómo equipar un aparthotel, FF&E para hoteles, compras, montaje y apertura en Madrid y Barcelona.",
         "blog_h1": "Artículos",
         "blog_lead": "Guías prácticas para propietarios y operadores de hoteles, aparthoteles, serviced apartments y coliving: qué comprar, cómo elegirlo y cómo llegar a la apertura sin sorpresas.",
@@ -45,7 +45,7 @@ T = {
         "nav_label": "Main", "nav": [("en/#servicios", "Services"), ("en/projects/", "Projects"), ("en/articles/", "Articles"), ("en/#metodo", "Method"), ("en/#colaborar", "Work with me"), ("en/#jorge", "About")],
         "brief_btn": "Send a brief", "skip": "Skip to content", "logo_label": "Celta Deco, home",
         "crumbs": "Breadcrumb", "inicio": "Home", "blog": "Articles",
-        "blog_title": "Articles on interior design and fit-out for hotels, aparthotels and coliving | Celta Deco",
+        "blog_title": "Articles on hotel interior design | Celta Deco",
         "blog_desc": "Practical guides for owners and operators: how to furnish an aparthotel, hotel FF&E, purchasing, installation and opening in Madrid and Barcelona.",
         "blog_h1": "Articles",
         "blog_lead": "Practical guides for owners and operators of hotels, aparthotels, serviced apartments and coliving: what to buy, how to choose it and how to reach opening day without surprises.",
@@ -160,7 +160,7 @@ def articulo(art, lang, otros):
             {"@type": "ListItem", "position": 2, "name": t["blog"], "item": url(lang)},
             {"@type": "ListItem", "position": 3, "name": a["h1"], "item": canon}]},
     ]
-    out = head(lang, R, a["title"] + " | Celta Deco", a["desc"], canon, u_es, u_en, art["img"], "article", "\n".join(ld(s) for s in schema))
+    out = head(lang, R, a.get("seo", a["title"]) + " | Celta Deco", a["desc"], canon, u_es, u_en, art["img"], "article", "\n".join(ld(s) for s in schema))
     toc = "".join(f'<li><a href="#{i}">{h}</a></li>' for i, h, _ in a["secciones"])
     body = "".join(f'<section class="art-sec" id="{i}"><h2>{h}</h2>{c.replace("{R}", R).strip()}</section>\n' for i, h, c in a["secciones"])
     faq = "".join(f'<details><summary><span class="srv-name">{e(q)}</span></summary><p>{e(r)}</p></details>' for q, r in a["faq"])

@@ -4,10 +4,192 @@
 ARTICULOS = [
 # ---------------------------------------------------------------------------
 {
+"fecha": "2026-12-14",
+"img": "alfonso-xiii-06", "img_w": 1400, "img_h": 933,
+"es": {
+"slug": "elegir-empresa-interiorismo-hoteles",
+"seo": "Cómo elegir empresa de interiorismo para hoteles",
+"title": "Cómo elegir una empresa de interiorismo para hoteles en Madrid y Barcelona",
+"desc": "Qué preguntar antes de contratar interiorismo para un hotel o aparthotel: alcance, compras de FF&E, montaje, plazos y presupuesto. Guía práctica para propietarios y operadores en Madrid y Barcelona.",
+"h1": "Cómo elegir una empresa de interiorismo para hoteles",
+"kicker": "Guía · Hoteles · Madrid y Barcelona",
+"lead": "Un hotel no se juzga por el render, sino por cómo funciona el día de la apertura y un año después. Estas son las preguntas que conviene hacer antes de contratar a quien va a diseñar, comprar y montar el interior.",
+"alt": "Dormitorio con ropa de cama de hotel en el proyecto Alfonso XIII, Madrid",
+"card": "Qué preguntar sobre alcance, compras, montaje, plazos y presupuesto antes de contratar.",
+"secciones": [
+("alcance", "Primero, el alcance: qué necesitas de verdad", """
+<p>«Interiorismo» puede significar cosas muy distintas. Antes de pedir propuestas conviene tener claro qué parte del trabajo buscas, porque cambia el tipo de empresa que encaja:</p>
+<ul class="art-points">
+<li><strong>Solo diseño.</strong> Concepto, planos de mobiliario, fichas y especificaciones. Las compras y el montaje los hace otro.</li>
+<li><strong>Diseño y compras (FF&amp;E).</strong> Además del diseño, la empresa pide presupuestos, compra, coordina entregas y controla el gasto.</li>
+<li><strong>Llave en mano.</strong> Diseño, compras, recepción, montaje y puesta a punto hasta que la habitación se puede vender.</li>
+</ul>
+<p>Cuantos más interlocutores, más huecos entre ellos. En un hotel que abre con fecha fija, quien diseña y quien compra deberían responder de lo mismo.</p>
+"""),
+("preguntas", "Las preguntas que hay que hacer", """
+<div class="art-table"><table>
+<thead><tr><th>Pregunta</th><th>Qué te dice la respuesta</th></tr></thead>
+<tbody>
+<tr><td>¿Qué incluye exactamente la propuesta y qué no?</td><td>Si hay compras, transporte, montaje, retirada de embalajes y repasos, o si aparecerán después como extras.</td></tr>
+<tr><td>¿Quién compra el FF&amp;E y cómo se paga?</td><td>Si los proveedores facturan a la propiedad o a la empresa, y cómo se controla el presupuesto partida a partida.</td></tr>
+<tr><td>¿Cómo se fijan los plazos?</td><td>Si el calendario parte de los plazos de entrega reales de cada pieza o de una fecha deseada.</td></tr>
+<tr><td>¿Habrá habitación modelo?</td><td>Si se prueba el diseño en una habitación terminada antes del pedido grande.</td></tr>
+<tr><td>¿Quién está en el montaje?</td><td>Si alguien de la empresa recibe la mercancía, revisa daños y comprueba cada habitación contra su ficha.</td></tr>
+<tr><td>¿Qué se entrega al final?</td><td>Lista de referencias y proveedores para reponer, garantías y fichas de cada habitación.</td></tr>
+</tbody></table></div>
+"""),
+("operacion", "Que piense en la operación, no solo en la foto", """
+<p>El huésped ve el diseño, pero el equipo del hotel vive con él. Una buena propuesta para un hotel habla de limpieza, mantenimiento y reposición, no solo de estilo:</p>
+<ul class="art-check">
+<li>Materiales que aguantan productos de limpieza y uso intensivo.</li>
+<li>Muebles que dejan limpiar debajo y detrás.</li>
+<li>Textiles que se lavan en lavandería industrial.</li>
+<li>Piezas que se pueden volver a comprar dentro de un año, no ediciones que desaparecen.</li>
+<li>Enchufes, luz y almacenaje pensados desde el uso del huésped.</li>
+</ul>
+<p>Si la empresa no pregunta por el operador, el equipo de pisos o el ritmo de rotación, probablemente está diseñando para la foto. Lo explico con más detalle en <a href="{R}articulos/habitacion-modelo-hotel/">habitación modelo de hotel</a>.</p>
+"""),
+("proyectos", "Cómo leer sus proyectos anteriores", """
+<p>Las fotos dicen poco si no sabes qué hizo la empresa en cada proyecto. Al revisar un portfolio, pregunta por cada caso:</p>
+<ul class="art-points">
+<li><strong>Qué parte hicieron.</strong> Diseño, compras, montaje o todo.</li>
+<li><strong>Cuánto tardaron.</strong> Desde el encargo hasta la primera habitación vendible.</li>
+<li><strong>En qué estado estaba el edificio.</strong> No es lo mismo equipar un interior terminado que renovar con el hotel abierto.</li>
+<li><strong>Si sigue funcionando.</strong> Un proyecto con un año de uso enseña más que uno recién fotografiado.</li>
+</ul>
+<p>En mis <a href="{R}proyectos/">proyectos</a> indico qué hice en cada uno y cuánto tardó.</p>
+"""),
+("presupuesto", "Cómo comparar presupuestos", """
+<p>Dos propuestas con cifras parecidas pueden cubrir cosas muy distintas. Para compararlas, pide que separen al menos:</p>
+<ol class="lp-list art-steps">
+<li><h3>Honorarios</h3><p>Diseño, gestión de compras y dirección del montaje, cada uno por separado.</p></li>
+<li><h3>FF&amp;E</h3><p>Mobiliario, iluminación decorativa, textiles y accesorios, con referencias y cantidades.</p></li>
+<li><h3>Logística</h3><p>Transporte, almacenaje si hace falta, subida a planta y retirada de embalajes.</p></li>
+<li><h3>Montaje</h3><p>Instalación y repasos, con quién lo hace y cuántos días.</p></li>
+</ol>
+<p>Lo más caro suele ser lo que no está en el presupuesto: retrasos de entrega, piezas que no caben y días de habitaciones sin vender. Más sobre cómo se compra en <a href="{R}articulos/ffe-hoteles-madrid-barcelona/">FF&amp;E para hoteles en Madrid y Barcelona</a>.</p>
+"""),
+("madrid-barcelona", "En Madrid y en Barcelona", """
+<p>En las dos ciudades muchos hoteles y aparthoteles ocupan edificios antiguos, con accesos estrechos, ascensores pequeños y calles con horarios de carga limitados. Una empresa que trabaja allí habitualmente planifica las entregas y el tamaño de las piezas con eso en mente.</p>
+<p>Conviene también que conozca a los proveedores y montadores locales, para no depender de que todo venga de fuera. Más detalle en <a href="{R}interiorismo-hoteles-madrid/">interiorismo para hoteles en Madrid</a> y <a href="{R}interiorismo-hoteles-barcelona/">en Barcelona</a>.</p>
+"""),
+("checklist", "Checklist antes de firmar", """
+<ul class="art-check">
+<li>Alcance por escrito: qué incluye y qué no.</li>
+<li>Presupuesto separado en honorarios, FF&amp;E, logística y montaje.</li>
+<li>Calendario basado en plazos de entrega reales.</li>
+<li>Habitación modelo prevista antes del pedido grande.</li>
+<li>Una persona responsable del montaje y de la revisión final.</li>
+<li>Entrega de fichas, referencias y proveedores para reponer.</li>
+<li>Proyectos anteriores en los que se ve qué hizo la empresa.</li>
+</ul>
+"""),
+],
+"faq": [
+("¿Qué diferencia hay entre interiorismo y FF&E?", "El interiorismo define cómo será el espacio. El FF&E es el mobiliario, la iluminación decorativa, los textiles y el equipamiento que hay que comprar e instalar para hacerlo realidad."),
+("¿Es mejor contratar diseño y compras por separado?", "Puede funcionar, pero cada traspaso entre empresas es un punto donde se pierden plazos y responsabilidades. Con fecha de apertura fija suele ser más seguro un único responsable."),
+("¿Qué debo enviar para pedir una propuesta?", "Tipología, ubicación, número de habitaciones o unidades, estado del interior, fecha de apertura deseada y, si existe, un presupuesto orientativo."),
+("¿Hacéis obra o cambios de distribución?", "No. Trabajo sobre interiores existentes: diseño, compras, montaje y puesta a punto, sin proyectos de arquitectura ni cambios de distribución o estructura."),
+],
+"proyectos": [("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona"), ("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid")],
+"servicios": [("interiorismo-hoteles-aparthoteles/", "Interiorismo para hoteles y aparthoteles"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles"), ("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona")],
+},
+"en": {
+"slug": "how-to-choose-hotel-interior-design-firm",
+"seo": "How to choose a hotel interior design firm",
+"title": "How to choose a hotel interior design firm in Madrid and Barcelona",
+"desc": "What to ask before hiring interior design for a hotel or aparthotel: scope, FF&E purchasing, installation, timelines and budget. A practical guide for owners and operators in Madrid and Barcelona.",
+"h1": "How to choose a hotel interior design firm",
+"kicker": "Guide · Hotels · Madrid and Barcelona",
+"lead": "A hotel is not judged by the render, but by how it works on opening day and a year later. These are the questions worth asking before hiring whoever will design, buy and install the interior.",
+"alt": "Bedroom with hotel-style bedding at the Alfonso XIII project, Madrid",
+"card": "What to ask about scope, purchasing, installation, timelines and budget before hiring.",
+"secciones": [
+("scope", "First, scope: what you actually need", """
+<p>"Interior design" can mean very different things. Before asking for proposals, be clear about which part of the work you need, because it changes which kind of firm fits:</p>
+<ul class="art-points">
+<li><strong>Design only.</strong> Concept, furniture layouts, room sheets and specifications. Someone else handles purchasing and installation.</li>
+<li><strong>Design and purchasing (FF&amp;E).</strong> On top of design, the firm gets quotes, buys, coordinates deliveries and controls spend.</li>
+<li><strong>Turnkey.</strong> Design, purchasing, receiving, installation and set-up until the room can be sold.</li>
+</ul>
+<p>The more parties involved, the more gaps between them. In a hotel with a fixed opening date, whoever designs and whoever buys should be accountable for the same result.</p>
+"""),
+("questions", "The questions to ask", """
+<div class="art-table"><table>
+<thead><tr><th>Question</th><th>What the answer tells you</th></tr></thead>
+<tbody>
+<tr><td>What exactly is included, and what is not?</td><td>Whether purchasing, transport, installation, packaging removal and snagging are in, or will appear later as extras.</td></tr>
+<tr><td>Who buys the FF&amp;E and how is it paid?</td><td>Whether suppliers invoice the owner or the firm, and how the budget is tracked line by line.</td></tr>
+<tr><td>How is the schedule set?</td><td>Whether it starts from each item's real lead time or from a wished-for date.</td></tr>
+<tr><td>Will there be a model room?</td><td>Whether the design is tested in a finished room before the main order.</td></tr>
+<tr><td>Who is on site during installation?</td><td>Whether someone from the firm receives the goods, checks for damage and checks each room against its sheet.</td></tr>
+<tr><td>What is handed over at the end?</td><td>A list of items and suppliers for reordering, warranties and room sheets.</td></tr>
+</tbody></table></div>
+"""),
+("operations", "Designing for operations, not just the photo", """
+<p>Guests see the design, but the hotel team lives with it. A good hotel proposal talks about cleaning, maintenance and replacement, not only style:</p>
+<ul class="art-check">
+<li>Materials that stand up to cleaning products and heavy use.</li>
+<li>Furniture that can be cleaned under and behind.</li>
+<li>Textiles that survive industrial laundry.</li>
+<li>Items that can be reordered a year later, not one-off editions.</li>
+<li>Sockets, lighting and storage planned around how guests use the room.</li>
+</ul>
+<p>If the firm never asks about the operator, housekeeping or turnover, it is probably designing for the photo. More in <a href="{R}en/articles/hotel-model-room/">hotel model room</a>.</p>
+"""),
+("portfolio", "How to read their past projects", """
+<p>Photos say little unless you know what the firm did on each project. When reviewing a portfolio, ask for each case:</p>
+<ul class="art-points">
+<li><strong>Which part they did.</strong> Design, purchasing, installation or all of it.</li>
+<li><strong>How long it took.</strong> From instruction to the first sellable room.</li>
+<li><strong>What state the building was in.</strong> Fitting out a finished interior is not the same as renovating with the hotel open.</li>
+<li><strong>Whether it still works.</strong> A project after a year of use teaches more than one just photographed.</li>
+</ul>
+<p>On my <a href="{R}en/projects/">projects</a> page I state what I did on each one and how long it took.</p>
+"""),
+("budget", "How to compare quotes", """
+<p>Two proposals with similar totals can cover very different things. To compare them, ask for at least these to be separated:</p>
+<ol class="lp-list art-steps">
+<li><h3>Fees</h3><p>Design, purchasing management and installation management, each on its own.</p></li>
+<li><h3>FF&amp;E</h3><p>Furniture, decorative lighting, textiles and accessories, with items and quantities.</p></li>
+<li><h3>Logistics</h3><p>Transport, storage if needed, carrying up to each floor and packaging removal.</p></li>
+<li><h3>Installation</h3><p>Installation and snagging, who does it and how many days.</p></li>
+</ol>
+<p>The most expensive part is usually what is not in the quote: late deliveries, items that do not fit and days of unsold rooms. More on purchasing in <a href="{R}en/articles/hotel-ffe-madrid-barcelona/">hotel FF&amp;E in Madrid and Barcelona</a>.</p>
+"""),
+("madrid-barcelona", "In Madrid and Barcelona", """
+<p>In both cities many hotels and aparthotels are in older buildings, with narrow access, small lifts and streets with limited loading hours. A firm that works there regularly plans deliveries and item sizes with that in mind.</p>
+<p>It also helps if it knows local suppliers and installers, so not everything depends on shipments from elsewhere. More on the <a href="{R}interiorismo-hoteles-madrid/">Madrid</a> and <a href="{R}interiorismo-hoteles-barcelona/">Barcelona</a> hotel pages (in Spanish).</p>
+"""),
+("checklist", "Checklist before signing", """
+<ul class="art-check">
+<li>Scope in writing: what is included and what is not.</li>
+<li>Quote split into fees, FF&amp;E, logistics and installation.</li>
+<li>Schedule based on real lead times.</li>
+<li>Model room planned before the main order.</li>
+<li>One person accountable for installation and the final check.</li>
+<li>Handover of room sheets, items and suppliers for reordering.</li>
+<li>Past projects that show what the firm actually did.</li>
+</ul>
+"""),
+],
+"faq": [
+("What is the difference between interior design and FF&E?", "Interior design defines what the space will be like. FF&E is the furniture, decorative lighting, textiles and equipment that must be bought and installed to make it real."),
+("Is it better to hire design and purchasing separately?", "It can work, but every hand-off between firms is a point where time and accountability get lost. With a fixed opening date, a single accountable party is usually safer."),
+("What should I send to request a proposal?", "Property type, location, number of rooms or units, state of the interior, target opening date and, if there is one, an indicative budget."),
+("Do you do building work or layout changes?", "No. I work on existing interiors: design, purchasing, installation and set-up, with no architectural projects or changes to layout or structure."),
+],
+"proyectos": [("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona"), ("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid")],
+"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
+},
+},
+# ---------------------------------------------------------------------------
+{
 "fecha": "2026-12-11",
 "img": "fuenlabrada-01", "img_w": 1800, "img_h": 1350,
 "es": {
 "slug": "habitacion-modelo-hotel",
+"seo": "Habitación modelo de hotel: cómo montarla",
 "title": "Habitación modelo de hotel: qué es, para qué sirve y cómo se monta",
 "desc": "Qué es la habitación modelo (o habitación piloto) de un hotel, por qué conviene montarla antes del pedido grande de FF&E, quién la revisa y qué se comprueba, con ejemplos en Madrid y Barcelona.",
 "h1": "Habitación modelo de hotel: qué es y cómo se monta",
@@ -80,6 +262,7 @@ ARTICULOS = [
 },
 "en": {
 "slug": "hotel-model-room",
+"seo": "Hotel model room: what it is and how to build it",
 "title": "Hotel model room: what it is, why it matters and how to build one",
 "desc": "What a hotel model room (or mock-up room) is, why it should be built before the main FF&E order, who reviews it and what to check, with notes for Madrid and Barcelona.",
 "h1": "Hotel model room: what it is and how to build one",
@@ -157,6 +340,7 @@ ARTICULOS = [
 "img": "salamanca-6d-03", "img_w": 1310, "img_h": 875,
 "es": {
 "slug": "checklist-apertura-hotel-interiorismo",
+"seo": "Checklist de apertura de hotel: interiorismo",
 "title": "Checklist de apertura de un hotel: interiorismo y equipamiento en las últimas semanas",
 "desc": "Qué revisar en interiorismo, FF&E y OS&E en las semanas previas a la apertura de un hotel o aparthotel en Madrid o Barcelona: entregas, montaje, revisión por habitación, fotos y puesta a punto.",
 "h1": "Checklist de apertura de un hotel: interiorismo y equipamiento",
@@ -226,6 +410,7 @@ ARTICULOS = [
 },
 "en": {
 "slug": "hotel-opening-checklist-interiors",
+"seo": "Hotel opening checklist: interiors and FF&E",
 "title": "Hotel opening checklist: interiors and FF&E in the final weeks",
 "desc": "What to check on interiors, FF&E and OS&E in the weeks before a hotel or aparthotel opens in Madrid or Barcelona: deliveries, installation, room-by-room snagging, photos and final set-up.",
 "h1": "Hotel opening checklist: interiors and FF&E",
@@ -300,6 +485,7 @@ ARTICULOS = [
 "img": "alfonso-xiii-05", "img_w": 1400, "img_h": 933,
 "es": {
 "slug": "renovar-habitaciones-hotel-sin-cerrar",
+"seo": "Renovar habitaciones de hotel sin cerrar",
 "title": "Cómo renovar las habitaciones de un hotel sin cerrar: fases, compras y plazos",
 "desc": "Cómo planificar la renovación de las habitaciones de un hotel por fases, sin cerrar: qué se cambia y qué se conserva, cuándo comprar, cómo convivir con los huéspedes y qué cambia en Madrid y Barcelona.",
 "h1": "Cómo renovar las habitaciones de un hotel sin cerrar",
@@ -378,6 +564,7 @@ ARTICULOS = [
 },
 "en": {
 "slug": "renovate-hotel-rooms-without-closing",
+"seo": "Renovate hotel rooms without closing",
 "title": "How to renovate hotel rooms without closing: phasing, purchasing and timelines",
 "desc": "How to plan a phased hotel room renovation without closing: what to replace and what to keep, when to buy, how to work around guests and what changes in Madrid and Barcelona.",
 "h1": "How to renovate hotel rooms without closing",
@@ -461,6 +648,7 @@ ARTICULOS = [
 "img": "fuenlabrada-08", "img_w": 1800, "img_h": 1350,
 "es": {
 "slug": "ffe-hoteles-madrid-barcelona",
+"seo": "FF&E para hoteles en Madrid y Barcelona",
 "title": "FF&E para hoteles en Madrid y Barcelona: qué incluye, cómo se compra y cuánto tarda",
 "desc": "Qué entra en el FF&E de un hotel, quién decide cada partida, cómo se compra sin poner en riesgo la apertura y qué tiene de particular equiparlo en Madrid y en Barcelona.",
 "h1": "FF&E para hoteles en Madrid y Barcelona",
@@ -554,6 +742,7 @@ ARTICULOS = [
 },
 "en": {
 "slug": "hotel-ffe-madrid-barcelona",
+"seo": "Hotel FF&E in Madrid and Barcelona",
 "title": "Hotel FF&E in Madrid and Barcelona: what it covers, how it is purchased and how long it takes",
 "desc": "What goes into a hotel's FF&E, who decides each item, how to purchase it without putting the opening date at risk, and what is different about fitting out a hotel in Madrid and in Barcelona.",
 "h1": "Hotel FF&E in Madrid and Barcelona",
@@ -650,6 +839,7 @@ ARTICULOS = [
 "img": "fuenlabrada-05", "img_w": 1800, "img_h": 1350,
 "es": {
 "slug": "como-equipar-un-aparthotel",
+"seo": "Cómo equipar un aparthotel: FF&E y plazos",
 "title": "Cómo equipar un aparthotel: lista de FF&E, compras y plazos",
 "desc": "Guía práctica para equipar un aparthotel: qué comprar para cada estudio, cómo elegir cada pieza, en qué orden comprar y montar, y cuánto tarda de verdad.",
 "h1": "Cómo equipar un aparthotel",
@@ -744,6 +934,7 @@ ARTICULOS = [
 },
 "en": {
 "slug": "how-to-furnish-an-aparthotel",
+"seo": "How to furnish an aparthotel: FF&E and timeline",
 "title": "How to furnish an aparthotel: FF&E list, purchasing and timelines",
 "desc": "A practical guide to furnishing and equipping an aparthotel: what to buy for each studio, how to choose each piece, in what order to buy and install, and how long it really takes.",
 "h1": "How to furnish an aparthotel",
