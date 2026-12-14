@@ -61,7 +61,7 @@ CIUDADES = [
 "h1": "Interiorismo para hoteles en Barcelona",
 "lead": "Diseño, compro y monto habitaciones y zonas comunes de hoteles y aparthoteles en Barcelona, para que se renueven o abran sin perder temporada. Con criterio de operación: lo que se elige tiene que limpiarse rápido, aguantar la rotación y poder reponerse.",
 "img": "sagrada-familia-01", "img_w": 1600, "img_h": 1068,
-"alt": "Dormitorio equipado por Celta Deco junto a la Sagrada Família, Barcelona",
+"alt": "Terraza de un piso equipado por Celta Deco junto a la Sagrada Família, Barcelona",
 "encargos": [
 ("Renovación de habitaciones por fases", "Planta a planta o por bloques de habitaciones, en temporada baja si hace falta, para que el hotel siga vendiendo mientras se renueva."),
 ("Reposicionamiento de interiores", "Nuevo concepto, textiles, iluminación y mobiliario sobre el interior existente, para subir tarifa o cambiar de público sin tocar la licencia."),
@@ -95,6 +95,7 @@ CIUDADES = [
 ]
 
 GUIAS = [
+("../articulos/elegir-empresa-interiorismo-hoteles/", "Cómo elegir una empresa de interiorismo para hoteles"),
 ("../articulos/renovar-habitaciones-hotel-sin-cerrar/", "Cómo renovar las habitaciones de un hotel sin cerrar"),
 ("../articulos/habitacion-modelo-hotel/", "Habitación modelo de hotel"),
 ("../articulos/checklist-apertura-hotel-interiorismo/", "Checklist de apertura de un hotel"),
