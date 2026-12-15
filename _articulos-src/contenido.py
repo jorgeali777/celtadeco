@@ -159,7 +159,7 @@ ARTICULOS = [
 """),
 ("madrid-barcelona", "In Madrid and Barcelona", """
 <p>In both cities many hotels and aparthotels are in older buildings, with narrow access, small lifts and streets with limited loading hours. A firm that works there regularly plans deliveries and item sizes with that in mind.</p>
-<p>It also helps if it knows local suppliers and installers, so not everything depends on shipments from elsewhere. More on the <a href="{R}interiorismo-hoteles-madrid/">Madrid</a> and <a href="{R}interiorismo-hoteles-barcelona/">Barcelona</a> hotel pages (in Spanish).</p>
+<p>It also helps if it knows local suppliers and installers, so not everything depends on shipments from elsewhere. More on the <a href="{R}en/hotel-interior-design-madrid/">Madrid</a> and <a href="{R}en/hotel-interior-design-barcelona/">Barcelona</a> hotel pages.</p>
 """),
 ("checklist", "Checklist before signing", """
 <ul class="art-check">
@@ -180,7 +180,7 @@ ARTICULOS = [
 ("Do you do building work or layout changes?", "No. I work on existing interiors: design, purchasing, installation and set-up, with no architectural projects or changes to layout or structure."),
 ],
 "proyectos": [("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona"), ("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid")],
-"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
+"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/hotel-interior-design-madrid/", "Hotel interior design in Madrid"), ("en/hotel-interior-design-barcelona/", "Hotel interior design in Barcelona")],
 },
 },
 # ---------------------------------------------------------------------------
@@ -309,7 +309,7 @@ ARTICULOS = [
 """),
 ("madrid-barcelona", "In Madrid and Barcelona", """
 <p>Both markets have many older buildings converted into hotels, with rooms of different sizes on the same floor. In that case the model room should be the tightest room type, not the most comfortable: if the furniture fits there, it fits everywhere.</p>
-<p>More on how I work in each city on the <a href="{R}interiorismo-hoteles-madrid/">Madrid</a> and <a href="{R}interiorismo-hoteles-barcelona/">Barcelona</a> hotel pages (in Spanish).</p>
+<p>More on how I work in each city on the <a href="{R}en/hotel-interior-design-madrid/">Madrid</a> and <a href="{R}en/hotel-interior-design-barcelona/">Barcelona</a> hotel pages.</p>
 """),
 ("checklist", "Review checklist", """
 <ul class="art-check">
@@ -331,7 +331,7 @@ ARTICULOS = [
 ("Who should approve it?", "Owner and operator, with input from housekeeping and maintenance. Approval is put in writing before the full order is placed."),
 ],
 "proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("salamanca-6d", "salamanca-6d-02", "Salamanca 6D, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
-"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
+"servicios": [("en/hotel-interior-design-madrid/", "Hotel interior design in Madrid"), ("en/hotel-interior-design-barcelona/", "Hotel interior design in Barcelona"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
 },
 },
 # ---------------------------------------------------------------------------
@@ -476,7 +476,7 @@ ARTICULOS = [
 ("How long does it take to get a hotel ready?", "It depends on size and starting condition. As a reference, the Fuenlabrada Living aparthotel took 3 months from brief to opening."),
 ],
 "proyectos": [("fuenlabrada-living", "fuenlabrada-09", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid"), ("cataluna-2-2", "cataluna-2-2-02", "Cataluña 2-2, Barcelona")],
-"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
+"servicios": [("en/hotel-interior-design-madrid/", "Hotel interior design in Madrid"), ("en/hotel-interior-design-barcelona/", "Hotel interior design in Barcelona"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
 },
 },
 # ---------------------------------------------------------------------------
@@ -618,7 +618,7 @@ ARTICULOS = [
 """),
 ("madrid-barcelona", "Madrid and Barcelona", """
 <p>The best time to renovate is when occupancy drops. Business and conference hotels in Madrid are often quieter in summer; in Barcelona, with more leisure tourism, the winter months. But every hotel has its own curve, and the reference is always its own occupancy from the previous year.</p>
-<p>In both cities, deliveries have to be planned around low-emission zones and loading hours, and access in older buildings measured before choosing large pieces. More detail on the <a href="{R}interiorismo-hoteles-madrid/">hotel interior design in Madrid</a> and <a href="{R}interiorismo-hoteles-barcelona/">hotel interior design in Barcelona</a> pages (in Spanish).</p>
+<p>In both cities, deliveries have to be planned around low-emission zones and loading hours, and access in older buildings measured before choosing large pieces. More detail on the <a href="{R}en/hotel-interior-design-madrid/">hotel interior design in Madrid</a> and <a href="{R}en/hotel-interior-design-barcelona/">hotel interior design in Barcelona</a> pages.</p>
 """),
 ("checklist", "Before the first phase starts", """
 <ul class="art-check">
@@ -639,7 +639,7 @@ ARTICULOS = [
 ("Do you also do the construction work?", "No. I work on existing interiors, without layout or structural changes. If the renovation includes construction, I coordinate with the hotel's technical team."),
 ],
 "proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-03", "Alfonso XIII, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
-"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
+"servicios": [("en/hotel-interior-design-madrid/", "Hotel interior design in Madrid"), ("en/hotel-interior-design-barcelona/", "Hotel interior design in Barcelona"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
 },
 },
 # ---------------------------------------------------------------------------
@@ -1025,7 +1025,7 @@ ARTICULOS = [
 ("Does it include construction or licences?", "No. I work on existing interiors: no architectural projects, licences, or changes to layout or structure."),
 ],
 "proyectos": [("fuenlabrada-living", "fuenlabrada-06", "Fuenlabrada Living, Madrid"), ("sagrada-familia", "sagrada-familia-01", "Sagrada Família, Barcelona"), ("salamanca-2br", "salamanca-2br-03", "Salamanca 2BR, Madrid")],
-"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design and fit-out for hotels and aparthotels"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels and apartments")],
+"servicios": [("en/hotel-aparthotel-interior-design/", "Interior design and fit-out for hotels and aparthotels"), ("en/hotel-interior-design-madrid/", "Hotel interior design in Madrid"), ("en/hotel-interior-design-barcelona/", "Hotel interior design in Barcelona"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels and apartments")],
 },
 },
 ]
