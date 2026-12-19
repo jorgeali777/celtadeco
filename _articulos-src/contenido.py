@@ -4,6 +4,175 @@
 ARTICULOS = [
 # ---------------------------------------------------------------------------
 {
+"fecha": "2026-12-19",
+"img": "sagrada-familia-06", "img_w": 1600, "img_h": 1110,
+"es": {
+"slug": "instalacion-ffe-hoteles",
+"seo": "Instalación de FF&E en hoteles: montaje y plazos",
+"title": "Instalación de FF&E en hoteles: logística, montaje y plazos en Madrid y Barcelona",
+"desc": "Cómo se instala el FF&E de un hotel: recepción de mercancía, almacenaje, subida a planta, montaje por habitación, repasos y entrega. Guía del servicio en Madrid y Barcelona.",
+"h1": "Instalación de FF&E en hoteles: logística, montaje y plazos",
+"kicker": "Guía · FF&E · Madrid y Barcelona",
+"lead": "Comprar bien el FF&E es la mitad del trabajo. La otra mitad es que cada pieza llegue, suba, se monte y se revise a tiempo para vender la habitación. Así se organiza la instalación de un hotel o aparthotel.",
+"alt": "Entrada de un apartamento con suelo hidráulico en el proyecto Sagrada Família, Barcelona",
+"card": "Recepción, almacenaje, subida a planta, montaje por habitación y repasos hasta la entrega.",
+"secciones": [
+("que-incluye", "Qué incluye la instalación de FF&amp;E", """
+<p>La instalación empieza cuando el primer camión llega a la puerta y termina cuando la habitación está lista para el primer huésped. Entre medias hay mucho más que montar muebles:</p>
+<ul class="art-points">
+<li><strong>Recepción.</strong> Contar bultos, revisar daños y comprobar que cada referencia es la pedida.</li>
+<li><strong>Almacenaje.</strong> Guardar lo que llega antes de tiempo sin bloquear pasillos ni zonas de obra.</li>
+<li><strong>Distribución.</strong> Subir a cada planta y a cada habitación lo que le corresponde.</li>
+<li><strong>Montaje.</strong> Mobiliario, cabeceros, lámparas, cortinas, espejos y accesorios.</li>
+<li><strong>Repasos y limpieza.</strong> Retirar embalajes, corregir golpes y dejar la habitación limpia.</li>
+<li><strong>Entrega.</strong> Revisión habitación por habitación contra su ficha.</li>
+</ul>
+<p>Si quieres repasar qué entra en cada partida, lo explico en <a href="{R}articulos/ffe-hoteles-madrid-barcelona/">FF&amp;E para hoteles en Madrid y Barcelona</a>.</p>
+"""),
+("antes", "Antes de que llegue el primer camión", """
+<p>Casi todos los problemas de una instalación se evitan antes de empezar. Conviene tener cerrado:</p>
+<ul class="art-check">
+<li>Un calendario de entregas por proveedor, ligado al orden de montaje.</li>
+<li>Una ficha por tipo de habitación con todas las piezas, cantidades y posición.</li>
+<li>Medidas de accesos, puertas, escaleras y ascensor comprobadas contra las piezas más grandes.</li>
+<li>Horarios de carga y descarga permitidos en la calle y en el edificio.</li>
+<li>Un espacio para almacenar y desembalar que no interfiera con la obra ni con el hotel abierto.</li>
+<li>Quién retira los embalajes y dónde se llevan.</li>
+</ul>
+"""),
+("logistica", "Recepción, almacenaje y subida a planta", """
+<p>La mercancía de un hotel llega de muchos proveedores y en fechas distintas. Para que no se pierda nada:</p>
+<ol class="lp-list art-steps">
+<li><h3>Recibir con lista</h3><p>Cada entrega se comprueba contra el pedido: referencias, cantidades y estado. Los daños se anotan en el albarán en el momento, no días después.</p></li>
+<li><h3>Agrupar por habitación</h3><p>Lo ideal es preparar los lotes de cada habitación o de cada planta antes de subir, para que el montaje no se pare buscando piezas.</p></li>
+<li><h3>Subir en orden</h3><p>Primero lo voluminoso que necesita espacio libre, como camas y armarios; después lo pequeño y lo frágil.</p></li>
+<li><h3>Retirar embalajes cada día</h3><p>Un pasillo lleno de cartón ralentiza a todos y es un riesgo en un edificio con huéspedes.</p></li>
+</ol>
+"""),
+("montaje", "Montaje habitación por habitación", """
+<p>El montaje va más rápido y sale más igualado cuando se trabaja en cadena y con una habitación de referencia:</p>
+<ul class="art-points">
+<li><strong>Una habitación terminada primero.</strong> Sirve de modelo para que todos los montadores repitan lo mismo. Lo cuento en <a href="{R}articulos/habitacion-modelo-hotel/">habitación modelo de hotel</a>.</li>
+<li><strong>Un orden fijo.</strong> Cama y muebles grandes, después iluminación y cortinas, al final textiles, espejos y accesorios.</li>
+<li><strong>Fichas en cada habitación.</strong> Qué va y dónde, para que no dependa de la memoria de nadie.</li>
+<li><strong>Coordinación con otros gremios.</strong> Electricidad, pintura y limpieza tienen que saber cuándo entra el montaje y cuándo pueden volver.</li>
+</ul>
+"""),
+("repasos", "Repasos y entrega", """
+<p>Una habitación montada no es una habitación vendible. Antes de darla por terminada se revisa con una lista:</p>
+<ul class="art-check">
+<li>Todas las piezas de la ficha están, en su sitio y sin daños.</li>
+<li>Muebles nivelados, cajones y puertas que abren bien.</li>
+<li>Luces que funcionan y enchufes accesibles junto a la cama y el escritorio.</li>
+<li>Cortinas y estores que cierran del todo.</li>
+<li>Sin restos de embalaje, polvo ni marcas en paredes y suelos.</li>
+<li>Lista de pendientes con responsable y fecha.</li>
+</ul>
+<p>Al final, la propiedad debería recibir las referencias y proveedores de cada pieza para poder reponer. Más sobre las últimas semanas en el <a href="{R}articulos/checklist-apertura-hotel-interiorismo/">checklist de apertura de un hotel</a>.</p>
+"""),
+("plazos", "Cuánto tarda", """
+<p>La duración depende sobre todo de tres cosas: el número de habitaciones, cuántas se pueden montar a la vez y si el hotel está cerrado o abierto. En un hotel abierto se instala por bloques de habitaciones, como explico en <a href="{R}articulos/renovar-habitaciones-hotel-sin-cerrar/">renovar habitaciones de hotel sin cerrar</a>.</p>
+<p>Lo que más alarga una instalación no es el montaje, sino esperar piezas que llegan tarde o que no caben. Por eso el calendario debe partir de los plazos de entrega reales y de las medidas comprobadas. Como referencia, en mis <a href="{R}proyectos/">proyectos</a> indico cuánto tardó cada uno.</p>
+"""),
+("madrid-barcelona", "Instalar FF&amp;E en Madrid y en Barcelona", """
+<p>En el centro de las dos ciudades muchos hoteles y aparthoteles están en edificios antiguos: portales estrechos, escaleras con giros, ascensores pequeños y calles con horarios de carga limitados. Eso obliga a pensar el tamaño de las piezas al comprarlas y a planificar las entregas por horas.</p>
+<p>En Barcelona, el Eixample y Ciutat Vella tienen muchas fincas con ascensores pequeños; en Madrid pasa algo parecido en Centro, Salamanca o Chamberí. Más detalle en <a href="{R}interiorismo-hoteles-madrid/">interiorismo para hoteles en Madrid</a> y <a href="{R}interiorismo-hoteles-barcelona/">en Barcelona</a>.</p>
+"""),
+],
+"faq": [
+("¿Qué es la instalación de FF&E?", "Es el trabajo de recibir, almacenar, distribuir, montar y revisar el mobiliario, la iluminación decorativa, los textiles y los accesorios de un hotel hasta que cada habitación está lista para venderse."),
+("¿Podéis instalar FF&E comprado por otra empresa?", "Sí, aunque lo más seguro es que quien compra también instale, porque así responde de que todo llegue completo, a tiempo y sin daños."),
+("¿Quién se encarga de los embalajes?", "Debe estar acordado antes de empezar. En mis proyectos la retirada de embalajes forma parte de la instalación."),
+("¿Hacéis obra, electricidad o fontanería?", "No. Trabajo sobre interiores existentes y me coordino con los gremios de obra y con el equipo técnico del hotel."),
+],
+"proyectos": [("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona"), ("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid")],
+"servicios": [("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles"), ("interiorismo-hoteles-aparthoteles/", "Interiorismo para hoteles y aparthoteles"), ("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona")],
+},
+"en": {
+"slug": "hotel-ffe-installation",
+"seo": "Hotel FF&E installation: logistics and timeline",
+"title": "Hotel FF&E installation: logistics, installation and timelines in Madrid and Barcelona",
+"desc": "How hotel FF&E is installed: receiving goods, storage, distribution to floors, room-by-room installation, snagging and handover. An installation service guide for Madrid and Barcelona.",
+"h1": "Hotel FF&E installation: logistics, installation and timelines",
+"kicker": "Guide · FF&E · Madrid and Barcelona",
+"lead": "Buying the right FF&E is half the job. The other half is making sure every item arrives, goes up, is installed and checked in time to sell the room. This is how installation is organised in a hotel or aparthotel.",
+"alt": "Apartment entrance with patterned tile floor at the Sagrada Família project, Barcelona",
+"card": "Receiving, storage, distribution, room-by-room installation and snagging through to handover.",
+"secciones": [
+("what-it-covers", "What FF&amp;E installation covers", """
+<p>Installation starts when the first truck reaches the door and ends when the room is ready for its first guest. In between there is much more than assembling furniture:</p>
+<ul class="art-points">
+<li><strong>Receiving.</strong> Counting packages, checking for damage and confirming each item is the one ordered.</li>
+<li><strong>Storage.</strong> Holding early deliveries without blocking corridors or work areas.</li>
+<li><strong>Distribution.</strong> Taking each item up to its floor and room.</li>
+<li><strong>Installation.</strong> Furniture, headboards, lamps, curtains, mirrors and accessories.</li>
+<li><strong>Snagging and cleaning.</strong> Removing packaging, fixing knocks and leaving the room clean.</li>
+<li><strong>Handover.</strong> A room-by-room check against each room sheet.</li>
+</ul>
+<p>For what goes into each package, see <a href="{R}en/articles/hotel-ffe-madrid-barcelona/">hotel FF&amp;E in Madrid and Barcelona</a>.</p>
+"""),
+("before", "Before the first truck arrives", """
+<p>Most installation problems are avoided before it starts. It pays to have these settled:</p>
+<ul class="art-check">
+<li>A delivery schedule per supplier, tied to the installation sequence.</li>
+<li>A sheet per room type with every item, quantity and position.</li>
+<li>Access, door, stair and lift sizes checked against the largest items.</li>
+<li>Permitted loading hours on the street and in the building.</li>
+<li>A space to store and unpack that does not get in the way of works or of an open hotel.</li>
+<li>Who removes packaging and where it goes.</li>
+</ul>
+"""),
+("logistics", "Receiving, storage and distribution", """
+<p>Hotel goods arrive from many suppliers on different dates. To make sure nothing gets lost:</p>
+<ol class="lp-list art-steps">
+<li><h3>Receive against a list</h3><p>Each delivery is checked against the order: items, quantities and condition. Damage is noted on the delivery note on the spot, not days later.</p></li>
+<li><h3>Group by room</h3><p>Ideally each room's or each floor's kit is prepared before going up, so installation never stops to look for parts.</p></li>
+<li><h3>Go up in order</h3><p>Bulky items that need clear space, such as beds and wardrobes, first; small and fragile items last.</p></li>
+<li><h3>Remove packaging every day</h3><p>A corridor full of cardboard slows everyone down and is a hazard in a building with guests.</p></li>
+</ol>
+"""),
+("installation", "Room-by-room installation", """
+<p>Installation is faster and more consistent when it runs as a sequence with a reference room:</p>
+<ul class="art-points">
+<li><strong>One room finished first.</strong> It is the model every installer repeats. More in <a href="{R}en/articles/hotel-model-room/">hotel model room</a>.</li>
+<li><strong>A fixed sequence.</strong> Bed and large furniture, then lighting and curtains, then textiles, mirrors and accessories.</li>
+<li><strong>Sheets in every room.</strong> What goes where, so nothing depends on anyone's memory.</li>
+<li><strong>Coordination with other trades.</strong> Electricians, painters and cleaners need to know when installation goes in and when they can come back.</li>
+</ul>
+"""),
+("snagging", "Snagging and handover", """
+<p>An installed room is not a sellable room. Before signing it off, it is checked against a list:</p>
+<ul class="art-check">
+<li>Every item on the sheet is there, in place and undamaged.</li>
+<li>Furniture level, drawers and doors opening properly.</li>
+<li>Lights working and sockets reachable by the bed and desk.</li>
+<li>Curtains and blinds closing fully.</li>
+<li>No packaging, dust or marks on walls and floors.</li>
+<li>A snag list with an owner and a date.</li>
+</ul>
+<p>At the end, the owner should receive the items and suppliers for each piece so it can be reordered. More on the final weeks in the <a href="{R}en/articles/hotel-opening-checklist-interiors/">hotel opening checklist</a>.</p>
+"""),
+("timelines", "How long it takes", """
+<p>Duration depends mainly on three things: the number of rooms, how many can be installed at once and whether the hotel is closed or open. In an open hotel, installation runs in blocks of rooms, as explained in <a href="{R}en/articles/renovate-hotel-rooms-without-closing/">how to renovate a hotel while open</a>.</p>
+<p>What stretches an installation most is not the installation itself, but waiting for items that arrive late or do not fit. That is why the schedule should start from real lead times and checked dimensions. For reference, my <a href="{R}en/projects/">projects</a> page states how long each one took.</p>
+"""),
+("madrid-barcelona", "Installing FF&amp;E in Madrid and Barcelona", """
+<p>In the centre of both cities many hotels and aparthotels are in older buildings: narrow entrances, winding stairs, small lifts and streets with limited loading hours. That means thinking about item sizes when buying and planning deliveries by the hour.</p>
+<p>In Barcelona, the Eixample and Ciutat Vella have many buildings with small lifts; in Madrid the same happens in Centro, Salamanca or Chamberí. More on the <a href="{R}en/hotel-interior-design-madrid/">Madrid</a> and <a href="{R}en/hotel-interior-design-barcelona/">Barcelona</a> hotel pages.</p>
+"""),
+],
+"faq": [
+("What is FF&E installation?", "It is the work of receiving, storing, distributing, installing and checking a hotel's furniture, decorative lighting, textiles and accessories until every room is ready to sell."),
+("Can you install FF&E bought by another company?", "Yes, although it is safer when whoever buys also installs, because they are then accountable for everything arriving complete, on time and undamaged."),
+("Who deals with the packaging?", "It should be agreed before starting. On my projects, packaging removal is part of installation."),
+("Do you do construction, electrical or plumbing work?", "No. I work on existing interiors and coordinate with the construction trades and the hotel's technical team."),
+],
+"proyectos": [("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona"), ("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid")],
+"servicios": [("en/ffe-procurement/", "FF&amp;E procurement for hotels"), ("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/hotel-interior-design-madrid/", "Hotel interior design in Madrid"), ("en/hotel-interior-design-barcelona/", "Hotel interior design in Barcelona")],
+},
+},
+# ---------------------------------------------------------------------------
+{
 "fecha": "2026-12-14",
 "img": "alfonso-xiii-06", "img_w": 1400, "img_h": 933,
 "es": {
@@ -564,16 +733,16 @@ ARTICULOS = [
 },
 "en": {
 "slug": "renovate-hotel-rooms-without-closing",
-"seo": "Renovate hotel rooms without closing",
+"seo": "How to renovate a hotel while open",
 "title": "How to renovate hotel rooms without closing: phasing, purchasing and timelines",
-"desc": "How to plan a phased hotel room renovation without closing: what to replace and what to keep, when to buy, how to work around guests and what changes in Madrid and Barcelona.",
+"desc": "How to renovate a hotel while open, in phases: what to replace and what to keep, when to buy, how to work around guests and what changes in Madrid and Barcelona.",
 "h1": "How to renovate hotel rooms without closing",
 "kicker": "Guide · Hotels · Madrid and Barcelona",
-"lead": "Closing a hotel to renovate means losing months of revenue. Done in phases, the hotel keeps selling while it is renovated. This is how the work is split, when to buy and how to keep guests from noticing.",
+"lead": "Closing a hotel to renovate means losing months of revenue. Renovating the hotel while open, in phases, keeps it selling throughout. This is how the work is split, when to buy and how to keep guests from noticing.",
 "alt": "Renovated bedroom with new textiles and lighting, Madrid",
 "card": "Phasing, purchasing and working around guests to renovate rooms without stopping sales.",
 "secciones": [
-("why", "Why renovate in phases", """
+("why", "Why renovate a hotel while open", """
 <p>A hotel that closes to renovate stops earning on day one and has to reposition itself when it reopens. In phases, only one block of rooms is taken off sale at a time and the rest of the hotel keeps operating as usual.</p>
 <p>In exchange, a phased renovation needs more planning: staggered purchasing, storage, working hours that suit the guests and a team that installs the last room as well as the first.</p>
 """),

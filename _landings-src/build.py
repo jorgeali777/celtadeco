@@ -20,9 +20,9 @@ CIUDADES = [
 "slug": "interiorismo-hoteles-madrid",
 "ciudad": "Madrid",
 "title": "Interiorismo para hoteles en Madrid: diseño, FF&E y montaje | Celta Deco",
-"desc": "Interiorista para hoteles y aparthoteles en Madrid: concepto, compras de FF&E, montaje y puesta a punto de habitaciones y zonas comunes, para abrir o renovar sin perder fechas.",
+"desc": "Interiorista y decorador de hoteles y aparthoteles en Madrid: diseño, compras de FF&E y montaje de habitaciones y zonas comunes, para abrir o renovar sin perder fechas.",
 "h1": "Interiorismo para hoteles en Madrid",
-"lead": "Diseño, compro y monto habitaciones y zonas comunes de hoteles y aparthoteles en Madrid, para que abran a tiempo o se renueven sin cerrar más de lo necesario. Con criterio de operación: lo que se elige tiene que limpiarse rápido, aguantar la rotación y poder reponerse.",
+"lead": "Como interiorista y decorador de hoteles, diseño, compro y monto habitaciones y zonas comunes de hoteles y aparthoteles en Madrid, para que abran a tiempo o se renueven sin cerrar más de lo necesario. Con criterio de operación: lo que se elige tiene que limpiarse rápido, aguantar la rotación y poder reponerse.",
 "img": "fuenlabrada-05", "img_w": 1800, "img_h": 1350,
 "alt": "Estudio equipado del aparthotel Fuenlabrada Living, en Madrid",
 "encargos": [
@@ -46,6 +46,7 @@ CIUDADES = [
 ],
 "proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("salamanca-6d", "salamanca-6d-02", "Salamanca 6D, Madrid"), ("alfonso-xiii", "alfonso-xiii-03", "Alfonso XIII, Madrid")],
 "faq": [
+("¿Eres decorador o interiorista de hoteles?", "Las dos cosas: además de definir el estilo, compro el mobiliario, la iluminación y los textiles y los monto hasta dejar cada habitación lista para venderse. Es lo que suelen necesitar los hoteles que buscan un decorador en Madrid."),
 ("¿Trabajas con hoteles en toda la Comunidad de Madrid?", "Sí. En Madrid capital y en el área metropolitana, como Fuenlabrada, donde equipé el aparthotel Fuenlabrada Living."),
 ("¿Cuánto se tarda en equipar un hotel en Madrid?", "Depende del número de habitaciones, del estado de partida y de los plazos de los proveedores. Como referencia, el aparthotel Fuenlabrada Living llevó 3 meses desde el encargo hasta la apertura, y un apartamento completo, 1 semana."),
 ("¿Se puede renovar un hotel sin cerrarlo?", "Sí, por fases: se bloquean unas plantas o un grupo de habitaciones, se renuevan y se devuelven a la venta antes de pasar al siguiente bloque. Las compras se piden por fases para no llenar el hotel de cajas."),
@@ -58,9 +59,9 @@ CIUDADES = [
 "slug": "interiorismo-hoteles-barcelona",
 "ciudad": "Barcelona",
 "title": "Interiorismo para hoteles en Barcelona: diseño, FF&E y montaje | Celta Deco",
-"desc": "Interiorista para hoteles y aparthoteles en Barcelona: concepto, compras de FF&E, montaje y puesta a punto de habitaciones y zonas comunes, para renovar o abrir sin perder temporada.",
+"desc": "Interiorista y decorador de hoteles y aparthoteles en Barcelona: diseño, compras de FF&E y montaje de habitaciones y zonas comunes, para renovar o abrir sin perder temporada.",
 "h1": "Interiorismo para hoteles en Barcelona",
-"lead": "Diseño, compro y monto habitaciones y zonas comunes de hoteles y aparthoteles en Barcelona, para que se renueven o abran sin perder temporada. Con criterio de operación: lo que se elige tiene que limpiarse rápido, aguantar la rotación y poder reponerse.",
+"lead": "Como interiorista y decorador de hoteles, diseño, compro y monto habitaciones y zonas comunes de hoteles y aparthoteles en Barcelona, para que se renueven o abran sin perder temporada. Con criterio de operación: lo que se elige tiene que limpiarse rápido, aguantar la rotación y poder reponerse.",
 "img": "sagrada-familia-01", "img_w": 1600, "img_h": 1068,
 "alt": "Terraza de un piso equipado por Celta Deco junto a la Sagrada Família, Barcelona",
 "encargos": [
@@ -85,6 +86,7 @@ CIUDADES = [
 ],
 "proyectos": [("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona"), ("cataluna-2-2", "cataluna-2-2-02", "Cataluña 2-2, Barcelona"), ("cataluna-2-1", "cataluna-2-1-02", "Cataluña 2-1, Barcelona")],
 "faq": [
+("¿Eres decorador o interiorista de hoteles?", "Las dos cosas: además de definir el estilo, compro el mobiliario, la iluminación y los textiles y los monto hasta dejar cada habitación lista para venderse. Es lo que suelen necesitar los hoteles que buscan un decorador en Barcelona."),
 ("¿Trabajas con hoteles en toda el área de Barcelona?", "Sí. En Barcelona ciudad y en el área metropolitana, con hoteles, aparthoteles y apartamentos."),
 ("¿Cuánto se tarda en renovar las habitaciones de un hotel en Barcelona?", "Depende del número de habitaciones, de cuántas se pueden bloquear a la vez y de los plazos de los proveedores. Se organiza por fases para que el hotel siga vendiendo, y las compras se piden con antelación para no parar entre una fase y la siguiente."),
 ("¿Se puede renovar un hotel sin cerrarlo?", "Sí, por fases: se bloquean unas plantas o un grupo de habitaciones, se renuevan y se devuelven a la venta antes de pasar al siguiente bloque. En Barcelona suele concentrarse en temporada baja."),
@@ -96,6 +98,7 @@ CIUDADES = [
 ]
 
 GUIAS = [
+("../articulos/instalacion-ffe-hoteles/", "Instalación de FF&amp;E en hoteles"),
 ("../articulos/elegir-empresa-interiorismo-hoteles/", "Cómo elegir una empresa de interiorismo para hoteles"),
 ("../articulos/renovar-habitaciones-hotel-sin-cerrar/", "Cómo renovar las habitaciones de un hotel sin cerrar"),
 ("../articulos/habitacion-modelo-hotel/", "Habitación modelo de hotel"),
@@ -189,7 +192,8 @@ CIUDADES_EN = [
 ]
 
 GUIAS_EN = [
-("../articles/renovate-hotel-rooms-without-closing/", "How to renovate hotel rooms without closing"),
+("../articles/hotel-ffe-installation/", "Hotel FF&amp;E installation"),
+("../articles/renovate-hotel-rooms-without-closing/", "How to renovate a hotel while open"),
 ("../articles/hotel-model-room/", "Hotel model room"),
 ("../articles/hotel-opening-checklist-interiors/", "Hotel opening checklist"),
 ("../articles/hotel-ffe-madrid-barcelona/", "Hotel FF&amp;E in Madrid and Barcelona"),
