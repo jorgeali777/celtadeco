@@ -4,6 +4,157 @@
 ARTICULOS = [
 # ---------------------------------------------------------------------------
 {
+"fecha": "2026-12-20",
+"img": "cataluna-2-1-03", "img_w": 1105, "img_h": 770,
+"es": {
+"slug": "decorador-hoteles-madrid-barcelona",
+"seo": "Decorador de hoteles en Madrid y Barcelona",
+"title": "Decorador de hoteles en Madrid y Barcelona: qué hace, cómo trabaja y cuándo contratarlo",
+"desc": "Qué hace un decorador de hoteles, en qué se diferencia de un interiorista y de una empresa llave en mano, cómo se presupuesta y cuándo conviene contratarlo en Madrid o Barcelona.",
+"h1": "Decorador de hoteles en Madrid y Barcelona",
+"kicker": "Guía · Hoteles · Madrid y Barcelona",
+"lead": "Muchos propietarios buscan «un decorador» cuando lo que necesitan es que alguien elija, compre y monte todo lo que hace falta para vender las habitaciones. Esta guía explica qué hace un decorador de hoteles, en qué se diferencia de otros perfiles y cuándo tiene sentido contratarlo.",
+"alt": "Dormitorio con rosetón en el techo y suelo hidráulico en el proyecto Cataluña 2-1, Barcelona",
+"card": "Qué hace, en qué se diferencia de un interiorista, cómo se presupuesta y cuándo contratarlo.",
+"secciones": [
+("que-hace", "Qué hace un decorador de hoteles", """
+<p>Un decorador de hoteles define cómo se ven y cómo funcionan las habitaciones y las zonas comunes sin tocar la estructura del edificio. Su trabajo suele incluir:</p>
+<ul class="art-points">
+<li><strong>Concepto.</strong> Estilo, paleta de colores y materiales pensados para el público del hotel y su categoría.</li>
+<li><strong>Mobiliario e iluminación.</strong> Qué piezas van en cada tipo de habitación y dónde.</li>
+<li><strong>Textiles.</strong> Cortinas, estores, ropa de cama decorativa, tapicerías y alfombras.</li>
+<li><strong>Accesorios.</strong> Espejos, cuadros, plantas y detalles que terminan el espacio.</li>
+</ul>
+<p>En un hotel, además, todo tiene que limpiarse rápido, aguantar la rotación de huéspedes y poder reponerse. Esa es la diferencia con decorar una vivienda.</p>
+"""),
+("diferencias", "Decorador, interiorista o empresa llave en mano", """
+<p>Los nombres se mezclan, pero el alcance cambia mucho. Esta tabla ayuda a ver qué perfil encaja con lo que necesitas:</p>
+<div class="art-table"><table>
+<thead><tr><th>Perfil</th><th>Qué suele hacer</th><th>Cuándo encaja</th></tr></thead>
+<tbody>
+<tr><td>Decorador</td><td>Estilo, mobiliario, textiles y accesorios sobre un interior existente.</td><td>Renovar o reposicionar habitaciones sin obra.</td></tr>
+<tr><td>Interiorista</td><td>Lo anterior más planos de mobiliario, especificaciones técnicas e iluminación.</td><td>Aperturas y renovaciones con más definición técnica.</td></tr>
+<tr><td>Llave en mano</td><td>Diseño, compras de FF&amp;E, recepción, montaje y puesta a punto.</td><td>Cuando hay fecha de apertura y un único responsable simplifica todo.</td></tr>
+</tbody></table></div>
+<p>Yo trabajo como interiorista y decorador de hoteles con alcance llave en mano: diseño, compro y monto hasta que la habitación se puede vender. Lo explico en <a href="{R}articulos/elegir-empresa-interiorismo-hoteles/">cómo elegir una empresa de interiorismo para hoteles</a>.</p>
+"""),
+("cuando", "Cuándo conviene contratar un decorador de hoteles", """
+<ul class="art-check">
+<li>Las habitaciones se ven anticuadas y las reseñas empiezan a mencionarlo.</li>
+<li>Quieres subir tarifa o cambiar de público sin hacer obra.</li>
+<li>Vas a abrir un aparthotel o un hotel en un edificio ya terminado.</li>
+<li>Has comprado o alquilado un hotel y quieres darle una identidad propia.</li>
+<li>Toca renovar textiles y mobiliario por desgaste y quieres aprovechar para mejorar el conjunto.</li>
+</ul>
+<p>Si la renovación tiene que hacerse con el hotel abierto, se organiza por fases. Lo cuento en <a href="{R}articulos/renovar-habitaciones-hotel-sin-cerrar/">renovar habitaciones de hotel sin cerrar</a>.</p>
+"""),
+("como-trabaja", "Cómo trabaja un decorador de hoteles", """
+<ol class="lp-list art-steps">
+<li><h3>Visita y briefing</h3><p>Estado de las habitaciones, público, categoría, operador y fecha objetivo.</p></li>
+<li><h3>Concepto y propuesta</h3><p>Estilo, materiales y una selección de piezas por tipo de habitación, con presupuesto.</p></li>
+<li><h3>Habitación modelo</h3><p>Se monta una habitación completa para probar el diseño antes del pedido grande. Más en <a href="{R}articulos/habitacion-modelo-hotel/">habitación modelo de hotel</a>.</p></li>
+<li><h3>Compras y montaje</h3><p>Pedidos, entregas, montaje habitación por habitación y revisión final. Lo detallo en <a href="{R}articulos/instalacion-ffe-hoteles/">instalación de FF&amp;E en hoteles</a>.</p></li>
+</ol>
+"""),
+("presupuesto", "Cómo se presupuesta", """
+<p>El coste depende del número de habitaciones, del estado de partida y de lo que haya que comprar, así que no hay un precio único. Para comparar propuestas, pide que separen:</p>
+<ul class="art-points">
+<li><strong>Honorarios</strong> de diseño y de gestión.</li>
+<li><strong>FF&amp;E</strong>: mobiliario, iluminación, textiles y accesorios, con referencias y cantidades.</li>
+<li><strong>Logística y montaje</strong>: transporte, subida a planta, instalación y retirada de embalajes.</li>
+</ul>
+<p>Desconfía de un presupuesto que solo habla de estilo: en un hotel, lo caro suele ser lo que no aparece, como retrasos, piezas que no caben o días de habitaciones sin vender. Más sobre compras en <a href="{R}articulos/ffe-hoteles-madrid-barcelona/">FF&amp;E para hoteles en Madrid y Barcelona</a>.</p>
+"""),
+("madrid-barcelona", "Decorar un hotel en Madrid y en Barcelona", """
+<p>En Madrid, muchos hoteles y aparthoteles del centro, Salamanca o Chamberí ocupan edificios antiguos con ascensores pequeños, y el área metropolitana concentra proyectos de aparthotel en edificios nuevos. En Barcelona, gran parte del trabajo es renovar y reposicionar hoteles que ya operan, y las fincas del Eixample piden cortinas y estores a medida por sus techos altos y ventanales.</p>
+<p>En las dos ciudades conviene medir accesos antes de elegir piezas grandes y planificar las entregas según los horarios de carga. Más detalle en <a href="{R}interiorismo-hoteles-madrid/">interiorismo para hoteles en Madrid</a> y <a href="{R}interiorismo-hoteles-barcelona/">en Barcelona</a>.</p>
+"""),
+],
+"faq": [
+("¿Qué diferencia hay entre un decorador y un interiorista de hoteles?", "El decorador se centra en estilo, mobiliario, textiles y accesorios. El interiorista suele añadir planos, especificaciones técnicas e iluminación. En hoteles, lo útil es que quien diseña también compre y monte."),
+("¿Un decorador de hoteles hace obra?", "No necesariamente. Yo trabajo sobre interiores existentes, sin proyectos de arquitectura ni cambios de distribución o estructura, y me coordino con el equipo técnico si hace falta obra."),
+("¿Trabajas en Madrid y en Barcelona?", "Sí, en las dos ciudades y sus áreas metropolitanas, con hoteles, aparthoteles y apartamentos turísticos."),
+("¿Qué necesitas para preparar una propuesta?", "Tipología, ubicación, número de habitaciones, estado actual, fecha objetivo y, si existe, un presupuesto orientativo."),
+],
+"proyectos": [("cataluna-2-1", "cataluna-2-1-02", "Cataluña 2-1, Barcelona"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
+"servicios": [("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona"), ("interiorismo-hoteles-aparthoteles/", "Interiorismo para hoteles y aparthoteles"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles")],
+},
+"en": {
+"slug": "hotel-decorator-madrid-barcelona",
+"seo": "Hotel decorator in Madrid and Barcelona",
+"title": "Hotel decorator in Madrid and Barcelona: what they do, how they work and when to hire one",
+"desc": "What a hotel decorator does, how it differs from an interior designer and a turnkey firm, how it is quoted and when it makes sense to hire one in Madrid or Barcelona.",
+"h1": "Hotel decorator in Madrid and Barcelona",
+"kicker": "Guide · Hotels · Madrid and Barcelona",
+"lead": "Many owners look for \"a decorator\" when what they need is someone to choose, buy and install everything required to sell the rooms. This guide explains what a hotel decorator does, how it differs from other roles and when it makes sense to hire one.",
+"alt": "Bedroom with a ceiling rose and patterned tile floor at the Cataluña 2-1 project, Barcelona",
+"card": "What they do, how they differ from an interior designer, how it is quoted and when to hire one.",
+"secciones": [
+("what-they-do", "What a hotel decorator does", """
+<p>A hotel decorator defines how rooms and common areas look and work without touching the building's structure. The work usually covers:</p>
+<ul class="art-points">
+<li><strong>Concept.</strong> Style, colour palette and materials suited to the hotel's guests and category.</li>
+<li><strong>Furniture and lighting.</strong> Which pieces go in each room type, and where.</li>
+<li><strong>Textiles.</strong> Curtains, blinds, decorative bedding, upholstery and rugs.</li>
+<li><strong>Accessories.</strong> Mirrors, artwork, plants and finishing details.</li>
+</ul>
+<p>In a hotel, everything also has to clean quickly, withstand guest turnover and be easy to replace. That is the difference from decorating a home.</p>
+"""),
+("differences", "Decorator, interior designer or turnkey firm", """
+<p>The names get mixed up, but the scope varies a lot. This table helps you see which profile fits what you need:</p>
+<div class="art-table"><table>
+<thead><tr><th>Profile</th><th>What they usually do</th><th>When it fits</th></tr></thead>
+<tbody>
+<tr><td>Decorator</td><td>Style, furniture, textiles and accessories on an existing interior.</td><td>Renovating or repositioning rooms without building work.</td></tr>
+<tr><td>Interior designer</td><td>All of the above plus furniture layouts, technical specifications and lighting.</td><td>Openings and renovations needing more technical definition.</td></tr>
+<tr><td>Turnkey</td><td>Design, FF&amp;E purchasing, receiving, installation and set-up.</td><td>When there is an opening date and one accountable party keeps it simple.</td></tr>
+</tbody></table></div>
+<p>I work as a hotel interior designer and decorator with turnkey scope: I design, buy and install until the room can be sold. More in <a href="{R}en/articles/how-to-choose-hotel-interior-design-firm/">how to choose a hotel interior design firm</a>.</p>
+"""),
+("when", "When to hire a hotel decorator", """
+<ul class="art-check">
+<li>Rooms look dated and reviews are starting to mention it.</li>
+<li>You want to raise rates or target a different guest without building work.</li>
+<li>You are opening an aparthotel or hotel in a finished building.</li>
+<li>You have bought or leased a hotel and want to give it its own identity.</li>
+<li>Textiles and furniture are worn out and you want to improve the whole room while replacing them.</li>
+</ul>
+<p>If the renovation has to happen with the hotel open, it is done in phases. See <a href="{R}en/articles/renovate-hotel-rooms-without-closing/">how to renovate a hotel while open</a>.</p>
+"""),
+("how-they-work", "How a hotel decorator works", """
+<ol class="lp-list art-steps">
+<li><h3>Visit and brief</h3><p>State of the rooms, guests, category, operator and target date.</p></li>
+<li><h3>Concept and proposal</h3><p>Style, materials and a selection of pieces per room type, with a budget.</p></li>
+<li><h3>Model room</h3><p>One complete room is installed to test the design before the main order. More in <a href="{R}en/articles/hotel-model-room/">hotel model room</a>.</p></li>
+<li><h3>Purchasing and installation</h3><p>Orders, deliveries, room-by-room installation and a final check. Detailed in <a href="{R}en/articles/hotel-ffe-installation/">hotel FF&amp;E installation</a>.</p></li>
+</ol>
+"""),
+("budget", "How it is quoted", """
+<p>The cost depends on the number of rooms, the starting point and what needs to be bought, so there is no single price. To compare proposals, ask for these to be separated:</p>
+<ul class="art-points">
+<li><strong>Fees</strong> for design and management.</li>
+<li><strong>FF&amp;E</strong>: furniture, lighting, textiles and accessories, with items and quantities.</li>
+<li><strong>Logistics and installation</strong>: transport, carrying up to each floor, installation and packaging removal.</li>
+</ul>
+<p>Be wary of a quote that only talks about style: in a hotel, the expensive part is usually what is missing, such as delays, items that do not fit or days of unsold rooms. More on purchasing in <a href="{R}en/articles/hotel-ffe-madrid-barcelona/">hotel FF&amp;E in Madrid and Barcelona</a>.</p>
+"""),
+("madrid-barcelona", "Decorating a hotel in Madrid and Barcelona", """
+<p>In Madrid, many hotels and aparthotels in Centro, Salamanca or Chamberí are in older buildings with small lifts, while the metropolitan area has aparthotel projects in newer buildings. In Barcelona, much of the work is renovating and repositioning hotels that are already operating, and Eixample buildings call for made-to-measure curtains and blinds because of their high ceilings and large windows.</p>
+<p>In both cities it pays to measure access before choosing large pieces and to plan deliveries around loading hours. More on the <a href="{R}en/hotel-interior-design-madrid/">Madrid</a> and <a href="{R}en/hotel-interior-design-barcelona/">Barcelona</a> hotel pages.</p>
+"""),
+],
+"faq": [
+("What is the difference between a hotel decorator and an interior designer?", "A decorator focuses on style, furniture, textiles and accessories. An interior designer usually adds layouts, technical specifications and lighting. In hotels, what helps most is that whoever designs also buys and installs."),
+("Does a hotel decorator do building work?", "Not necessarily. I work on existing interiors, with no architectural projects or changes to layout or structure, and coordinate with the technical team if building work is needed."),
+("Do you work in Madrid and Barcelona?", "Yes, in both cities and their metropolitan areas, with hotels, aparthotels and tourist apartments."),
+("What do you need to prepare a proposal?", "Property type, location, number of rooms, current state, target date and, if there is one, an indicative budget."),
+],
+"proyectos": [("cataluna-2-1", "cataluna-2-1-02", "Cataluña 2-1, Barcelona"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
+"servicios": [("en/hotel-interior-design-madrid/", "Hotel interior design in Madrid"), ("en/hotel-interior-design-barcelona/", "Hotel interior design in Barcelona"), ("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "FF&amp;E procurement for hotels")],
+},
+},
+# ---------------------------------------------------------------------------
+{
 "fecha": "2026-12-19",
 "img": "sagrada-familia-06", "img_w": 1600, "img_h": 1110,
 "es": {

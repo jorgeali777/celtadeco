@@ -98,6 +98,7 @@ CIUDADES = [
 ]
 
 GUIAS = [
+("../articulos/decorador-hoteles-madrid-barcelona/", "Decorador de hoteles en Madrid y Barcelona"),
 ("../articulos/instalacion-ffe-hoteles/", "Instalación de FF&amp;E en hoteles"),
 ("../articulos/elegir-empresa-interiorismo-hoteles/", "Cómo elegir una empresa de interiorismo para hoteles"),
 ("../articulos/renovar-habitaciones-hotel-sin-cerrar/", "Cómo renovar las habitaciones de un hotel sin cerrar"),
@@ -192,6 +193,7 @@ CIUDADES_EN = [
 ]
 
 GUIAS_EN = [
+("../articles/hotel-decorator-madrid-barcelona/", "Hotel decorator in Madrid and Barcelona"),
 ("../articles/hotel-ffe-installation/", "Hotel FF&amp;E installation"),
 ("../articles/renovate-hotel-rooms-without-closing/", "How to renovate a hotel while open"),
 ("../articles/hotel-model-room/", "Hotel model room"),
