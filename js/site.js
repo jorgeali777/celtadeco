@@ -6,8 +6,8 @@
   /* ---------- Idioma (cada idioma tiene su propia página) ---------- */
   const lang = (document.documentElement.lang || 'es').slice(0, 2);
   const MSG = {
-    es: { doneTitle: 'Brief recibido.', doneText: 'Gracias. Te respondo por email para preparar la propuesta.', sendFail: 'No se ha podido enviar desde la web. Se abrirá tu correo con el brief preparado.', errRequired: 'Completa tipo de activo, ciudad, nombre y un email válido para enviar el brief.', errConsent: 'Acepta la política de privacidad para enviar el brief.', sentNote: 'Se abrirá tu app de correo con el brief preparado. Envíalo para terminar.', photo: 'foto' },
-    en: { doneTitle: 'Brief received.', doneText: 'Thank you. I will reply by email to prepare the proposal.', sendFail: 'The form could not be sent. Your email app will open with the brief ready.', errRequired: 'Fill in asset type, city, name and a valid email to send the brief.', errConsent: 'Accept the privacy policy to send the brief.', sentNote: 'Your email app will open with the brief ready. Send it to finish.', photo: 'photo' }
+    es: { doneTitle: 'Mensaje recibido.', doneText: 'Gracias. Te respondo por email.', sendFail: 'No se ha podido enviar desde la web. Se abrirá tu correo con el mensaje preparado.', errRequired: 'Completa tu nombre, un email válido y qué necesitas.', errConsent: 'Acepta la política de privacidad para enviar el mensaje.', sentNote: 'Se abrirá tu app de correo con el mensaje preparado. Envíalo para terminar.', photo: 'foto' },
+    en: { doneTitle: 'Message received.', doneText: 'Thank you. I will reply by email.', sendFail: 'The form could not be sent. Your email app will open with the message ready.', errRequired: 'Fill in your name, a valid email and what you need.', errConsent: 'Accept the privacy policy to send the message.', sentNote: 'Your email app will open with the message ready. Send it to finish.', photo: 'photo' }
   };
   const t = k => (MSG[lang] || MSG.es)[k];
   const FORM_KEY = '0439e525-19c5-4ef1-86d4-a0415651a2cb';
@@ -219,13 +219,10 @@
     if (ok && !consent.checked) { err.textContent = t('errConsent'); err.hidden = false; err.style.color = ''; consent.focus(); return; }
     if (!ok) { err.textContent = t('errRequired'); err.hidden = false; req.find(f => f.getAttribute('aria-invalid') === 'true').focus(); return; }
     const d = new FormData(form);
-    const needs = d.getAll('necesita').join(', ') || '-';
     const fields = {
-      'Tipo de activo': d.get('tipo'), 'Ciudad': d.get('ciudad'), 'Unidades': d.get('unidades') || '-',
-      'Apertura prevista': d.get('apertura') || '-', 'Necesita': needs, 'Nombre y empresa': d.get('nombre'),
-      'Email': d.get('email'), 'Mensaje': d.get('mensaje') || '-', 'Idioma': lang
+      'Nombre y empresa': d.get('nombre'), 'Email': d.get('email'), 'Qué necesita': d.get('mensaje'), 'Idioma': lang
     };
-    const subject = `Brief web: ${d.get('tipo')} en ${d.get('ciudad')}`;
+    const subject = `Contacto web: ${d.get('nombre')}`;
     const btn = form.querySelector('button[type=submit]');
     btn.disabled = true; err.hidden = true;
     const mailto = () => {

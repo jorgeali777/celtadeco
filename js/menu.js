@@ -5,8 +5,8 @@
   const end = top && top.querySelector('.top__end');
   if (!nav || !end) return;
   const en = (document.documentElement.lang || 'es').startsWith('en');
-  const L = en ? { menu: 'Menu', close: 'Close', open: 'Open menu', shut: 'Close menu', cta: 'Send a brief', note: 'Barcelona and Madrid' }
-               : { menu: 'Menú', close: 'Cerrar', open: 'Abrir menú', shut: 'Cerrar menú', cta: 'Enviar brief', note: 'Barcelona y Madrid' };
+  const L = en ? { menu: 'Menu', close: 'Close', open: 'Open menu', shut: 'Close menu', cta: 'Tell me about your project', wa: 'Message on WhatsApp', waHref: 'https://wa.me/34658037643?text=Hi%20Jorge%2C%20I%27m%20writing%20from%20the%20Celta%20Deco%20website.', note: 'Barcelona and Madrid' }
+               : { menu: 'Menú', close: 'Cerrar', open: 'Abrir menú', shut: 'Cerrar menú', cta: 'Cuéntame tu proyecto', wa: 'Escribir por WhatsApp', waHref: 'https://wa.me/34658037643?text=Hola%20Jorge%2C%20te%20escribo%20desde%20la%20web%20de%20Celta%20Deco.', note: 'Barcelona y Madrid' };
 
   const btn = document.createElement('button');
   btn.type = 'button';
@@ -42,6 +42,14 @@
     cta.href = brief.getAttribute('href');
     cta.textContent = L.cta;
     foot.appendChild(cta);
+    const wa = document.createElement('a');
+    wa.className = 'btn btn--line';
+    wa.href = L.waHref;
+    wa.target = '_blank';
+    wa.rel = 'noopener';
+    wa.textContent = L.wa;
+    wa.addEventListener('click', () => { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'whatsapp', title: 'WhatsApp', event: true }); });
+    foot.appendChild(wa);
   }
   const lang = end.querySelector('.lang');
   if (lang) {

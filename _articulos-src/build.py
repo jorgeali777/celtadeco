@@ -25,7 +25,7 @@ T = {
     "es": {
         "base": "articulos/", "home": "", "lang": "es", "locale": "es_ES",
         "nav_label": "Principal", "nav": [("#servicios", "Servicios"), ("proyectos/", "Proyectos"), ("articulos/", "Artículos"), ("#metodo", "Método"), ("#colaborar", "Colaborar"), ("#jorge", "Sobre mí")],
-        "brief_btn": "Enviar brief", "skip": "Saltar al contenido", "logo_label": "Celta Deco, inicio",
+        "brief_btn": "Contacto", "skip": "Saltar al contenido", "logo_label": "Celta Deco, inicio",
         "crumbs": "Ruta", "inicio": "Inicio", "blog": "Artículos",
         "blog_title": "Artículos sobre interiorismo de hoteles | Celta Deco",
         "blog_desc": "Guías prácticas para propietarios y operadores: cómo equipar un aparthotel, FF&E para hoteles, compras, montaje y apertura en Madrid y Barcelona.",
@@ -34,8 +34,9 @@ T = {
         "read": "min de lectura", "by": "Jorge Ali", "pub": "Publicado", "toc": "En este artículo",
         "faq": "Preguntas frecuentes", "rel_prj": "Proyectos relacionados", "rel_srv": "Servicios relacionados",
         "more": "Más artículos", "all": "Todos los artículos", "read_more": "Leer el artículo",
-        "cta_h": "Cuéntame tu activo.", "cta_p": "Tipología, ubicación, número de unidades y fecha de apertura. Con eso preparo una propuesta.",
-        "cta_btn": "Enviar el brief", "prj_base": "proyectos/",
+        "cta_h": "Cuéntame tu proyecto.", "cta_p": "Tipología, ubicación, número de unidades y fecha de apertura. Con eso preparo una propuesta.",
+        "cta_btn": "Enviar mensaje", "wa_btn": "Escribir por WhatsApp",
+        "wa": "https://wa.me/34658037643?text=Hola%20Jorge%2C%20te%20escribo%20desde%20la%20web%20de%20Celta%20Deco.", "prj_base": "proyectos/",
         "foot_where": "Barcelona y Madrid", "legal_label": "Información legal",
         "legal": [("legal/aviso-legal.html", "Aviso legal"), ("legal/privacidad.html", "Privacidad"), ("legal/cookies.html", "Cookies")],
         "scope": "Trabajo sobre interiores existentes: sin proyectos de arquitectura ni cambios de distribución o estructura.",
@@ -43,7 +44,7 @@ T = {
     "en": {
         "base": "en/articles/", "home": "en/", "lang": "en", "locale": "en_GB",
         "nav_label": "Main", "nav": [("en/#servicios", "Services"), ("en/projects/", "Projects"), ("en/articles/", "Articles"), ("en/#metodo", "Method"), ("en/#colaborar", "Work with me"), ("en/#jorge", "About")],
-        "brief_btn": "Send a brief", "skip": "Skip to content", "logo_label": "Celta Deco, home",
+        "brief_btn": "Contact", "skip": "Skip to content", "logo_label": "Celta Deco, home",
         "crumbs": "Breadcrumb", "inicio": "Home", "blog": "Articles",
         "blog_title": "Articles on hotel interior design | Celta Deco",
         "blog_desc": "Practical guides for owners and operators: how to furnish an aparthotel, hotel FF&E, purchasing, installation and opening in Madrid and Barcelona.",
@@ -52,8 +53,9 @@ T = {
         "read": "min read", "by": "Jorge Ali", "pub": "Published", "toc": "In this article",
         "faq": "Frequently asked questions", "rel_prj": "Related projects", "rel_srv": "Related services",
         "more": "More articles", "all": "All articles", "read_more": "Read the article",
-        "cta_h": "Tell me about your property.", "cta_p": "Property type, location, number of units and opening date. With that I can prepare a proposal.",
-        "cta_btn": "Send the brief", "prj_base": "en/projects/",
+        "cta_h": "Tell me about your project.", "cta_p": "Property type, location, number of units and opening date. With that I can prepare a proposal.",
+        "cta_btn": "Send a message", "wa_btn": "Message on WhatsApp",
+        "wa": "https://wa.me/34658037643?text=Hi%20Jorge%2C%20I%27m%20writing%20from%20the%20Celta%20Deco%20website.", "prj_base": "en/projects/",
         "foot_where": "Barcelona and Madrid", "legal_label": "Legal information",
         "legal": [("legal/aviso-legal.html", "Legal notice"), ("legal/privacidad.html", "Privacy"), ("legal/cookies.html", "Cookies")],
         "scope": "I work on existing interiors: no architectural projects or changes to layout or structure.",
@@ -105,7 +107,7 @@ def head(lang, R, title, desc, canon, alt_es, alt_en, og_img, og_type, extra_ld)
 <link rel="icon" type="image/png" href="{R}brand/favicon.png">
 <link rel="apple-touch-icon" href="{R}brand/icon-512.png">
 <link rel="preload" href="{R}fonts/montserrat-var.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="{R}css/site.css?v=3">
+<link rel="stylesheet" href="{R}css/site.css?v=4">
 <link rel="stylesheet" href="{R}css/menu.css?v=2">
 {extra_ld}
 </head>
@@ -130,7 +132,7 @@ def foot(lang, R):
   <p>© 2026 Celta Deco</p>
 </footer>
 <script data-goatcounter="https://celtadeco.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script defer src="{R}js/menu.js?v=2"></script>
+<script defer src="{R}js/menu.js?v=3"></script>
 </body>
 </html>
 """
@@ -196,7 +198,7 @@ def articulo(art, lang, otros):
   <section class="lp-cta">
     <h2>{t['cta_h']}</h2>
     <p>{t['cta_p']}</p>
-    <a class="btn btn--light" href="{R}{t['home']}#brief">{t['cta_btn']}</a>
+    <div class="lp-cta__btns"><a class="btn btn--light" href="{R}{t['home']}#brief">{t['cta_btn']}</a><a class="btn btn--ghost" href="{t['wa']}" target="_blank" rel="noopener" data-goatcounter-click="whatsapp">{t['wa_btn']}</a></div>
   </section>
   <nav class="lp-more" aria-label="{t['rel_srv']}"><h2>{t['rel_srv']}</h2>{srvs}</nav>
   {f'<nav class="lp-more lp-more--tight" aria-label="{t["more"]}"><h2>{t["more"]}</h2>{mas}<a href="../">{t["all"]}</a></nav>' if mas else ''}
@@ -244,7 +246,7 @@ def indice(lang):
   <section class="lp-cta">
     <h2>{t['cta_h']}</h2>
     <p>{t['cta_p']}</p>
-    <a class="btn btn--light" href="{R}{t['home']}#brief">{t['cta_btn']}</a>
+    <div class="lp-cta__btns"><a class="btn btn--light" href="{R}{t['home']}#brief">{t['cta_btn']}</a><a class="btn btn--ghost" href="{t['wa']}" target="_blank" rel="noopener" data-goatcounter-click="whatsapp">{t['wa_btn']}</a></div>
   </section>
 </main>
 """
