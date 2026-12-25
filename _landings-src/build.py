@@ -306,7 +306,7 @@ def pagina(c, lang):
 <link rel="icon" type="image/png" href="{R}brand/favicon.png">
 <link rel="apple-touch-icon" href="{R}brand/icon-512.png">
 <link rel="preload" href="{R}fonts/montserrat-var.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="{R}css/site.css?v=4">
+<link rel="stylesheet" href="{R}css/site.css?v=5">
 <link rel="stylesheet" href="{R}css/menu.css?v=2">
 {chr(10).join(ld(s) for s in schema)}
 </head>
@@ -377,6 +377,7 @@ def pagina(c, lang):
 </footer>
 <script data-goatcounter="https://celtadeco.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script defer src="{R}js/menu.js?v=3"></script>
+<script defer src="{R}js/whatsapp.js?v=1"></script>
 </body>
 </html>
 """

@@ -6,6 +6,7 @@ ARTICULOS = [
 {
 "fecha": "2026-12-20",
 "img": "cataluna-2-1-03", "img_w": 1105, "img_h": 770,
+"tema": "elegir",
 "es": {
 "slug": "decorador-hoteles-madrid-barcelona",
 "seo": "Decorador de hoteles en Madrid y Barcelona",
@@ -157,6 +158,7 @@ ARTICULOS = [
 {
 "fecha": "2026-12-19",
 "img": "sagrada-familia-06", "img_w": 1600, "img_h": 1110,
+"tema": "equipar",
 "es": {
 "slug": "instalacion-ffe-hoteles",
 "seo": "Instalación de FF&E en hoteles: montaje y plazos",
@@ -326,6 +328,7 @@ ARTICULOS = [
 {
 "fecha": "2026-12-14",
 "img": "alfonso-xiii-06", "img_w": 1400, "img_h": 933,
+"tema": "elegir",
 "es": {
 "slug": "elegir-empresa-interiorismo-hoteles",
 "seo": "Cómo elegir empresa de interiorismo para hoteles",
@@ -507,6 +510,7 @@ ARTICULOS = [
 {
 "fecha": "2026-12-11",
 "img": "fuenlabrada-01", "img_w": 1800, "img_h": 1350,
+"tema": "abrir",
 "es": {
 "slug": "habitacion-modelo-hotel",
 "seo": "Habitación modelo de hotel: cómo montarla",
@@ -658,6 +662,7 @@ ARTICULOS = [
 {
 "fecha": "2026-12-11",
 "img": "salamanca-6d-03", "img_w": 1310, "img_h": 875,
+"tema": "abrir",
 "es": {
 "slug": "checklist-apertura-hotel-interiorismo",
 "seo": "Checklist de apertura de hotel: interiorismo",
@@ -803,6 +808,7 @@ ARTICULOS = [
 {
 "fecha": "2026-12-11",
 "img": "alfonso-xiii-05", "img_w": 1400, "img_h": 933,
+"tema": "abrir",
 "es": {
 "slug": "renovar-habitaciones-hotel-sin-cerrar",
 "seo": "Renovar habitaciones de hotel sin cerrar",
@@ -966,6 +972,7 @@ ARTICULOS = [
 {
 "fecha": "2026-12-08",
 "img": "fuenlabrada-08", "img_w": 1800, "img_h": 1350,
+"tema": "equipar",
 "es": {
 "slug": "ffe-hoteles-madrid-barcelona",
 "seo": "FF&E para hoteles en Madrid y Barcelona",
@@ -1157,6 +1164,7 @@ ARTICULOS = [
 {
 "fecha": "2026-12-08",
 "img": "fuenlabrada-05", "img_w": 1800, "img_h": 1350,
+"tema": "equipar",
 "es": {
 "slug": "como-equipar-un-aparthotel",
 "seo": "Cómo equipar un aparthotel: FF&E y plazos",
