@@ -20,7 +20,7 @@ CIUDADES = [
 "slug": "interiorismo-hoteles-madrid",
 "ciudad": "Madrid",
 "title": "Interiorismo para hoteles en Madrid: diseño, FF&E y montaje | Celta Deco",
-"desc": "Interiorista y decorador de hoteles y aparthoteles en Madrid: diseño, compras de FF&E y montaje de habitaciones y zonas comunes, para abrir o renovar sin perder fechas.",
+"desc": "Interiorista y decorador de hoteles y aparthoteles en Madrid: diseño, compras de FF&E y montaje, para abrir o renovar sin perder fechas.",
 "h1": "Interiorismo para hoteles en Madrid",
 "lead": "Como interiorista y decorador de hoteles, diseño, compro y monto habitaciones y zonas comunes de hoteles y aparthoteles en Madrid, para que abran a tiempo o se renueven sin cerrar más de lo necesario. Con criterio de operación: lo que se elige tiene que limpiarse rápido, aguantar la rotación y poder reponerse.",
 "img": "fuenlabrada-05", "img_w": 1800, "img_h": 1350,
@@ -59,7 +59,7 @@ CIUDADES = [
 "slug": "interiorismo-hoteles-barcelona",
 "ciudad": "Barcelona",
 "title": "Interiorismo para hoteles en Barcelona: diseño, FF&E y montaje | Celta Deco",
-"desc": "Interiorista y decorador de hoteles y aparthoteles en Barcelona: diseño, compras de FF&E y montaje de habitaciones y zonas comunes, para renovar o abrir sin perder temporada.",
+"desc": "Interiorista y decorador de hoteles y aparthoteles en Barcelona: diseño, compras de FF&E y montaje, para renovar o abrir sin perder temporada.",
 "h1": "Interiorismo para hoteles en Barcelona",
 "lead": "Como interiorista y decorador de hoteles, diseño, compro y monto habitaciones y zonas comunes de hoteles y aparthoteles en Barcelona, para que se renueven o abran sin perder temporada. Con criterio de operación: lo que se elige tiene que limpiarse rápido, aguantar la rotación y poder reponerse.",
 "img": "sagrada-familia-01", "img_w": 1600, "img_h": 1068,
@@ -116,7 +116,7 @@ CIUDADES_EN = [
 "slug": "en/hotel-interior-design-madrid",
 "ciudad": "Madrid",
 "title": "Hotel interior design in Madrid: design, FF&E and installation | Celta Deco",
-"desc": "Hotel and aparthotel interior designer in Madrid: concept, FF&E procurement, installation and handover of rooms and common areas, to open or renovate without missing dates.",
+"desc": "Hotel and aparthotel interior designer in Madrid: concept, FF&E procurement and installation, to open or renovate without missing dates.",
 "h1": "Hotel interior design in Madrid",
 "lead": "I design, purchase and install rooms and common areas for hotels and aparthotels in Madrid, so they open on time or are renovated without closing longer than necessary. With an operator's eye: everything chosen has to clean quickly, withstand guest turnover and be easy to replace.",
 "img": "fuenlabrada-05", "img_w": 1800, "img_h": 1350,
@@ -155,7 +155,7 @@ CIUDADES_EN = [
 "slug": "en/hotel-interior-design-barcelona",
 "ciudad": "Barcelona",
 "title": "Hotel interior design in Barcelona: design, FF&E and installation | Celta Deco",
-"desc": "Hotel and aparthotel interior designer in Barcelona: concept, FF&E procurement, installation and handover of rooms and common areas, to renovate or open without losing a season.",
+"desc": "Hotel and aparthotel interior designer in Barcelona: concept, FF&E procurement and installation, to renovate or open without losing a season.",
 "h1": "Hotel interior design in Barcelona",
 "lead": "I design, purchase and install rooms and common areas for hotels and aparthotels in Barcelona, so they are renovated or opened without losing a season. With an operator's eye: everything chosen has to clean quickly, withstand guest turnover and be easy to replace.",
 "img": "sagrada-familia-01", "img_w": 1600, "img_h": 1068,
@@ -208,10 +208,11 @@ EN_DE = {c["es"]: c["slug"] for c in CIUDADES_EN}
 T = {
 "es": dict(lang="es", locale="es_ES", R="../", home="", skip="Saltar al contenido", logo_label="Celta Deco, inicio",
     nav_label="Principal", nav=[("#servicios", "Servicios"), ("proyectos/", "Proyectos"), ("articulos/", "Artículos"), ("#metodo", "Método"), ("#colaborar", "Colaborar"), ("#jorge", "Sobre mí")],
-    brief_btn="Enviar brief", lang_label="English version", crumbs_label="Ruta", crumb_home="Inicio",
+    brief_btn="Contacto", lang_label="English version", crumbs_label="Ruta", crumb_home="Inicio",
     padre=("interiorismo-hoteles-aparthoteles/", "Hoteles y aparthoteles", "Interiorismo para hoteles y aparthoteles"),
     service_type="Interiorismo para hoteles", prj_base="proyectos/",
-    hero_btn="Enviar el brief de tu hotel", wa_btn="Escribir por WhatsApp",
+    hero_btn="Cuéntame tu hotel", wa_btn="Escribir por WhatsApp",
+    wa="https://wa.me/34658037643?text=Hola%20Jorge%2C%20te%20escribo%20desde%20la%20web%20de%20Celta%20Deco.",
     encargos_h="Qué encargos hago para hoteles en {ciudad}",
     why_h="Diseño con criterio de operación",
     why="Trabajo cada día en la operación de alojamientos. Por eso cada decisión estética se revisa con preguntas prácticas: cuánto se tarda en limpiar, qué se rompe primero, si se puede reponer en una semana y cuánto cuesta mantenerlo. Lo que llega al hotel se ve bien en las fotos y sigue funcionando meses después de la apertura.",
@@ -219,16 +220,17 @@ T = {
     plazos_txt="Plazos reales, desde el encargo hasta la apertura, de proyectos ya entregados. El de tu hotel dependerá del número de habitaciones, del estado de partida y de los plazos de los proveedores.",
     prj_h="Proyectos", faq_h="Preguntas frecuentes",
     scope="Trabajo sobre interiores existentes: sin proyectos de arquitectura ni cambios de distribución o estructura.",
-    cta_h="Cuéntame tu hotel.", cta="Ubicación, número de habitaciones, estado de partida y fecha de apertura o de renovación. Con eso preparo una propuesta.", cta_btn="Enviar el brief",
+    cta_h="Cuéntame tu hotel.", cta="Ubicación, número de habitaciones, estado de partida y fecha de apertura o de renovación. Con eso preparo una propuesta.", cta_btn="Enviar mensaje",
     guias_label="Guías", guias_h="Guías para hoteles", rel_label="Servicios relacionados", rel_h="Servicios relacionados",
     rel=[("interiorismo-hoteles-aparthoteles/", "Interiorismo para hoteles y aparthoteles"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles")],
     foot_cities="Barcelona y Madrid", legal_label="Información legal", legal=("Aviso legal", "Privacidad", "Cookies")),
 "en": dict(lang="en", locale="en_GB", R="../../", home="en/", skip="Skip to content", logo_label="Celta Deco, home",
     nav_label="Main", nav=[("en/#servicios", "Services"), ("en/projects/", "Projects"), ("en/articles/", "Articles"), ("en/#metodo", "Method"), ("en/#colaborar", "Work with me"), ("en/#jorge", "About")],
-    brief_btn="Send a brief", lang_label="Versión en español", crumbs_label="Breadcrumb", crumb_home="Home",
+    brief_btn="Contact", lang_label="Versión en español", crumbs_label="Breadcrumb", crumb_home="Home",
     padre=("en/hotel-aparthotel-interior-design/", "Hotels and aparthotels", "Hotel and aparthotel interior design"),
     service_type="Hotel interior design", prj_base="en/projects/",
-    hero_btn="Send your hotel brief", wa_btn="Message on WhatsApp",
+    hero_btn="Tell me about your hotel", wa_btn="Message on WhatsApp",
+    wa="https://wa.me/34658037643?text=Hi%20Jorge%2C%20I%27m%20writing%20from%20the%20Celta%20Deco%20website.",
     encargos_h="What I do for hotels in {ciudad}",
     why_h="Design with an operator's eye",
     why="I work in accommodation operations every day. So every aesthetic decision is checked against practical questions: how long it takes to clean, what breaks first, whether it can be replaced within a week and what it costs to maintain. What reaches the hotel looks good in the photos and still works months after opening.",
@@ -236,7 +238,7 @@ T = {
     plazos_txt="Actual timelines, from brief to opening, of projects already delivered. Yours will depend on the number of rooms, the starting point and supplier lead times.",
     prj_h="Projects", faq_h="Frequently asked questions",
     scope="I work on existing interiors: no architectural projects and no changes to layout or structure.",
-    cta_h="Tell me about your hotel.", cta="Location, number of rooms, starting point and opening or renovation date. With that I can prepare a proposal.", cta_btn="Send the brief",
+    cta_h="Tell me about your hotel.", cta="Location, number of rooms, starting point and opening or renovation date. With that I can prepare a proposal.", cta_btn="Send a message",
     guias_label="Guides", guias_h="Guides for hotels", rel_label="Related services", rel_h="Related services",
     rel=[("en/hotel-aparthotel-interior-design/", "Hotel and aparthotel interior design"), ("en/ffe-procurement/", "Procurement and FF&amp;E for hotels")],
     foot_cities="Barcelona and Madrid", legal_label="Legal", legal=("Legal notice", "Privacy", "Cookies")),
@@ -304,7 +306,7 @@ def pagina(c, lang):
 <link rel="icon" type="image/png" href="{R}brand/favicon.png">
 <link rel="apple-touch-icon" href="{R}brand/icon-512.png">
 <link rel="preload" href="{R}fonts/montserrat-var.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="{R}css/site.css">
+<link rel="stylesheet" href="{R}css/site.css?v=5">
 <link rel="stylesheet" href="{R}css/menu.css?v=2">
 {chr(10).join(ld(s) for s in schema)}
 </head>
@@ -325,7 +327,7 @@ def pagina(c, lang):
       <p class="hero__lead">{c['lead']}</p>
       <div class="hero__actions">
         <a class="btn btn--solid" href="{R}{t['home']}#brief">{t['hero_btn']}</a>
-        <a class="btn btn--line" href="https://wa.me/34658037643" target="_blank" rel="noopener">{t['wa_btn']}</a>
+        <a class="btn btn--line" href="{t['wa']}" target="_blank" rel="noopener" data-goatcounter-click="whatsapp">{t['wa_btn']}</a>
       </div>
     </div>
     <img class="lp-hero__img" src="{R}img/{c['img']}.webp" srcset="{R}img/{c['img']}-s.webp 760w, {R}img/{c['img']}.webp {c['img_w']}w" sizes="(max-width: 1020px) 100vw, 50vw" width="{c['img_w']}" height="{c['img_h']}" alt="{e(c['alt'])}" fetchpriority="high">
@@ -362,7 +364,7 @@ def pagina(c, lang):
   <section class="lp-cta">
     <h2>{t['cta_h']}</h2>
     <p>{t['cta']}</p>
-    <a class="btn btn--light" href="{R}{t['home']}#brief">{t['cta_btn']}</a>
+    <div class="lp-cta__btns"><a class="btn btn--light" href="{R}{t['home']}#brief">{t['cta_btn']}</a><a class="btn btn--ghost" href="{t['wa']}" target="_blank" rel="noopener" data-goatcounter-click="whatsapp">{t['wa_btn']}</a></div>
   </section>
   <nav class="lp-more" aria-label="{t['guias_label']}"><h2>{t['guias_h']}</h2>{guias}</nav>
   <nav class="lp-more lp-more--tight" aria-label="{t['rel_label']}"><h2>{t['rel_h']}</h2>{rel}<a href="{otra_h}">{otra_t}</a></nav>
@@ -374,7 +376,8 @@ def pagina(c, lang):
   <p>© 2026 Celta Deco</p>
 </footer>
 <script data-goatcounter="https://celtadeco.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script defer src="{R}js/menu.js?v=2"></script>
+<script defer src="{R}js/menu.js?v=3"></script>
+<script defer src="{R}js/whatsapp.js?v=1"></script>
 </body>
 </html>
 """
