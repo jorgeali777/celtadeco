@@ -37,7 +37,7 @@ T = {
         "more": "Más artículos", "all": "Todos los artículos", "read_more": "Leer el artículo",
         "cta_h": "Cuéntame tu proyecto.", "cta_p": "Tipología, ubicación, número de unidades y fecha de apertura. Con eso preparo una propuesta.",
         "cta_btn": "Enviar mensaje", "wa_btn": "Escribir por WhatsApp",
-        "wa": "https://wa.me/34658037643?text=Hola%20Jorge%2C%20te%20escribo%20desde%20la%20web%20de%20Celta%20Deco.", "prj_base": "proyectos/",
+        "wa": "https://wa.me/34658037643?text=%C2%A1Hola%2C%20Jorge%21%20%F0%9F%91%8B%20He%20visto%20tu%20web%20y%20tengo%20un%20espacio%20que%20pide%20un%20cambio.%20%C2%BFHablamos%3F", "prj_base": "proyectos/",
         "foot_where": "Barcelona y Madrid", "legal_label": "Información legal",
         "legal": [("legal/aviso-legal.html", "Aviso legal"), ("legal/privacidad.html", "Privacidad"), ("legal/cookies.html", "Cookies")],
         "scope": "Trabajo sobre interiores existentes: sin proyectos de arquitectura ni cambios de distribución o estructura.",
@@ -57,7 +57,7 @@ T = {
         "more": "More articles", "all": "All articles", "read_more": "Read the article",
         "cta_h": "Tell me about your project.", "cta_p": "Property type, location, number of units and opening date. With that I can prepare a proposal.",
         "cta_btn": "Send a message", "wa_btn": "Message on WhatsApp",
-        "wa": "https://wa.me/34658037643?text=Hi%20Jorge%2C%20I%27m%20writing%20from%20the%20Celta%20Deco%20website.", "prj_base": "en/projects/",
+        "wa": "https://wa.me/34658037643?text=Hi%20Jorge%21%20%F0%9F%91%8B%20I%27ve%20seen%20your%20website%20and%20I%20have%20a%20space%20that%20needs%20a%20fresh%20look.%20Shall%20we%20talk%3F", "prj_base": "en/projects/",
         "foot_where": "Barcelona and Madrid", "legal_label": "Legal information",
         "legal": [("legal/aviso-legal.html", "Legal notice"), ("legal/privacidad.html", "Privacy"), ("legal/cookies.html", "Cookies")],
         "scope": "I work on existing interiors: no architectural projects or changes to layout or structure.",
@@ -134,8 +134,8 @@ def foot(lang, R):
   <p>© 2026 Celta Deco</p>
 </footer>
 <script data-goatcounter="https://celtadeco.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script defer src="{R}js/menu.js?v=3"></script>
-<script defer src="{R}js/whatsapp.js?v=1"></script>
+<script defer src="{R}js/menu.js?v=4"></script>
+<script defer src="{R}js/whatsapp.js?v=2"></script>
 </body>
 </html>
 """

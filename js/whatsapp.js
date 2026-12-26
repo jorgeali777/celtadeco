@@ -3,7 +3,7 @@
   const en = (document.documentElement.lang || 'es').startsWith('en');
   const a = document.createElement('a');
   a.className = 'wa';
-  a.href = 'https://wa.me/34658037643?text=' + encodeURIComponent(en ? "Hi Jorge, I'm writing from the Celta Deco website." : 'Hola Jorge, te escribo desde la web de Celta Deco.');
+  a.href = 'https://wa.me/34658037643?text=' + encodeURIComponent(en ? "Hi Jorge! 👋 I've seen your website and I have a space that needs a fresh look. Shall we talk?" : '¡Hola, Jorge! 👋 He visto tu web y tengo un espacio que pide un cambio. ¿Hablamos?');
   a.target = '_blank';
   a.rel = 'noopener';
   a.setAttribute('aria-label', en ? 'Message on WhatsApp' : 'Escribir por WhatsApp');

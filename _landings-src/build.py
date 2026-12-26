@@ -212,7 +212,7 @@ T = {
     padre=("interiorismo-hoteles-aparthoteles/", "Hoteles y aparthoteles", "Interiorismo para hoteles y aparthoteles"),
     service_type="Interiorismo para hoteles", prj_base="proyectos/",
     hero_btn="Cuéntame tu hotel", wa_btn="Escribir por WhatsApp",
-    wa="https://wa.me/34658037643?text=Hola%20Jorge%2C%20te%20escribo%20desde%20la%20web%20de%20Celta%20Deco.",
+    wa="https://wa.me/34658037643?text=%C2%A1Hola%2C%20Jorge%21%20%F0%9F%91%8B%20He%20visto%20tu%20web%20y%20tengo%20un%20espacio%20que%20pide%20un%20cambio.%20%C2%BFHablamos%3F",
     encargos_h="Qué encargos hago para hoteles en {ciudad}",
     why_h="Diseño con criterio de operación",
     why="Trabajo cada día en la operación de alojamientos. Por eso cada decisión estética se revisa con preguntas prácticas: cuánto se tarda en limpiar, qué se rompe primero, si se puede reponer en una semana y cuánto cuesta mantenerlo. Lo que llega al hotel se ve bien en las fotos y sigue funcionando meses después de la apertura.",
@@ -230,7 +230,7 @@ T = {
     padre=("en/hotel-aparthotel-interior-design/", "Hotels and aparthotels", "Hotel and aparthotel interior design"),
     service_type="Hotel interior design", prj_base="en/projects/",
     hero_btn="Tell me about your hotel", wa_btn="Message on WhatsApp",
-    wa="https://wa.me/34658037643?text=Hi%20Jorge%2C%20I%27m%20writing%20from%20the%20Celta%20Deco%20website.",
+    wa="https://wa.me/34658037643?text=Hi%20Jorge%21%20%F0%9F%91%8B%20I%27ve%20seen%20your%20website%20and%20I%20have%20a%20space%20that%20needs%20a%20fresh%20look.%20Shall%20we%20talk%3F",
     encargos_h="What I do for hotels in {ciudad}",
     why_h="Design with an operator's eye",
     why="I work in accommodation operations every day. So every aesthetic decision is checked against practical questions: how long it takes to clean, what breaks first, whether it can be replaced within a week and what it costs to maintain. What reaches the hotel looks good in the photos and still works months after opening.",
@@ -376,8 +376,8 @@ def pagina(c, lang):
   <p>© 2026 Celta Deco</p>
 </footer>
 <script data-goatcounter="https://celtadeco.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script defer src="{R}js/menu.js?v=3"></script>
-<script defer src="{R}js/whatsapp.js?v=1"></script>
+<script defer src="{R}js/menu.js?v=4"></script>
+<script defer src="{R}js/whatsapp.js?v=2"></script>
 </body>
 </html>
 """
