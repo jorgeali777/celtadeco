@@ -6,8 +6,8 @@
   /* ---------- Idioma (cada idioma tiene su propia página) ---------- */
   const lang = (document.documentElement.lang || 'es').slice(0, 2);
   const MSG = {
-    es: { doneTitle: 'Mensaje recibido.', doneText: 'Gracias. Te respondo por email.', sendFail: 'No se ha podido enviar desde la web. Se abrirá tu correo con el mensaje preparado.', errRequired: 'Completa tu nombre, un email válido y qué necesitas.', errConsent: 'Acepta la política de privacidad para enviar el mensaje.', sentNote: 'Se abrirá tu app de correo con el mensaje preparado. Envíalo para terminar.', photo: 'foto' },
-    en: { doneTitle: 'Message received.', doneText: 'Thank you. I will reply by email.', sendFail: 'The form could not be sent. Your email app will open with the message ready.', errRequired: 'Fill in your name, a valid email and what you need.', errConsent: 'Accept the privacy policy to send the message.', sentNote: 'Your email app will open with the message ready. Send it to finish.', photo: 'photo' }
+    es: { doneTitle: '¡Recibido!', doneText: 'Gracias por contarme tu proyecto. Leo cada mensaje personalmente y te respondo por email.', sendFail: 'No se ha podido enviar desde la web. Se abrirá tu correo con el mensaje preparado.', errRequired: 'Completa tu nombre, un email válido y qué necesitas.', errConsent: 'Acepta la política de privacidad para enviar el mensaje.', sentNote: 'Se abrirá tu app de correo con el mensaje preparado. Envíalo para terminar.', photo: 'foto' },
+    en: { doneTitle: 'Got it!', doneText: 'Thank you for telling me about your project. I read every message personally and will reply by email.', sendFail: 'The form could not be sent. Your email app will open with the message ready.', errRequired: 'Fill in your name, a valid email and what you need.', errConsent: 'Accept the privacy policy to send the message.', sentNote: 'Your email app will open with the message ready. Send it to finish.', photo: 'photo' }
   };
   const t = k => (MSG[lang] || MSG.es)[k];
   const FORM_KEY = '0439e525-19c5-4ef1-86d4-a0415651a2cb';

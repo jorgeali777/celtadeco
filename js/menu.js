@@ -5,8 +5,8 @@
   const end = top && top.querySelector('.top__end');
   if (!nav || !end) return;
   const en = (document.documentElement.lang || 'es').startsWith('en');
-  const L = en ? { menu: 'Menu', close: 'Close', open: 'Open menu', shut: 'Close menu', cta: 'Tell me about your project', wa: 'Message on WhatsApp', waHref: 'https://wa.me/34658037643?text=Hi%20Jorge%2C%20I%27m%20writing%20from%20the%20Celta%20Deco%20website.', note: 'Barcelona and Madrid' }
-               : { menu: 'Menú', close: 'Cerrar', open: 'Abrir menú', shut: 'Cerrar menú', cta: 'Cuéntame tu proyecto', wa: 'Escribir por WhatsApp', waHref: 'https://wa.me/34658037643?text=Hola%20Jorge%2C%20te%20escribo%20desde%20la%20web%20de%20Celta%20Deco.', note: 'Barcelona y Madrid' };
+  const L = en ? { menu: 'Menu', close: 'Close', open: 'Open menu', shut: 'Close menu', cta: 'Tell me about your project', wa: 'Message on WhatsApp', waHref: 'https://wa.me/34658037643?text=Hi%20Jorge%21%20%F0%9F%91%8B%20I%27ve%20seen%20your%20website%20and%20I%20have%20a%20space%20that%20needs%20a%20fresh%20look.%20Shall%20we%20talk%3F', note: 'Barcelona and Madrid' }
+               : { menu: 'Menú', close: 'Cerrar', open: 'Abrir menú', shut: 'Cerrar menú', cta: 'Cuéntame tu proyecto', wa: 'Escribir por WhatsApp', waHref: 'https://wa.me/34658037643?text=%C2%A1Hola%2C%20Jorge%21%20%F0%9F%91%8B%20He%20visto%20tu%20web%20y%20tengo%20un%20espacio%20que%20pide%20un%20cambio.%20%C2%BFHablamos%3F', note: 'Barcelona y Madrid' };
 
   const btn = document.createElement('button');
   btn.type = 'button';
