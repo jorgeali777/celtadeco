@@ -484,12 +484,12 @@ html[lang="es"] .lang [data-l="es"], html[lang="en"] .lang [data-l="en"] { backg
 
 /* Numeración de sección tipo dossier */
 main { counter-reset: sec; }
-.services__main > h2, .projects__head > h2, .method h2, .control__text > h2, .modes > h2, .about__text > h2, .brief__intro > h2 { counter-increment: sec; }
-.services__main > h2::before, .projects__head > h2::before, .method h2::before, .control__text > h2::before, .modes > h2::before, .about__text > h2::before, .brief__intro > h2::before {
+.spaces > h2, .services__main > h2, .projects__head > h2, .method h2, .control__text > h2, .modes > h2, .about__text > h2, .brief__intro > h2 { counter-increment: sec; }
+.spaces > h2::before, .services__main > h2::before, .projects__head > h2::before, .method h2::before, .control__text > h2::before, .modes > h2::before, .about__text > h2::before, .brief__intro > h2::before {
   content: counter(sec, decimal-leading-zero); display: flex; align-items: center; gap: 14px;
   margin-bottom: 22px; font-size: .9rem; font-weight: 500; letter-spacing: .12em; color: var(--mist);
 }
-.services__main > h2::before, .projects__head > h2::before, .method h2::before, .control__text > h2::before, .modes > h2::before, .about__text > h2::before, .brief__intro > h2::before { background: linear-gradient(currentColor, currentColor) 34px 50% / 48px 1px no-repeat; padding-right: 0; width: 90px; }
+.spaces > h2::before, .services__main > h2::before, .projects__head > h2::before, .method h2::before, .control__text > h2::before, .modes > h2::before, .about__text > h2::before, .brief__intro > h2::before { background: linear-gradient(currentColor, currentColor) 34px 50% / 48px 1px no-repeat; padding-right: 0; width: 90px; }
 h2 { font-size: clamp(2.1rem, 4.4vw, 4rem); line-height: 1; letter-spacing: -0.035em; }
 
 /* Proyectos: carrusel grande */
@@ -675,3 +675,31 @@ h2 { font-size: clamp(2.1rem, 4.4vw, 4rem); line-height: 1; letter-spacing: -0.0
 }
 @media (prefers-reduced-motion: reduce) { .wa { transition: none; } }
 @media print { .wa { display: none; } }
+
+/* Tipos de espacio (portada) */
+.spaces { max-width: var(--max); margin: 0 auto; padding: clamp(72px, 9vw, 130px) var(--pad) 0; }
+.spaces > h2 { max-width: 20ch; }
+.spaces__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 20px; margin-top: 44px; }
+.space { display: block; color: var(--navy); text-decoration: none; }
+.space img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.space strong { display: block; margin-top: 16px; font-size: 1.15rem; font-weight: 600; }
+.space span { display: block; margin-top: 6px; color: #3c4a54; line-height: 1.5; }
+.space:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 1020px) { .spaces__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .spaces__grid { gap: 28px 14px; } .space strong { font-size: 1rem; } .space span { font-size: .92rem; } }
+
+/* Fotos dentro de los artículos */
+.art-figs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 28px 0; }
+.art-fig { margin: 28px 0; }
+.art-figs .art-fig { margin: 0; }
+.art-fig img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.art-fig figcaption { margin-top: 8px; font-size: .88rem; color: var(--mist); }
+
+/* Página de error */
+.e404 { max-width: var(--max); margin: 0 auto; padding: clamp(56px, 9vw, 130px) var(--pad); min-height: 60vh; }
+.e404 h1 { max-width: 14ch; }
+.e404 > p { margin-top: 20px; max-width: 52ch; color: #3c4a54; }
+.e404__links { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 40px; padding-top: 24px; border-top: 1.5px solid var(--navy); }
+.e404__links a { color: var(--navy); font-weight: 500; text-underline-offset: 4px; }
+.top__logo + .top__end { margin-left: auto; }
+.lp-hero .hero__lead { margin-top: 20px; }
