@@ -4,7 +4,7 @@
 ARTICULOS = [
 # ---------------------------------------------------------------------------
 {
-"fecha": "2026-12-20",
+"fecha": "2026-12-20", "modificado": "2026-12-26",
 "img": "cataluna-2-1-03", "img_w": 1105, "img_h": 770,
 "tema": "elegir",
 "es": {
@@ -57,6 +57,28 @@ ARTICULOS = [
 <li><h3>Compras y montaje</h3><p>Pedidos, entregas, montaje habitación por habitación y revisión final. Lo detallo en <a href="{R}articulos/instalacion-ffe-hoteles/">instalación de FF&amp;E en hoteles</a>.</p></li>
 </ol>
 """),
+("ejemplos", "Qué se decide en cada habitación", """
+<p>Una habitación de hotel se decora con pocas piezas, así que cada una pesa mucho. Estas son las decisiones que más se notan, con ejemplos de mis proyectos:</p>
+<div class="art-figs"><figure class="art-fig"><img src="{R}img/fuenlabrada-01-s.webp" srcset="{R}img/fuenlabrada-01-s.webp 760w, {R}img/fuenlabrada-01.webp 1800w" sizes="(max-width: 1020px) 50vw, 380px" alt="Cabecero de listones de madera en un estudio del aparthotel Fuenlabrada Living, Madrid" loading="lazy" width="760" height="570"><figcaption>Cabecero de listones en Fuenlabrada Living, Madrid.</figcaption></figure><figure class="art-fig"><img src="{R}img/fuenlabrada-08-s.webp" srcset="{R}img/fuenlabrada-08-s.webp 760w, {R}img/fuenlabrada-08.webp 1800w" sizes="(max-width: 1020px) 50vw, 380px" alt="Lámpara de sobremesa junto a la cama en Fuenlabrada Living, Madrid" loading="lazy" width="760" height="570"><figcaption>Luz cálida junto a la cama, en el mismo aparthotel.</figcaption></figure></div>
+<ul class="art-points">
+<li><strong>El cabecero.</strong> Es lo primero que se ve en la foto. Si llega hasta el techo o cubre toda la pared, da carácter y protege la pintura de los roces.</li>
+<li><strong>La luz.</strong> Una lámpara a cada lado de la cama y otra en el escritorio, además de la luz general. El huésped tiene que encontrar los interruptores sin buscarlos.</li>
+<li><strong>Los textiles.</strong> Ropa de cama blanca, fácil de lavar y de reponer, y color en piezas pequeñas como un plaid o los cojines.</li>
+<li><strong>El suelo y las paredes que ya existen.</strong> Un suelo hidráulico o una moldura valen más que cualquier mueble nuevo: conviene elegir piezas sencillas y dejar que se vean.</li>
+</ul>
+<div class="art-figs"><figure class="art-fig"><img src="{R}img/cataluna-2-1-02-s.webp" srcset="{R}img/cataluna-2-1-02-s.webp 760w, {R}img/cataluna-2-1-02.webp 1202w" sizes="(max-width: 1020px) 50vw, 380px" alt="Dormitorio con suelo hidráulico y papel pintado en Cataluña 2-1, Barcelona" loading="lazy" width="760" height="570"><figcaption>Suelo hidráulico como protagonista en Cataluña 2-1, Barcelona.</figcaption></figure><figure class="art-fig"><img src="{R}img/alfonso-xiii-07-s.webp" srcset="{R}img/alfonso-xiii-07-s.webp 760w, {R}img/alfonso-xiii-07.webp 1400w" sizes="(max-width: 1020px) 50vw, 380px" alt="Dormitorio con ropa de cama blanca y plaid de color en Alfonso XIII, Madrid" loading="lazy" width="760" height="570"><figcaption>Base blanca y un solo color en Alfonso XIII, Madrid.</figcaption></figure></div>
+<p>Fuenlabrada Living es un aparthotel: allí partí de un diseño ya definido y me ocupé de las compras y el montaje. Cataluña 2-1 y Alfonso XIII son pisos de alquiler que decoré y equipé completos, y las mismas ideas sirven para un hotel.</p>
+"""),
+("elegir", "Cómo elegir entre varios decoradores de hoteles", """
+<p>Si estás comparando decoradores de hoteles, estas preguntas separan rápido a quien decora de quien además entrega habitaciones listas para vender:</p>
+<ul class="art-check">
+<li>¿Qué hizo exactamente en cada proyecto que enseña: diseño, compras, montaje o todo?</li>
+<li>¿Quién recibe la mercancía y revisa los daños?</li>
+<li>¿Qué pasa si una pieza llega tarde o se deja de fabricar?</li>
+<li>¿Entrega una lista de referencias para poder reponer dentro de un año?</li>
+<li>¿Ha pensado cuánto tarda el equipo de pisos en limpiar la habitación?</li>
+</ul>
+"""),
 ("presupuesto", "Cómo se presupuesta", """
 <p>El coste depende del número de habitaciones, del estado de partida y de lo que haya que comprar, así que no hay un precio único. Para comparar propuestas, pide que separen:</p>
 <ul class="art-points">
@@ -77,7 +99,7 @@ ARTICULOS = [
 ("¿Trabajas en Madrid y en Barcelona?", "Sí, en las dos ciudades y sus áreas metropolitanas, con hoteles, aparthoteles y apartamentos turísticos."),
 ("¿Qué necesitas para preparar una propuesta?", "Tipología, ubicación, número de habitaciones, estado actual, fecha objetivo y, si existe, un presupuesto orientativo."),
 ],
-"proyectos": [("cataluna-2-1", "cataluna-2-1-02", "Cataluña 2-1, Barcelona"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
+"proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("cataluna-2-1", "cataluna-2-1-03", "Cataluña 2-1, Barcelona"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid")],
 "servicios": [("interiorismo-hoteles-madrid/", "Interiorismo para hoteles en Madrid"), ("interiorismo-hoteles-barcelona/", "Interiorismo para hoteles en Barcelona"), ("interiorismo-hoteles-aparthoteles/", "Interiorismo para hoteles y aparthoteles"), ("compras-ffe-procurement/", "Compras y FF&amp;E para hoteles")],
 },
 "en": {
@@ -130,6 +152,28 @@ ARTICULOS = [
 <li><h3>Purchasing and installation</h3><p>Orders, deliveries, room-by-room installation and a final check. Detailed in <a href="{R}en/articles/hotel-ffe-installation/">hotel FF&amp;E installation</a>.</p></li>
 </ol>
 """),
+("examples", "What gets decided in each room", """
+<p>A hotel room is decorated with few pieces, so each one matters. These are the decisions people notice most, with examples from my projects:</p>
+<div class="art-figs"><figure class="art-fig"><img src="{R}img/fuenlabrada-01-s.webp" srcset="{R}img/fuenlabrada-01-s.webp 760w, {R}img/fuenlabrada-01.webp 1800w" sizes="(max-width: 1020px) 50vw, 380px" alt="Slatted wooden headboard in a studio at the Fuenlabrada Living aparthotel, Madrid" loading="lazy" width="760" height="570"><figcaption>Slatted headboard at Fuenlabrada Living, Madrid.</figcaption></figure><figure class="art-fig"><img src="{R}img/fuenlabrada-08-s.webp" srcset="{R}img/fuenlabrada-08-s.webp 760w, {R}img/fuenlabrada-08.webp 1800w" sizes="(max-width: 1020px) 50vw, 380px" alt="Table lamp beside the bed at Fuenlabrada Living, Madrid" loading="lazy" width="760" height="570"><figcaption>Warm bedside light at the same aparthotel.</figcaption></figure></div>
+<ul class="art-points">
+<li><strong>The headboard.</strong> It is the first thing seen in the photo. If it reaches the ceiling or covers the whole wall, it adds character and protects the paint from scuffs.</li>
+<li><strong>Lighting.</strong> A lamp on each side of the bed and one on the desk, as well as general light. Guests should find the switches without looking for them.</li>
+<li><strong>Textiles.</strong> White bedding that is easy to wash and replace, with colour in small pieces such as a throw or cushions.</li>
+<li><strong>Existing floors and walls.</strong> A patterned tile floor or a moulding is worth more than any new furniture: choose simple pieces and let them show.</li>
+</ul>
+<div class="art-figs"><figure class="art-fig"><img src="{R}img/cataluna-2-1-02-s.webp" srcset="{R}img/cataluna-2-1-02-s.webp 760w, {R}img/cataluna-2-1-02.webp 1202w" sizes="(max-width: 1020px) 50vw, 380px" alt="Bedroom with patterned tile floor and wallpaper at Cataluña 2-1, Barcelona" loading="lazy" width="760" height="570"><figcaption>A patterned tile floor takes the lead at Cataluña 2-1, Barcelona.</figcaption></figure><figure class="art-fig"><img src="{R}img/alfonso-xiii-07-s.webp" srcset="{R}img/alfonso-xiii-07-s.webp 760w, {R}img/alfonso-xiii-07.webp 1400w" sizes="(max-width: 1020px) 50vw, 380px" alt="Bedroom with white bedding and a coloured throw at Alfonso XIII, Madrid" loading="lazy" width="760" height="570"><figcaption>White base and a single colour at Alfonso XIII, Madrid.</figcaption></figure></div>
+<p>Fuenlabrada Living is an aparthotel: there I worked from an existing design and took care of purchasing and installation. Cataluña 2-1 and Alfonso XIII are rental flats that I decorated and equipped in full, and the same ideas work in a hotel.</p>
+"""),
+("choosing", "How to choose between hotel decorators", """
+<p>If you are comparing hotel decorators, these questions quickly separate those who decorate from those who also hand over rooms ready to sell:</p>
+<ul class="art-check">
+<li>What exactly did they do in each project they show: design, purchasing, installation or all of it?</li>
+<li>Who receives the goods and checks for damage?</li>
+<li>What happens if a piece arrives late or is discontinued?</li>
+<li>Do they hand over a list of references so items can be replaced a year later?</li>
+<li>Have they thought about how long housekeeping needs to clean the room?</li>
+</ul>
+"""),
 ("budget", "How it is quoted", """
 <p>The cost depends on the number of rooms, the starting point and what needs to be bought, so there is no single price. To compare proposals, ask for these to be separated:</p>
 <ul class="art-points">
@@ -150,7 +194,7 @@ ARTICULOS = [
 ("Do you work in Madrid and Barcelona?", "Yes, in both cities and their metropolitan areas, with hotels, aparthotels and tourist apartments."),
 ("What do you need to prepare a proposal?", "Property type, location, number of rooms, current state, target date and, if there is one, an indicative budget."),
 ],
-"proyectos": [("cataluna-2-1", "cataluna-2-1-02", "Cataluña 2-1, Barcelona"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid"), ("sagrada-familia", "sagrada-familia-03", "Sagrada Família, Barcelona")],
+"proyectos": [("fuenlabrada-living", "fuenlabrada-02", "Fuenlabrada Living, Madrid"), ("cataluna-2-1", "cataluna-2-1-03", "Cataluña 2-1, Barcelona"), ("alfonso-xiii", "alfonso-xiii-02", "Alfonso XIII, Madrid")],
 "servicios": [("en/hotel-interior-design-madrid/", "Hotel interior design in Madrid"), ("en/hotel-interior-design-barcelona/", "Hotel interior design in Barcelona"), ("en/hotel-aparthotel-interior-design/", "Interior design for hotels and aparthotels"), ("en/ffe-procurement/", "FF&amp;E procurement for hotels")],
 },
 },

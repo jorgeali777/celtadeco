@@ -109,7 +109,7 @@ def head(lang, R, title, desc, canon, alt_es, alt_en, og_img, og_type, extra_ld)
 <link rel="icon" type="image/png" href="{R}brand/favicon.png">
 <link rel="apple-touch-icon" href="{R}brand/icon-512.png">
 <link rel="preload" href="{R}fonts/montserrat-var.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="{R}css/site.css?v=5">
+<link rel="stylesheet" href="{R}css/site.css?v=6">
 <link rel="stylesheet" href="{R}css/menu.css?v=2">
 {extra_ld}
 </head>
